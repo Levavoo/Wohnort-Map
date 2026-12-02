@@ -1,0 +1,2401 @@
+year,district_key,district,disposable_income_eur_per_resident
+2019,08111,"Stuttgart, Landeshauptstadt, Stadtkreis",27901
+2020,08111,"Stuttgart, Landeshauptstadt, Stadtkreis",27556
+2021,08111,"Stuttgart, Landeshauptstadt, Stadtkreis",28363
+2022,08111,"Stuttgart, Landeshauptstadt, Stadtkreis",32214
+2023,08111,"Stuttgart, Landeshauptstadt, Stadtkreis",34002
+2024,08111,"Stuttgart, Landeshauptstadt, Stadtkreis",35035
+2019,08115,"Böblingen, Landkreis",27672
+2020,08115,"Böblingen, Landkreis",27405
+2021,08115,"Böblingen, Landkreis",28110
+2022,08115,"Böblingen, Landkreis",30421
+2023,08115,"Böblingen, Landkreis",32234
+2024,08115,"Böblingen, Landkreis",33398
+2019,08116,"Esslingen, Landkreis",27229
+2020,08116,"Esslingen, Landkreis",26739
+2021,08116,"Esslingen, Landkreis",27825
+2022,08116,"Esslingen, Landkreis",30051
+2023,08116,"Esslingen, Landkreis",31854
+2024,08116,"Esslingen, Landkreis",33057
+2019,08117,"Göppingen, Landkreis",26164
+2020,08117,"Göppingen, Landkreis",27327
+2021,08117,"Göppingen, Landkreis",26912
+2022,08117,"Göppingen, Landkreis",30021
+2023,08117,"Göppingen, Landkreis",31846
+2024,08117,"Göppingen, Landkreis",32815
+2019,08118,"Ludwigsburg, Landkreis",28319
+2020,08118,"Ludwigsburg, Landkreis",27607
+2021,08118,"Ludwigsburg, Landkreis",28883
+2022,08118,"Ludwigsburg, Landkreis",31725
+2023,08118,"Ludwigsburg, Landkreis",33601
+2024,08118,"Ludwigsburg, Landkreis",34821
+2019,08119,Rems-Murr-Kreis,26468
+2020,08119,Rems-Murr-Kreis,25942
+2021,08119,Rems-Murr-Kreis,26784
+2022,08119,Rems-Murr-Kreis,29663
+2023,08119,Rems-Murr-Kreis,31286
+2024,08119,Rems-Murr-Kreis,32404
+2019,08121,"Heilbronn, Stadtkreis",30150
+2020,08121,"Heilbronn, Stadtkreis",23168
+2021,08121,"Heilbronn, Stadtkreis",35248
+2022,08121,"Heilbronn, Stadtkreis",25987
+2023,08121,"Heilbronn, Stadtkreis",27184
+2024,08121,"Heilbronn, Stadtkreis",28082
+2019,08125,"Heilbronn, Landkreis",26537
+2020,08125,"Heilbronn, Landkreis",26113
+2021,08125,"Heilbronn, Landkreis",27001
+2022,08125,"Heilbronn, Landkreis",29134
+2023,08125,"Heilbronn, Landkreis",30704
+2024,08125,"Heilbronn, Landkreis",31869
+2019,08126,Hohenlohekreis,26353
+2020,08126,Hohenlohekreis,25875
+2021,08126,Hohenlohekreis,27042
+2022,08126,Hohenlohekreis,29177
+2023,08126,Hohenlohekreis,30576
+2024,08126,Hohenlohekreis,31739
+2019,08127,"Schwäbisch Hall, Landkreis",25834
+2020,08127,"Schwäbisch Hall, Landkreis",25900
+2021,08127,"Schwäbisch Hall, Landkreis",26766
+2022,08127,"Schwäbisch Hall, Landkreis",28890
+2023,08127,"Schwäbisch Hall, Landkreis",30143
+2024,08127,"Schwäbisch Hall, Landkreis",31165
+2019,08128,Main-Tauber-Kreis,25102
+2020,08128,Main-Tauber-Kreis,25007
+2021,08128,Main-Tauber-Kreis,25958
+2022,08128,Main-Tauber-Kreis,28289
+2023,08128,Main-Tauber-Kreis,29802
+2024,08128,Main-Tauber-Kreis,30866
+2019,08135,"Heidenheim, Landkreis",24621
+2020,08135,"Heidenheim, Landkreis",24428
+2021,08135,"Heidenheim, Landkreis",25220
+2022,08135,"Heidenheim, Landkreis",26965
+2023,08135,"Heidenheim, Landkreis",28474
+2024,08135,"Heidenheim, Landkreis",29565
+2019,08136,Ostalbkreis,26576
+2020,08136,Ostalbkreis,26285
+2021,08136,Ostalbkreis,27186
+2022,08136,Ostalbkreis,29628
+2023,08136,Ostalbkreis,31172
+2024,08136,Ostalbkreis,32263
+2019,08211,"Baden-Baden, Stadtkreis",32618
+2020,08211,"Baden-Baden, Stadtkreis",30243
+2021,08211,"Baden-Baden, Stadtkreis",31977
+2022,08211,"Baden-Baden, Stadtkreis",37532
+2023,08211,"Baden-Baden, Stadtkreis",39259
+2024,08211,"Baden-Baden, Stadtkreis",39574
+2019,08212,"Karlsruhe, Stadtkreis",24154
+2020,08212,"Karlsruhe, Stadtkreis",24278
+2021,08212,"Karlsruhe, Stadtkreis",24999
+2022,08212,"Karlsruhe, Stadtkreis",27385
+2023,08212,"Karlsruhe, Stadtkreis",29080
+2024,08212,"Karlsruhe, Stadtkreis",30044
+2019,08215,"Karlsruhe, Landkreis",25681
+2020,08215,"Karlsruhe, Landkreis",26067
+2021,08215,"Karlsruhe, Landkreis",26738
+2022,08215,"Karlsruhe, Landkreis",28668
+2023,08215,"Karlsruhe, Landkreis",30414
+2024,08215,"Karlsruhe, Landkreis",31588
+2019,08216,"Rastatt, Landkreis",25506
+2020,08216,"Rastatt, Landkreis",25146
+2021,08216,"Rastatt, Landkreis",25658
+2022,08216,"Rastatt, Landkreis",27658
+2023,08216,"Rastatt, Landkreis",29412
+2024,08216,"Rastatt, Landkreis",30765
+2019,08221,"Heidelberg, Stadtkreis",26232
+2020,08221,"Heidelberg, Stadtkreis",25379
+2021,08221,"Heidelberg, Stadtkreis",28298
+2022,08221,"Heidelberg, Stadtkreis",30269
+2023,08221,"Heidelberg, Stadtkreis",32009
+2024,08221,"Heidelberg, Stadtkreis",32734
+2019,08222,"Mannheim, Universitätsstadt, Stadtkreis",23304
+2020,08222,"Mannheim, Universitätsstadt, Stadtkreis",23574
+2021,08222,"Mannheim, Universitätsstadt, Stadtkreis",23995
+2022,08222,"Mannheim, Universitätsstadt, Stadtkreis",25860
+2023,08222,"Mannheim, Universitätsstadt, Stadtkreis",27571
+2024,08222,"Mannheim, Universitätsstadt, Stadtkreis",28462
+2019,08225,Neckar-Odenwald-Kreis,24138
+2020,08225,Neckar-Odenwald-Kreis,24139
+2021,08225,Neckar-Odenwald-Kreis,24983
+2022,08225,Neckar-Odenwald-Kreis,26912
+2023,08225,Neckar-Odenwald-Kreis,28418
+2024,08225,Neckar-Odenwald-Kreis,29706
+2019,08226,Rhein-Neckar-Kreis,27094
+2020,08226,Rhein-Neckar-Kreis,26955
+2021,08226,Rhein-Neckar-Kreis,27586
+2022,08226,Rhein-Neckar-Kreis,29658
+2023,08226,Rhein-Neckar-Kreis,31523
+2024,08226,Rhein-Neckar-Kreis,32725
+2019,08231,"Pforzheim, Stadtkreis",23107
+2020,08231,"Pforzheim, Stadtkreis",21651
+2021,08231,"Pforzheim, Stadtkreis",22878
+2022,08231,"Pforzheim, Stadtkreis",25439
+2023,08231,"Pforzheim, Stadtkreis",26651
+2024,08231,"Pforzheim, Stadtkreis",27353
+2019,08235,"Calw, Landkreis",26090
+2020,08235,"Calw, Landkreis",25543
+2021,08235,"Calw, Landkreis",26327
+2022,08235,"Calw, Landkreis",28383
+2023,08235,"Calw, Landkreis",29999
+2024,08235,"Calw, Landkreis",31192
+2019,08236,Enzkreis,27529
+2020,08236,Enzkreis,26933
+2021,08236,Enzkreis,27755
+2022,08236,Enzkreis,30293
+2023,08236,Enzkreis,32154
+2024,08236,Enzkreis,33357
+2019,08237,"Freudenstadt, Landkreis",26325
+2020,08237,"Freudenstadt, Landkreis",25631
+2021,08237,"Freudenstadt, Landkreis",26955
+2022,08237,"Freudenstadt, Landkreis",28560
+2023,08237,"Freudenstadt, Landkreis",30052
+2024,08237,"Freudenstadt, Landkreis",31174
+2019,08311,"Freiburg im Breisgau, Stadtkreis",23851
+2020,08311,"Freiburg im Breisgau, Stadtkreis",23797
+2021,08311,"Freiburg im Breisgau, Stadtkreis",24304
+2022,08311,"Freiburg im Breisgau, Stadtkreis",26791
+2023,08311,"Freiburg im Breisgau, Stadtkreis",28051
+2024,08311,"Freiburg im Breisgau, Stadtkreis",28914
+2019,08315,"Breisgau-Hochschwarzwald, Landkreis",26489
+2020,08315,"Breisgau-Hochschwarzwald, Landkreis",26320
+2021,08315,"Breisgau-Hochschwarzwald, Landkreis",27146
+2022,08315,"Breisgau-Hochschwarzwald, Landkreis",29056
+2023,08315,"Breisgau-Hochschwarzwald, Landkreis",30442
+2024,08315,"Breisgau-Hochschwarzwald, Landkreis",31440
+2019,08316,"Emmendingen, Landkreis",25719
+2020,08316,"Emmendingen, Landkreis",25768
+2021,08316,"Emmendingen, Landkreis",26216
+2022,08316,"Emmendingen, Landkreis",28355
+2023,08316,"Emmendingen, Landkreis",29817
+2024,08316,"Emmendingen, Landkreis",30891
+2019,08317,Ortenaukreis,25093
+2020,08317,Ortenaukreis,25223
+2021,08317,Ortenaukreis,25317
+2022,08317,Ortenaukreis,27654
+2023,08317,Ortenaukreis,29025
+2024,08317,Ortenaukreis,30010
+2019,08325,"Rottweil, Landkreis",26937
+2020,08325,"Rottweil, Landkreis",26582
+2021,08325,"Rottweil, Landkreis",27252
+2022,08325,"Rottweil, Landkreis",29787
+2023,08325,"Rottweil, Landkreis",31249
+2024,08325,"Rottweil, Landkreis",32404
+2019,08326,Schwarzwald-Baar-Kreis,26316
+2020,08326,Schwarzwald-Baar-Kreis,25538
+2021,08326,Schwarzwald-Baar-Kreis,26466
+2022,08326,Schwarzwald-Baar-Kreis,28776
+2023,08326,Schwarzwald-Baar-Kreis,30093
+2024,08326,Schwarzwald-Baar-Kreis,31118
+2019,08327,"Tuttlingen, Landkreis",27859
+2020,08327,"Tuttlingen, Landkreis",26923
+2021,08327,"Tuttlingen, Landkreis",28249
+2022,08327,"Tuttlingen, Landkreis",30074
+2023,08327,"Tuttlingen, Landkreis",31369
+2024,08327,"Tuttlingen, Landkreis",32318
+2019,08335,"Konstanz, Landkreis",26710
+2020,08335,"Konstanz, Landkreis",26453
+2021,08335,"Konstanz, Landkreis",26718
+2022,08335,"Konstanz, Landkreis",29537
+2023,08335,"Konstanz, Landkreis",31046
+2024,08335,"Konstanz, Landkreis",32063
+2019,08336,"Lörrach, Landkreis",27845
+2020,08336,"Lörrach, Landkreis",28076
+2021,08336,"Lörrach, Landkreis",28218
+2022,08336,"Lörrach, Landkreis",30127
+2023,08336,"Lörrach, Landkreis",31925
+2024,08336,"Lörrach, Landkreis",33125
+2019,08337,"Waldshut, Landkreis",26431
+2020,08337,"Waldshut, Landkreis",26548
+2021,08337,"Waldshut, Landkreis",26561
+2022,08337,"Waldshut, Landkreis",29154
+2023,08337,"Waldshut, Landkreis",30777
+2024,08337,"Waldshut, Landkreis",31956
+2019,08415,"Reutlingen, Landkreis",26046
+2020,08415,"Reutlingen, Landkreis",25719
+2021,08415,"Reutlingen, Landkreis",26623
+2022,08415,"Reutlingen, Landkreis",28741
+2023,08415,"Reutlingen, Landkreis",30312
+2024,08415,"Reutlingen, Landkreis",31431
+2019,08416,"Tübingen, Landkreis",25291
+2020,08416,"Tübingen, Landkreis",25170
+2021,08416,"Tübingen, Landkreis",26190
+2022,08416,"Tübingen, Landkreis",28340
+2023,08416,"Tübingen, Landkreis",29862
+2024,08416,"Tübingen, Landkreis",30993
+2019,08417,Zollernalbkreis,26914
+2020,08417,Zollernalbkreis,26736
+2021,08417,Zollernalbkreis,27169
+2022,08417,Zollernalbkreis,29366
+2023,08417,Zollernalbkreis,30794
+2024,08417,Zollernalbkreis,31841
+2019,08421,"Ulm, Universitätsstadt, Stadtkreis",27682
+2020,08421,"Ulm, Universitätsstadt, Stadtkreis",28084
+2021,08421,"Ulm, Universitätsstadt, Stadtkreis",29376
+2022,08421,"Ulm, Universitätsstadt, Stadtkreis",32691
+2023,08421,"Ulm, Universitätsstadt, Stadtkreis",33972
+2024,08421,"Ulm, Universitätsstadt, Stadtkreis",34682
+2019,08425,Alb-Donau-Kreis,26070
+2020,08425,Alb-Donau-Kreis,25720
+2021,08425,Alb-Donau-Kreis,26491
+2022,08425,Alb-Donau-Kreis,29020
+2023,08425,Alb-Donau-Kreis,30428
+2024,08425,Alb-Donau-Kreis,31463
+2019,08426,"Biberach, Landkreis",26363
+2020,08426,"Biberach, Landkreis",26144
+2021,08426,"Biberach, Landkreis",27279
+2022,08426,"Biberach, Landkreis",29400
+2023,08426,"Biberach, Landkreis",30731
+2024,08426,"Biberach, Landkreis",31771
+2019,08435,Bodenseekreis,28681
+2020,08435,Bodenseekreis,28143
+2021,08435,Bodenseekreis,29141
+2022,08435,Bodenseekreis,31556
+2023,08435,Bodenseekreis,33157
+2024,08435,Bodenseekreis,34252
+2019,08436,"Ravensburg, Landkreis",26111
+2020,08436,"Ravensburg, Landkreis",26183
+2021,08436,"Ravensburg, Landkreis",26993
+2022,08436,"Ravensburg, Landkreis",29129
+2023,08436,"Ravensburg, Landkreis",30442
+2024,08436,"Ravensburg, Landkreis",31351
+2019,08437,"Sigmaringen, Landkreis",24699
+2020,08437,"Sigmaringen, Landkreis",24727
+2021,08437,"Sigmaringen, Landkreis",25669
+2022,08437,"Sigmaringen, Landkreis",27597
+2023,08437,"Sigmaringen, Landkreis",29008
+2024,08437,"Sigmaringen, Landkreis",30195
+2019,09161,"Ingolstadt, Kreisfreie Stadt",25842
+2020,09161,"Ingolstadt, Kreisfreie Stadt",25704
+2021,09161,"Ingolstadt, Kreisfreie Stadt",25855
+2022,09161,"Ingolstadt, Kreisfreie Stadt",27874
+2023,09161,"Ingolstadt, Kreisfreie Stadt",29615
+2024,09161,"Ingolstadt, Kreisfreie Stadt",30762
+2019,09162,"München, Landeshauptstadt, Kreisfreie Stadt",35248
+2020,09162,"München, Landeshauptstadt, Kreisfreie Stadt",33502
+2021,09162,"München, Landeshauptstadt, Kreisfreie Stadt",33429
+2022,09162,"München, Landeshauptstadt, Kreisfreie Stadt",36583
+2023,09162,"München, Landeshauptstadt, Kreisfreie Stadt",39297
+2024,09162,"München, Landeshauptstadt, Kreisfreie Stadt",40309
+2019,09163,"Rosenheim, Kreisfreie Stadt",24558
+2020,09163,"Rosenheim, Kreisfreie Stadt",24459
+2021,09163,"Rosenheim, Kreisfreie Stadt",25048
+2022,09163,"Rosenheim, Kreisfreie Stadt",27487
+2023,09163,"Rosenheim, Kreisfreie Stadt",29102
+2024,09163,"Rosenheim, Kreisfreie Stadt",29799
+2019,09171,"Altötting, Landkreis",25411
+2020,09171,"Altötting, Landkreis",25219
+2021,09171,"Altötting, Landkreis",25963
+2022,09171,"Altötting, Landkreis",27967
+2023,09171,"Altötting, Landkreis",29523
+2024,09171,"Altötting, Landkreis",30567
+2019,09172,"Berchtesgadener Land, Landkreis",25745
+2020,09172,"Berchtesgadener Land, Landkreis",25393
+2021,09172,"Berchtesgadener Land, Landkreis",26134
+2022,09172,"Berchtesgadener Land, Landkreis",28937
+2023,09172,"Berchtesgadener Land, Landkreis",30328
+2024,09172,"Berchtesgadener Land, Landkreis",31147
+2019,09173,"Bad Tölz-Wolfratshausen, Landkreis",28360
+2020,09173,"Bad Tölz-Wolfratshausen, Landkreis",27951
+2021,09173,"Bad Tölz-Wolfratshausen, Landkreis",28626
+2022,09173,"Bad Tölz-Wolfratshausen, Landkreis",31606
+2023,09173,"Bad Tölz-Wolfratshausen, Landkreis",33422
+2024,09173,"Bad Tölz-Wolfratshausen, Landkreis",34391
+2019,09174,"Dachau, Landkreis",28412
+2020,09174,"Dachau, Landkreis",28348
+2021,09174,"Dachau, Landkreis",28808
+2022,09174,"Dachau, Landkreis",31398
+2023,09174,"Dachau, Landkreis",33567
+2024,09174,"Dachau, Landkreis",34742
+2019,09175,"Ebersberg, Landkreis",30605
+2020,09175,"Ebersberg, Landkreis",30201
+2021,09175,"Ebersberg, Landkreis",31266
+2022,09175,"Ebersberg, Landkreis",33987
+2023,09175,"Ebersberg, Landkreis",36203
+2024,09175,"Ebersberg, Landkreis",37338
+2019,09176,"Eichstätt, Landkreis",26390
+2020,09176,"Eichstätt, Landkreis",26132
+2021,09176,"Eichstätt, Landkreis",26348
+2022,09176,"Eichstätt, Landkreis",28576
+2023,09176,"Eichstätt, Landkreis",30448
+2024,09176,"Eichstätt, Landkreis",31713
+2019,09177,"Erding, Landkreis",27773
+2020,09177,"Erding, Landkreis",27365
+2021,09177,"Erding, Landkreis",28047
+2022,09177,"Erding, Landkreis",31031
+2023,09177,"Erding, Landkreis",32746
+2024,09177,"Erding, Landkreis",33827
+2019,09178,"Freising, Landkreis",26744
+2020,09178,"Freising, Landkreis",26403
+2021,09178,"Freising, Landkreis",26924
+2022,09178,"Freising, Landkreis",29842
+2023,09178,"Freising, Landkreis",31676
+2024,09178,"Freising, Landkreis",32786
+2019,09179,"Fürstenfeldbruck, Landkreis",28950
+2020,09179,"Fürstenfeldbruck, Landkreis",28839
+2021,09179,"Fürstenfeldbruck, Landkreis",29349
+2022,09179,"Fürstenfeldbruck, Landkreis",32118
+2023,09179,"Fürstenfeldbruck, Landkreis",34277
+2024,09179,"Fürstenfeldbruck, Landkreis",35398
+2019,09180,"Garmisch-Partenkirchen, Landkreis",27008
+2020,09180,"Garmisch-Partenkirchen, Landkreis",26703
+2021,09180,"Garmisch-Partenkirchen, Landkreis",27767
+2022,09180,"Garmisch-Partenkirchen, Landkreis",30810
+2023,09180,"Garmisch-Partenkirchen, Landkreis",32351
+2024,09180,"Garmisch-Partenkirchen, Landkreis",33266
+2019,09181,"Landsberg am Lech, Landkreis",29008
+2020,09181,"Landsberg am Lech, Landkreis",28203
+2021,09181,"Landsberg am Lech, Landkreis",29117
+2022,09181,"Landsberg am Lech, Landkreis",31916
+2023,09181,"Landsberg am Lech, Landkreis",33821
+2024,09181,"Landsberg am Lech, Landkreis",34622
+2019,09182,"Miesbach, Landkreis",34123
+2020,09182,"Miesbach, Landkreis",36226
+2021,09182,"Miesbach, Landkreis",36277
+2022,09182,"Miesbach, Landkreis",39982
+2023,09182,"Miesbach, Landkreis",42069
+2024,09182,"Miesbach, Landkreis",42749
+2019,09183,"Mühldorf a.Inn, Landkreis",25531
+2020,09183,"Mühldorf a.Inn, Landkreis",25399
+2021,09183,"Mühldorf a.Inn, Landkreis",26306
+2022,09183,"Mühldorf a.Inn, Landkreis",28930
+2023,09183,"Mühldorf a.Inn, Landkreis",30194
+2024,09183,"Mühldorf a.Inn, Landkreis",31107
+2019,09184,"München, Landkreis",34796
+2020,09184,"München, Landkreis",33821
+2021,09184,"München, Landkreis",34302
+2022,09184,"München, Landkreis",38689
+2023,09184,"München, Landkreis",41092
+2024,09184,"München, Landkreis",42034
+2019,09185,"Neuburg-Schrobenhausen, Landkreis",25865
+2020,09185,"Neuburg-Schrobenhausen, Landkreis",25722
+2021,09185,"Neuburg-Schrobenhausen, Landkreis",26056
+2022,09185,"Neuburg-Schrobenhausen, Landkreis",28425
+2023,09185,"Neuburg-Schrobenhausen, Landkreis",29950
+2024,09185,"Neuburg-Schrobenhausen, Landkreis",30939
+2019,09186,"Pfaffenhofen a.d.Ilm, Landkreis",27918
+2020,09186,"Pfaffenhofen a.d.Ilm, Landkreis",27631
+2021,09186,"Pfaffenhofen a.d.Ilm, Landkreis",27849
+2022,09186,"Pfaffenhofen a.d.Ilm, Landkreis",29967
+2023,09186,"Pfaffenhofen a.d.Ilm, Landkreis",31782
+2024,09186,"Pfaffenhofen a.d.Ilm, Landkreis",32781
+2019,09187,"Rosenheim, Landkreis",28287
+2020,09187,"Rosenheim, Landkreis",28423
+2021,09187,"Rosenheim, Landkreis",29849
+2022,09187,"Rosenheim, Landkreis",32439
+2023,09187,"Rosenheim, Landkreis",34121
+2024,09187,"Rosenheim, Landkreis",35027
+2019,09188,"Starnberg, Landkreis",38574
+2020,09188,"Starnberg, Landkreis",37218
+2021,09188,"Starnberg, Landkreis",38250
+2022,09188,"Starnberg, Landkreis",41713
+2023,09188,"Starnberg, Landkreis",44239
+2024,09188,"Starnberg, Landkreis",45082
+2019,09189,"Traunstein, Landkreis",27643
+2020,09189,"Traunstein, Landkreis",27469
+2021,09189,"Traunstein, Landkreis",28613
+2022,09189,"Traunstein, Landkreis",31957
+2023,09189,"Traunstein, Landkreis",33486
+2024,09189,"Traunstein, Landkreis",34111
+2019,09190,"Weilheim-Schongau, Landkreis",27654
+2020,09190,"Weilheim-Schongau, Landkreis",27198
+2021,09190,"Weilheim-Schongau, Landkreis",27959
+2022,09190,"Weilheim-Schongau, Landkreis",30058
+2023,09190,"Weilheim-Schongau, Landkreis",31729
+2024,09190,"Weilheim-Schongau, Landkreis",32632
+2019,09261,"Landshut, Kreisfreie Stadt",28757
+2020,09261,"Landshut, Kreisfreie Stadt",28622
+2021,09261,"Landshut, Kreisfreie Stadt",30006
+2022,09261,"Landshut, Kreisfreie Stadt",33094
+2023,09261,"Landshut, Kreisfreie Stadt",34602
+2024,09261,"Landshut, Kreisfreie Stadt",35006
+2019,09262,"Passau, Kreisfreie Stadt",23152
+2020,09262,"Passau, Kreisfreie Stadt",23178
+2021,09262,"Passau, Kreisfreie Stadt",24138
+2022,09262,"Passau, Kreisfreie Stadt",26613
+2023,09262,"Passau, Kreisfreie Stadt",27987
+2024,09262,"Passau, Kreisfreie Stadt",28828
+2019,09263,"Straubing, Kreisfreie Stadt",25499
+2020,09263,"Straubing, Kreisfreie Stadt",24517
+2021,09263,"Straubing, Kreisfreie Stadt",25516
+2022,09263,"Straubing, Kreisfreie Stadt",27582
+2023,09263,"Straubing, Kreisfreie Stadt",28634
+2024,09263,"Straubing, Kreisfreie Stadt",29104
+2019,09271,"Deggendorf, Landkreis",25787
+2020,09271,"Deggendorf, Landkreis",25618
+2021,09271,"Deggendorf, Landkreis",27907
+2022,09271,"Deggendorf, Landkreis",28809
+2023,09271,"Deggendorf, Landkreis",30048
+2024,09271,"Deggendorf, Landkreis",30883
+2019,09272,"Freyung-Grafenau, Landkreis",24134
+2020,09272,"Freyung-Grafenau, Landkreis",23436
+2021,09272,"Freyung-Grafenau, Landkreis",24145
+2022,09272,"Freyung-Grafenau, Landkreis",26370
+2023,09272,"Freyung-Grafenau, Landkreis",27959
+2024,09272,"Freyung-Grafenau, Landkreis",28990
+2019,09273,"Kelheim, Landkreis",25711
+2020,09273,"Kelheim, Landkreis",25520
+2021,09273,"Kelheim, Landkreis",25763
+2022,09273,"Kelheim, Landkreis",29074
+2023,09273,"Kelheim, Landkreis",30549
+2024,09273,"Kelheim, Landkreis",31468
+2019,09274,"Landshut, Landkreis",26723
+2020,09274,"Landshut, Landkreis",26434
+2021,09274,"Landshut, Landkreis",27249
+2022,09274,"Landshut, Landkreis",30207
+2023,09274,"Landshut, Landkreis",31848
+2024,09274,"Landshut, Landkreis",32914
+2019,09275,"Passau, Landkreis",24634
+2020,09275,"Passau, Landkreis",24036
+2021,09275,"Passau, Landkreis",24764
+2022,09275,"Passau, Landkreis",27508
+2023,09275,"Passau, Landkreis",28811
+2024,09275,"Passau, Landkreis",29754
+2019,09276,"Regen, Landkreis",24005
+2020,09276,"Regen, Landkreis",23695
+2021,09276,"Regen, Landkreis",24149
+2022,09276,"Regen, Landkreis",26649
+2023,09276,"Regen, Landkreis",28096
+2024,09276,"Regen, Landkreis",29233
+2019,09277,"Rottal-Inn, Landkreis",26175
+2020,09277,"Rottal-Inn, Landkreis",25835
+2021,09277,"Rottal-Inn, Landkreis",26508
+2022,09277,"Rottal-Inn, Landkreis",29565
+2023,09277,"Rottal-Inn, Landkreis",30796
+2024,09277,"Rottal-Inn, Landkreis",31709
+2019,09278,"Straubing-Bogen, Landkreis",25592
+2020,09278,"Straubing-Bogen, Landkreis",25085
+2021,09278,"Straubing-Bogen, Landkreis",25706
+2022,09278,"Straubing-Bogen, Landkreis",28899
+2023,09278,"Straubing-Bogen, Landkreis",30250
+2024,09278,"Straubing-Bogen, Landkreis",31240
+2019,09279,"Dingolfing-Landau, Landkreis",26607
+2020,09279,"Dingolfing-Landau, Landkreis",25911
+2021,09279,"Dingolfing-Landau, Landkreis",26277
+2022,09279,"Dingolfing-Landau, Landkreis",29613
+2023,09279,"Dingolfing-Landau, Landkreis",31111
+2024,09279,"Dingolfing-Landau, Landkreis",32116
+2019,09361,"Amberg, Kreisfreie Stadt",24227
+2020,09361,"Amberg, Kreisfreie Stadt",23520
+2021,09361,"Amberg, Kreisfreie Stadt",24168
+2022,09361,"Amberg, Kreisfreie Stadt",25426
+2023,09361,"Amberg, Kreisfreie Stadt",27108
+2024,09361,"Amberg, Kreisfreie Stadt",28138
+2019,09362,"Regensburg, Kreisfreie Stadt",25970
+2020,09362,"Regensburg, Kreisfreie Stadt",26496
+2021,09362,"Regensburg, Kreisfreie Stadt",27896
+2022,09362,"Regensburg, Kreisfreie Stadt",28866
+2023,09362,"Regensburg, Kreisfreie Stadt",30340
+2024,09362,"Regensburg, Kreisfreie Stadt",31144
+2019,09363,"Weiden i.d.OPf., Kreisfreie Stadt",23558
+2020,09363,"Weiden i.d.OPf., Kreisfreie Stadt",23994
+2021,09363,"Weiden i.d.OPf., Kreisfreie Stadt",24230
+2022,09363,"Weiden i.d.OPf., Kreisfreie Stadt",27552
+2023,09363,"Weiden i.d.OPf., Kreisfreie Stadt",29457
+2024,09363,"Weiden i.d.OPf., Kreisfreie Stadt",30212
+2019,09371,"Amberg-Sulzbach, Landkreis",25007
+2020,09371,"Amberg-Sulzbach, Landkreis",24725
+2021,09371,"Amberg-Sulzbach, Landkreis",25116
+2022,09371,"Amberg-Sulzbach, Landkreis",26824
+2023,09371,"Amberg-Sulzbach, Landkreis",28514
+2024,09371,"Amberg-Sulzbach, Landkreis",29671
+2019,09372,"Cham, Landkreis",24693
+2020,09372,"Cham, Landkreis",24973
+2021,09372,"Cham, Landkreis",25627
+2022,09372,"Cham, Landkreis",28058
+2023,09372,"Cham, Landkreis",29313
+2024,09372,"Cham, Landkreis",30192
+2019,09373,"Neumarkt i.d.OPf., Landkreis",25956
+2020,09373,"Neumarkt i.d.OPf., Landkreis",25995
+2021,09373,"Neumarkt i.d.OPf., Landkreis",26961
+2022,09373,"Neumarkt i.d.OPf., Landkreis",29231
+2023,09373,"Neumarkt i.d.OPf., Landkreis",30623
+2024,09373,"Neumarkt i.d.OPf., Landkreis",31592
+2019,09374,"Neustadt a.d.Waldnaab, Landkreis",23759
+2020,09374,"Neustadt a.d.Waldnaab, Landkreis",23636
+2021,09374,"Neustadt a.d.Waldnaab, Landkreis",24364
+2022,09374,"Neustadt a.d.Waldnaab, Landkreis",26480
+2023,09374,"Neustadt a.d.Waldnaab, Landkreis",27982
+2024,09374,"Neustadt a.d.Waldnaab, Landkreis",29127
+2019,09375,"Regensburg, Landkreis",26475
+2020,09375,"Regensburg, Landkreis",26540
+2021,09375,"Regensburg, Landkreis",27140
+2022,09375,"Regensburg, Landkreis",29478
+2023,09375,"Regensburg, Landkreis",31124
+2024,09375,"Regensburg, Landkreis",32062
+2019,09376,"Schwandorf, Landkreis",24696
+2020,09376,"Schwandorf, Landkreis",24527
+2021,09376,"Schwandorf, Landkreis",25204
+2022,09376,"Schwandorf, Landkreis",27187
+2023,09376,"Schwandorf, Landkreis",28725
+2024,09376,"Schwandorf, Landkreis",29762
+2019,09377,"Tirschenreuth, Landkreis",24243
+2020,09377,"Tirschenreuth, Landkreis",24088
+2021,09377,"Tirschenreuth, Landkreis",26596
+2022,09377,"Tirschenreuth, Landkreis",28505
+2023,09377,"Tirschenreuth, Landkreis",29964
+2024,09377,"Tirschenreuth, Landkreis",31065
+2019,09461,"Bamberg, Kreisfreie Stadt",25555
+2020,09461,"Bamberg, Kreisfreie Stadt",25240
+2021,09461,"Bamberg, Kreisfreie Stadt",26530
+2022,09461,"Bamberg, Kreisfreie Stadt",28018
+2023,09461,"Bamberg, Kreisfreie Stadt",29391
+2024,09461,"Bamberg, Kreisfreie Stadt",29941
+2019,09462,"Bayreuth, Kreisfreie Stadt",23024
+2020,09462,"Bayreuth, Kreisfreie Stadt",23048
+2021,09462,"Bayreuth, Kreisfreie Stadt",24443
+2022,09462,"Bayreuth, Kreisfreie Stadt",26770
+2023,09462,"Bayreuth, Kreisfreie Stadt",28474
+2024,09462,"Bayreuth, Kreisfreie Stadt",29422
+2019,09463,"Coburg, Kreisfreie Stadt",26633
+2020,09463,"Coburg, Kreisfreie Stadt",27137
+2021,09463,"Coburg, Kreisfreie Stadt",27925
+2022,09463,"Coburg, Kreisfreie Stadt",29411
+2023,09463,"Coburg, Kreisfreie Stadt",30926
+2024,09463,"Coburg, Kreisfreie Stadt",31922
+2019,09464,"Hof, Kreisfreie Stadt",21666
+2020,09464,"Hof, Kreisfreie Stadt",22092
+2021,09464,"Hof, Kreisfreie Stadt",23221
+2022,09464,"Hof, Kreisfreie Stadt",25116
+2023,09464,"Hof, Kreisfreie Stadt",26326
+2024,09464,"Hof, Kreisfreie Stadt",27224
+2019,09471,"Bamberg, Landkreis",24850
+2020,09471,"Bamberg, Landkreis",24917
+2021,09471,"Bamberg, Landkreis",25354
+2022,09471,"Bamberg, Landkreis",27936
+2023,09471,"Bamberg, Landkreis",29730
+2024,09471,"Bamberg, Landkreis",30899
+2019,09472,"Bayreuth, Landkreis",24496
+2020,09472,"Bayreuth, Landkreis",24717
+2021,09472,"Bayreuth, Landkreis",25321
+2022,09472,"Bayreuth, Landkreis",27317
+2023,09472,"Bayreuth, Landkreis",29139
+2024,09472,"Bayreuth, Landkreis",30416
+2019,09473,"Coburg, Landkreis",25315
+2020,09473,"Coburg, Landkreis",26536
+2021,09473,"Coburg, Landkreis",26257
+2022,09473,"Coburg, Landkreis",28389
+2023,09473,"Coburg, Landkreis",30360
+2024,09473,"Coburg, Landkreis",31605
+2019,09474,"Forchheim, Landkreis",26529
+2020,09474,"Forchheim, Landkreis",26717
+2021,09474,"Forchheim, Landkreis",27226
+2022,09474,"Forchheim, Landkreis",30032
+2023,09474,"Forchheim, Landkreis",32087
+2024,09474,"Forchheim, Landkreis",33424
+2019,09475,"Hof, Landkreis",23735
+2020,09475,"Hof, Landkreis",23901
+2021,09475,"Hof, Landkreis",24493
+2022,09475,"Hof, Landkreis",26567
+2023,09475,"Hof, Landkreis",28313
+2024,09475,"Hof, Landkreis",29620
+2019,09476,"Kronach, Landkreis",24632
+2020,09476,"Kronach, Landkreis",24775
+2021,09476,"Kronach, Landkreis",26336
+2022,09476,"Kronach, Landkreis",28702
+2023,09476,"Kronach, Landkreis",30465
+2024,09476,"Kronach, Landkreis",31754
+2019,09477,"Kulmbach, Landkreis",25526
+2020,09477,"Kulmbach, Landkreis",25009
+2021,09477,"Kulmbach, Landkreis",25723
+2022,09477,"Kulmbach, Landkreis",29508
+2023,09477,"Kulmbach, Landkreis",31635
+2024,09477,"Kulmbach, Landkreis",32626
+2019,09478,"Lichtenfels, Landkreis",24097
+2020,09478,"Lichtenfels, Landkreis",23791
+2021,09478,"Lichtenfels, Landkreis",24399
+2022,09478,"Lichtenfels, Landkreis",26277
+2023,09478,"Lichtenfels, Landkreis",27808
+2024,09478,"Lichtenfels, Landkreis",28978
+2019,09479,"Wunsiedel i.Fichtelgebirge, Landkreis",25786
+2020,09479,"Wunsiedel i.Fichtelgebirge, Landkreis",25978
+2021,09479,"Wunsiedel i.Fichtelgebirge, Landkreis",28838
+2022,09479,"Wunsiedel i.Fichtelgebirge, Landkreis",31960
+2023,09479,"Wunsiedel i.Fichtelgebirge, Landkreis",33309
+2024,09479,"Wunsiedel i.Fichtelgebirge, Landkreis",34299
+2019,09561,"Ansbach, Kreisfreie Stadt",24038
+2020,09561,"Ansbach, Kreisfreie Stadt",24097
+2021,09561,"Ansbach, Kreisfreie Stadt",25047
+2022,09561,"Ansbach, Kreisfreie Stadt",26172
+2023,09561,"Ansbach, Kreisfreie Stadt",28038
+2024,09561,"Ansbach, Kreisfreie Stadt",28869
+2019,09562,"Erlangen, Kreisfreie Stadt",27045
+2020,09562,"Erlangen, Kreisfreie Stadt",26850
+2021,09562,"Erlangen, Kreisfreie Stadt",27424
+2022,09562,"Erlangen, Kreisfreie Stadt",28974
+2023,09562,"Erlangen, Kreisfreie Stadt",30883
+2024,09562,"Erlangen, Kreisfreie Stadt",32132
+2019,09563,"Fürth, Kreisfreie Stadt",24907
+2020,09563,"Fürth, Kreisfreie Stadt",24426
+2021,09563,"Fürth, Kreisfreie Stadt",28613
+2022,09563,"Fürth, Kreisfreie Stadt",26825
+2023,09563,"Fürth, Kreisfreie Stadt",28509
+2024,09563,"Fürth, Kreisfreie Stadt",29522
+2019,09564,"Nürnberg, Kreisfreie Stadt",23639
+2020,09564,"Nürnberg, Kreisfreie Stadt",23382
+2021,09564,"Nürnberg, Kreisfreie Stadt",23935
+2022,09564,"Nürnberg, Kreisfreie Stadt",26290
+2023,09564,"Nürnberg, Kreisfreie Stadt",27936
+2024,09564,"Nürnberg, Kreisfreie Stadt",28922
+2019,09565,"Schwabach, Kreisfreie Stadt",28674
+2020,09565,"Schwabach, Kreisfreie Stadt",27723
+2021,09565,"Schwabach, Kreisfreie Stadt",28199
+2022,09565,"Schwabach, Kreisfreie Stadt",30251
+2023,09565,"Schwabach, Kreisfreie Stadt",32066
+2024,09565,"Schwabach, Kreisfreie Stadt",33214
+2019,09571,"Ansbach, Landkreis",25575
+2020,09571,"Ansbach, Landkreis",25497
+2021,09571,"Ansbach, Landkreis",26155
+2022,09571,"Ansbach, Landkreis",28804
+2023,09571,"Ansbach, Landkreis",30225
+2024,09571,"Ansbach, Landkreis",31187
+2019,09572,"Erlangen-Höchstadt, Landkreis",29990
+2020,09572,"Erlangen-Höchstadt, Landkreis",29364
+2021,09572,"Erlangen-Höchstadt, Landkreis",32622
+2022,09572,"Erlangen-Höchstadt, Landkreis",31509
+2023,09572,"Erlangen-Höchstadt, Landkreis",33787
+2024,09572,"Erlangen-Höchstadt, Landkreis",35104
+2019,09573,"Fürth, Landkreis",27961
+2020,09573,"Fürth, Landkreis",27793
+2021,09573,"Fürth, Landkreis",28706
+2022,09573,"Fürth, Landkreis",30515
+2023,09573,"Fürth, Landkreis",32607
+2024,09573,"Fürth, Landkreis",33892
+2019,09574,"Nürnberger Land, Landkreis",28117
+2020,09574,"Nürnberger Land, Landkreis",27511
+2021,09574,"Nürnberger Land, Landkreis",28614
+2022,09574,"Nürnberger Land, Landkreis",31121
+2023,09574,"Nürnberger Land, Landkreis",33191
+2024,09574,"Nürnberger Land, Landkreis",34415
+2019,09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",25450
+2020,09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",25153
+2021,09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",25951
+2022,09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",29167
+2023,09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",30617
+2024,09575,"Neustadt a.d.Aisch-Bad Windsheim, Landkreis",31733
+2019,09576,"Roth, Landkreis",26613
+2020,09576,"Roth, Landkreis",26696
+2021,09576,"Roth, Landkreis",27568
+2022,09576,"Roth, Landkreis",29852
+2023,09576,"Roth, Landkreis",31627
+2024,09576,"Roth, Landkreis",32708
+2019,09577,"Weißenburg-Gunzenhausen, Landkreis",24858
+2020,09577,"Weißenburg-Gunzenhausen, Landkreis",24619
+2021,09577,"Weißenburg-Gunzenhausen, Landkreis",25282
+2022,09577,"Weißenburg-Gunzenhausen, Landkreis",27461
+2023,09577,"Weißenburg-Gunzenhausen, Landkreis",28973
+2024,09577,"Weißenburg-Gunzenhausen, Landkreis",30099
+2019,09661,"Aschaffenburg, Kreisfreie Stadt",26007
+2020,09661,"Aschaffenburg, Kreisfreie Stadt",25246
+2021,09661,"Aschaffenburg, Kreisfreie Stadt",26279
+2022,09661,"Aschaffenburg, Kreisfreie Stadt",28807
+2023,09661,"Aschaffenburg, Kreisfreie Stadt",30504
+2024,09661,"Aschaffenburg, Kreisfreie Stadt",31394
+2019,09662,"Schweinfurt, Kreisfreie Stadt",23292
+2020,09662,"Schweinfurt, Kreisfreie Stadt",23370
+2021,09662,"Schweinfurt, Kreisfreie Stadt",23712
+2022,09662,"Schweinfurt, Kreisfreie Stadt",25461
+2023,09662,"Schweinfurt, Kreisfreie Stadt",26752
+2024,09662,"Schweinfurt, Kreisfreie Stadt",27682
+2019,09663,"Würzburg, Kreisfreie Stadt",24617
+2020,09663,"Würzburg, Kreisfreie Stadt",23943
+2021,09663,"Würzburg, Kreisfreie Stadt",24898
+2022,09663,"Würzburg, Kreisfreie Stadt",26617
+2023,09663,"Würzburg, Kreisfreie Stadt",28380
+2024,09663,"Würzburg, Kreisfreie Stadt",29172
+2019,09671,"Aschaffenburg, Landkreis",26925
+2020,09671,"Aschaffenburg, Landkreis",26681
+2021,09671,"Aschaffenburg, Landkreis",27473
+2022,09671,"Aschaffenburg, Landkreis",29705
+2023,09671,"Aschaffenburg, Landkreis",31785
+2024,09671,"Aschaffenburg, Landkreis",33043
+2019,09672,"Bad Kissingen, Landkreis",25280
+2020,09672,"Bad Kissingen, Landkreis",25154
+2021,09672,"Bad Kissingen, Landkreis",25771
+2022,09672,"Bad Kissingen, Landkreis",28689
+2023,09672,"Bad Kissingen, Landkreis",30349
+2024,09672,"Bad Kissingen, Landkreis",31364
+2019,09673,"Rhön-Grabfeld, Landkreis",24817
+2020,09673,"Rhön-Grabfeld, Landkreis",24647
+2021,09673,"Rhön-Grabfeld, Landkreis",30756
+2022,09673,"Rhön-Grabfeld, Landkreis",27474
+2023,09673,"Rhön-Grabfeld, Landkreis",29144
+2024,09673,"Rhön-Grabfeld, Landkreis",30207
+2019,09674,"Haßberge, Landkreis",24287
+2020,09674,"Haßberge, Landkreis",24345
+2021,09674,"Haßberge, Landkreis",25531
+2022,09674,"Haßberge, Landkreis",27329
+2023,09674,"Haßberge, Landkreis",29019
+2024,09674,"Haßberge, Landkreis",30157
+2019,09675,"Kitzingen, Landkreis",25793
+2020,09675,"Kitzingen, Landkreis",25831
+2021,09675,"Kitzingen, Landkreis",26457
+2022,09675,"Kitzingen, Landkreis",28703
+2023,09675,"Kitzingen, Landkreis",30237
+2024,09675,"Kitzingen, Landkreis",31131
+2019,09676,"Miltenberg, Landkreis",25097
+2020,09676,"Miltenberg, Landkreis",25207
+2021,09676,"Miltenberg, Landkreis",26015
+2022,09676,"Miltenberg, Landkreis",27982
+2023,09676,"Miltenberg, Landkreis",29792
+2024,09676,"Miltenberg, Landkreis",30916
+2019,09677,"Main-Spessart, Landkreis",25336
+2020,09677,"Main-Spessart, Landkreis",25275
+2021,09677,"Main-Spessart, Landkreis",25978
+2022,09677,"Main-Spessart, Landkreis",27842
+2023,09677,"Main-Spessart, Landkreis",29703
+2024,09677,"Main-Spessart, Landkreis",31058
+2019,09678,"Schweinfurt, Landkreis",24718
+2020,09678,"Schweinfurt, Landkreis",24733
+2021,09678,"Schweinfurt, Landkreis",25368
+2022,09678,"Schweinfurt, Landkreis",27349
+2023,09678,"Schweinfurt, Landkreis",29361
+2024,09678,"Schweinfurt, Landkreis",30794
+2019,09679,"Würzburg, Landkreis",26076
+2020,09679,"Würzburg, Landkreis",26004
+2021,09679,"Würzburg, Landkreis",27137
+2022,09679,"Würzburg, Landkreis",29501
+2023,09679,"Würzburg, Landkreis",31320
+2024,09679,"Würzburg, Landkreis",32307
+2019,09761,"Augsburg, Kreisfreie Stadt",22128
+2020,09761,"Augsburg, Kreisfreie Stadt",22199
+2021,09761,"Augsburg, Kreisfreie Stadt",22845
+2022,09761,"Augsburg, Kreisfreie Stadt",24477
+2023,09761,"Augsburg, Kreisfreie Stadt",26053
+2024,09761,"Augsburg, Kreisfreie Stadt",26981
+2019,09762,"Kaufbeuren, Kreisfreie Stadt",25281
+2020,09762,"Kaufbeuren, Kreisfreie Stadt",24315
+2021,09762,"Kaufbeuren, Kreisfreie Stadt",24902
+2022,09762,"Kaufbeuren, Kreisfreie Stadt",27109
+2023,09762,"Kaufbeuren, Kreisfreie Stadt",28652
+2024,09762,"Kaufbeuren, Kreisfreie Stadt",29474
+2019,09763,"Kempten (Allgäu), Kreisfreie Stadt",25247
+2020,09763,"Kempten (Allgäu), Kreisfreie Stadt",25286
+2021,09763,"Kempten (Allgäu), Kreisfreie Stadt",26326
+2022,09763,"Kempten (Allgäu), Kreisfreie Stadt",29051
+2023,09763,"Kempten (Allgäu), Kreisfreie Stadt",30741
+2024,09763,"Kempten (Allgäu), Kreisfreie Stadt",31377
+2019,09764,"Memmingen, Kreisfreie Stadt",28867
+2020,09764,"Memmingen, Kreisfreie Stadt",27243
+2021,09764,"Memmingen, Kreisfreie Stadt",28055
+2022,09764,"Memmingen, Kreisfreie Stadt",30437
+2023,09764,"Memmingen, Kreisfreie Stadt",31688
+2024,09764,"Memmingen, Kreisfreie Stadt",32618
+2019,09771,"Aichach-Friedberg, Landkreis",27787
+2020,09771,"Aichach-Friedberg, Landkreis",28499
+2021,09771,"Aichach-Friedberg, Landkreis",28210
+2022,09771,"Aichach-Friedberg, Landkreis",31498
+2023,09771,"Aichach-Friedberg, Landkreis",33026
+2024,09771,"Aichach-Friedberg, Landkreis",33970
+2019,09772,"Augsburg, Landkreis",26834
+2020,09772,"Augsburg, Landkreis",26805
+2021,09772,"Augsburg, Landkreis",27316
+2022,09772,"Augsburg, Landkreis",29317
+2023,09772,"Augsburg, Landkreis",31060
+2024,09772,"Augsburg, Landkreis",32076
+2019,09773,"Dillingen a.d.Donau, Landkreis",26899
+2020,09773,"Dillingen a.d.Donau, Landkreis",26319
+2021,09773,"Dillingen a.d.Donau, Landkreis",26938
+2022,09773,"Dillingen a.d.Donau, Landkreis",29859
+2023,09773,"Dillingen a.d.Donau, Landkreis",31279
+2024,09773,"Dillingen a.d.Donau, Landkreis",32193
+2019,09774,"Günzburg, Landkreis",26558
+2020,09774,"Günzburg, Landkreis",26852
+2021,09774,"Günzburg, Landkreis",27030
+2022,09774,"Günzburg, Landkreis",30552
+2023,09774,"Günzburg, Landkreis",31856
+2024,09774,"Günzburg, Landkreis",32716
+2019,09775,"Neu-Ulm, Landkreis",26013
+2020,09775,"Neu-Ulm, Landkreis",25810
+2021,09775,"Neu-Ulm, Landkreis",26675
+2022,09775,"Neu-Ulm, Landkreis",28699
+2023,09775,"Neu-Ulm, Landkreis",30256
+2024,09775,"Neu-Ulm, Landkreis",31178
+2019,09776,"Lindau (Bodensee), Landkreis",27665
+2020,09776,"Lindau (Bodensee), Landkreis",26963
+2021,09776,"Lindau (Bodensee), Landkreis",27724
+2022,09776,"Lindau (Bodensee), Landkreis",30430
+2023,09776,"Lindau (Bodensee), Landkreis",32136
+2024,09776,"Lindau (Bodensee), Landkreis",33030
+2019,09777,"Ostallgäu, Landkreis",26622
+2020,09777,"Ostallgäu, Landkreis",26539
+2021,09777,"Ostallgäu, Landkreis",27416
+2022,09777,"Ostallgäu, Landkreis",31778
+2023,09777,"Ostallgäu, Landkreis",33296
+2024,09777,"Ostallgäu, Landkreis",34042
+2019,09778,"Unterallgäu, Landkreis",27791
+2020,09778,"Unterallgäu, Landkreis",27636
+2021,09778,"Unterallgäu, Landkreis",28795
+2022,09778,"Unterallgäu, Landkreis",31492
+2023,09778,"Unterallgäu, Landkreis",32728
+2024,09778,"Unterallgäu, Landkreis",33356
+2019,09779,"Donau-Ries, Landkreis",27377
+2020,09779,"Donau-Ries, Landkreis",28226
+2021,09779,"Donau-Ries, Landkreis",28798
+2022,09779,"Donau-Ries, Landkreis",30534
+2023,09779,"Donau-Ries, Landkreis",32049
+2024,09779,"Donau-Ries, Landkreis",32976
+2019,09780,"Oberallgäu, Landkreis",27691
+2020,09780,"Oberallgäu, Landkreis",27295
+2021,09780,"Oberallgäu, Landkreis",27997
+2022,09780,"Oberallgäu, Landkreis",31954
+2023,09780,"Oberallgäu, Landkreis",33515
+2024,09780,"Oberallgäu, Landkreis",34226
+2019,11000,Berlin,22769
+2020,11000,Berlin,22967
+2021,11000,Berlin,23634
+2022,11000,Berlin,25479
+2023,11000,Berlin,26684
+2024,11000,Berlin,27595
+2019,12051,"Brandenburg an der Havel, Kreisfreie Stadt",19905
+2020,12051,"Brandenburg an der Havel, Kreisfreie Stadt",20609
+2021,12051,"Brandenburg an der Havel, Kreisfreie Stadt",21068
+2022,12051,"Brandenburg an der Havel, Kreisfreie Stadt",22034
+2023,12051,"Brandenburg an der Havel, Kreisfreie Stadt",23213
+2024,12051,"Brandenburg an der Havel, Kreisfreie Stadt",24321
+2019,12052,"Cottbus, Kreisfreie Stadt",21230
+2020,12052,"Cottbus, Kreisfreie Stadt",22261
+2021,12052,"Cottbus, Kreisfreie Stadt",22757
+2022,12052,"Cottbus, Kreisfreie Stadt",24140
+2023,12052,"Cottbus, Kreisfreie Stadt",25426
+2024,12052,"Cottbus, Kreisfreie Stadt",26447
+2019,12053,"Frankfurt (Oder), Kreisfreie Stadt",19772
+2020,12053,"Frankfurt (Oder), Kreisfreie Stadt",20588
+2021,12053,"Frankfurt (Oder), Kreisfreie Stadt",21002
+2022,12053,"Frankfurt (Oder), Kreisfreie Stadt",22038
+2023,12053,"Frankfurt (Oder), Kreisfreie Stadt",23005
+2024,12053,"Frankfurt (Oder), Kreisfreie Stadt",24023
+2019,12054,"Potsdam, Kreisfreie Stadt",22714
+2020,12054,"Potsdam, Kreisfreie Stadt",23521
+2021,12054,"Potsdam, Kreisfreie Stadt",24464
+2022,12054,"Potsdam, Kreisfreie Stadt",26040
+2023,12054,"Potsdam, Kreisfreie Stadt",27374
+2024,12054,"Potsdam, Kreisfreie Stadt",28453
+2019,12060,"Barnim, Landkreis",22627
+2020,12060,"Barnim, Landkreis",23394
+2021,12060,"Barnim, Landkreis",24031
+2022,12060,"Barnim, Landkreis",25526
+2023,12060,"Barnim, Landkreis",26744
+2024,12060,"Barnim, Landkreis",27890
+2019,12061,"Dahme-Spreewald, Landkreis",23513
+2020,12061,"Dahme-Spreewald, Landkreis",24162
+2021,12061,"Dahme-Spreewald, Landkreis",24453
+2022,12061,"Dahme-Spreewald, Landkreis",26509
+2023,12061,"Dahme-Spreewald, Landkreis",27419
+2024,12061,"Dahme-Spreewald, Landkreis",28458
+2019,12062,"Elbe-Elster, Landkreis",20798
+2020,12062,"Elbe-Elster, Landkreis",21524
+2021,12062,"Elbe-Elster, Landkreis",21907
+2022,12062,"Elbe-Elster, Landkreis",23403
+2023,12062,"Elbe-Elster, Landkreis",24590
+2024,12062,"Elbe-Elster, Landkreis",25852
+2019,12063,"Havelland, Landkreis",22638
+2020,12063,"Havelland, Landkreis",23313
+2021,12063,"Havelland, Landkreis",23847
+2022,12063,"Havelland, Landkreis",25325
+2023,12063,"Havelland, Landkreis",26430
+2024,12063,"Havelland, Landkreis",27406
+2019,12064,"Märkisch-Oderland, Landkreis",22694
+2020,12064,"Märkisch-Oderland, Landkreis",23530
+2021,12064,"Märkisch-Oderland, Landkreis",23817
+2022,12064,"Märkisch-Oderland, Landkreis",25584
+2023,12064,"Märkisch-Oderland, Landkreis",26751
+2024,12064,"Märkisch-Oderland, Landkreis",27944
+2019,12065,"Oberhavel, Landkreis",23453
+2020,12065,"Oberhavel, Landkreis",24104
+2021,12065,"Oberhavel, Landkreis",24688
+2022,12065,"Oberhavel, Landkreis",26455
+2023,12065,"Oberhavel, Landkreis",27772
+2024,12065,"Oberhavel, Landkreis",29017
+2019,12066,"Oberspreewald-Lausitz, Landkreis",21146
+2020,12066,"Oberspreewald-Lausitz, Landkreis",21924
+2021,12066,"Oberspreewald-Lausitz, Landkreis",22113
+2022,12066,"Oberspreewald-Lausitz, Landkreis",23720
+2023,12066,"Oberspreewald-Lausitz, Landkreis",25043
+2024,12066,"Oberspreewald-Lausitz, Landkreis",26353
+2019,12067,"Oder-Spree, Landkreis",22570
+2020,12067,"Oder-Spree, Landkreis",23193
+2021,12067,"Oder-Spree, Landkreis",23714
+2022,12067,"Oder-Spree, Landkreis",25196
+2023,12067,"Oder-Spree, Landkreis",26330
+2024,12067,"Oder-Spree, Landkreis",27508
+2019,12068,"Ostprignitz-Ruppin, Landkreis",20902
+2020,12068,"Ostprignitz-Ruppin, Landkreis",21688
+2021,12068,"Ostprignitz-Ruppin, Landkreis",22136
+2022,12068,"Ostprignitz-Ruppin, Landkreis",23944
+2023,12068,"Ostprignitz-Ruppin, Landkreis",24919
+2024,12068,"Ostprignitz-Ruppin, Landkreis",25994
+2019,12069,"Potsdam-Mittelmark, Landkreis",25207
+2020,12069,"Potsdam-Mittelmark, Landkreis",25817
+2021,12069,"Potsdam-Mittelmark, Landkreis",26251
+2022,12069,"Potsdam-Mittelmark, Landkreis",28011
+2023,12069,"Potsdam-Mittelmark, Landkreis",29327
+2024,12069,"Potsdam-Mittelmark, Landkreis",30536
+2019,12070,"Prignitz, Landkreis",21014
+2020,12070,"Prignitz, Landkreis",21677
+2021,12070,"Prignitz, Landkreis",21996
+2022,12070,"Prignitz, Landkreis",24042
+2023,12070,"Prignitz, Landkreis",24958
+2024,12070,"Prignitz, Landkreis",25983
+2019,12071,"Spree-Neiße, Landkreis",21945
+2020,12071,"Spree-Neiße, Landkreis",22836
+2021,12071,"Spree-Neiße, Landkreis",23313
+2022,12071,"Spree-Neiße, Landkreis",25250
+2023,12071,"Spree-Neiße, Landkreis",26542
+2024,12071,"Spree-Neiße, Landkreis",27849
+2019,12072,"Teltow-Fläming, Landkreis",22251
+2020,12072,"Teltow-Fläming, Landkreis",23234
+2021,12072,"Teltow-Fläming, Landkreis",23432
+2022,12072,"Teltow-Fläming, Landkreis",25431
+2023,12072,"Teltow-Fläming, Landkreis",26369
+2024,12072,"Teltow-Fläming, Landkreis",27249
+2019,12073,"Uckermark, Landkreis",20198
+2020,12073,"Uckermark, Landkreis",21002
+2021,12073,"Uckermark, Landkreis",21461
+2022,12073,"Uckermark, Landkreis",23253
+2023,12073,"Uckermark, Landkreis",24302
+2024,12073,"Uckermark, Landkreis",25362
+2019,04011,"Bremen, Kreisfreie Stadt",23252
+2020,04011,"Bremen, Kreisfreie Stadt",22832
+2021,04011,"Bremen, Kreisfreie Stadt",23263
+2022,04011,"Bremen, Kreisfreie Stadt",25345
+2023,04011,"Bremen, Kreisfreie Stadt",26469
+2024,04011,"Bremen, Kreisfreie Stadt",27374
+2019,04012,"Bremerhaven, Kreisfreie Stadt",18686
+2020,04012,"Bremerhaven, Kreisfreie Stadt",18903
+2021,04012,"Bremerhaven, Kreisfreie Stadt",19167
+2022,04012,"Bremerhaven, Kreisfreie Stadt",20251
+2023,04012,"Bremerhaven, Kreisfreie Stadt",21309
+2024,04012,"Bremerhaven, Kreisfreie Stadt",22433
+2019,02000,Hamburg,26728
+2020,02000,Hamburg,26207
+2021,02000,Hamburg,27079
+2022,02000,Hamburg,29535
+2023,02000,Hamburg,31257
+2024,02000,Hamburg,32004
+2019,06411,"Darmstadt, Wissenschaftsstadt, Kreisfreie Stadt",24102
+2020,06411,"Darmstadt, Wissenschaftsstadt, Kreisfreie Stadt",24341
+2021,06411,"Darmstadt, Wissenschaftsstadt, Kreisfreie Stadt",24713
+2022,06411,"Darmstadt, Wissenschaftsstadt, Kreisfreie Stadt",27186
+2023,06411,"Darmstadt, Wissenschaftsstadt, Kreisfreie Stadt",28825
+2024,06411,"Darmstadt, Wissenschaftsstadt, Kreisfreie Stadt",29989
+2019,06412,"Frankfurt am Main, Kreisfreie Stadt",25613
+2020,06412,"Frankfurt am Main, Kreisfreie Stadt",25271
+2021,06412,"Frankfurt am Main, Kreisfreie Stadt",27507
+2022,06412,"Frankfurt am Main, Kreisfreie Stadt",29681
+2023,06412,"Frankfurt am Main, Kreisfreie Stadt",31710
+2024,06412,"Frankfurt am Main, Kreisfreie Stadt",32746
+2019,06413,"Offenbach am Main, Kreisfreie Stadt",20697
+2020,06413,"Offenbach am Main, Kreisfreie Stadt",20222
+2021,06413,"Offenbach am Main, Kreisfreie Stadt",21329
+2022,06413,"Offenbach am Main, Kreisfreie Stadt",23369
+2023,06413,"Offenbach am Main, Kreisfreie Stadt",24737
+2024,06413,"Offenbach am Main, Kreisfreie Stadt",25805
+2019,06414,"Wiesbaden, Landeshauptstadt, Kreisfreie Stadt",25615
+2020,06414,"Wiesbaden, Landeshauptstadt, Kreisfreie Stadt",25127
+2021,06414,"Wiesbaden, Landeshauptstadt, Kreisfreie Stadt",30481
+2022,06414,"Wiesbaden, Landeshauptstadt, Kreisfreie Stadt",29151
+2023,06414,"Wiesbaden, Landeshauptstadt, Kreisfreie Stadt",30797
+2024,06414,"Wiesbaden, Landeshauptstadt, Kreisfreie Stadt",32142
+2019,06431,"Bergstraße, Landkreis",26049
+2020,06431,"Bergstraße, Landkreis",25979
+2021,06431,"Bergstraße, Landkreis",26969
+2022,06431,"Bergstraße, Landkreis",29405
+2023,06431,"Bergstraße, Landkreis",31242
+2024,06431,"Bergstraße, Landkreis",32635
+2019,06432,"Darmstadt-Dieburg, Landkreis",26079
+2020,06432,"Darmstadt-Dieburg, Landkreis",26032
+2021,06432,"Darmstadt-Dieburg, Landkreis",26906
+2022,06432,"Darmstadt-Dieburg, Landkreis",29030
+2023,06432,"Darmstadt-Dieburg, Landkreis",30933
+2024,06432,"Darmstadt-Dieburg, Landkreis",32261
+2019,06433,"Groß-Gerau, Landkreis",23882
+2020,06433,"Groß-Gerau, Landkreis",23540
+2021,06433,"Groß-Gerau, Landkreis",24891
+2022,06433,"Groß-Gerau, Landkreis",26386
+2023,06433,"Groß-Gerau, Landkreis",27994
+2024,06433,"Groß-Gerau, Landkreis",29403
+2019,06434,Hochtaunuskreis,33388
+2020,06434,Hochtaunuskreis,33683
+2021,06434,Hochtaunuskreis,35227
+2022,06434,Hochtaunuskreis,38124
+2023,06434,Hochtaunuskreis,41002
+2024,06434,Hochtaunuskreis,42283
+2019,06435,Main-Kinzig-Kreis,26257
+2020,06435,Main-Kinzig-Kreis,26141
+2021,06435,Main-Kinzig-Kreis,27270
+2022,06435,Main-Kinzig-Kreis,29735
+2023,06435,Main-Kinzig-Kreis,31315
+2024,06435,Main-Kinzig-Kreis,32511
+2019,06436,Main-Taunus-Kreis,30108
+2020,06436,Main-Taunus-Kreis,29710
+2021,06436,Main-Taunus-Kreis,30845
+2022,06436,Main-Taunus-Kreis,33533
+2023,06436,Main-Taunus-Kreis,36158
+2024,06436,Main-Taunus-Kreis,37708
+2019,06437,Odenwaldkreis,23793
+2020,06437,Odenwaldkreis,23986
+2021,06437,Odenwaldkreis,25064
+2022,06437,Odenwaldkreis,26751
+2023,06437,Odenwaldkreis,28459
+2024,06437,Odenwaldkreis,30063
+2019,06438,"Offenbach, Landkreis",26253
+2020,06438,"Offenbach, Landkreis",26004
+2021,06438,"Offenbach, Landkreis",27278
+2022,06438,"Offenbach, Landkreis",29302
+2023,06438,"Offenbach, Landkreis",31193
+2024,06438,"Offenbach, Landkreis",32550
+2019,06439,Rheingau-Taunus-Kreis,27560
+2020,06439,Rheingau-Taunus-Kreis,27215
+2021,06439,Rheingau-Taunus-Kreis,28608
+2022,06439,Rheingau-Taunus-Kreis,30621
+2023,06439,Rheingau-Taunus-Kreis,32593
+2024,06439,Rheingau-Taunus-Kreis,34226
+2019,06440,Wetteraukreis,26280
+2020,06440,Wetteraukreis,26370
+2021,06440,Wetteraukreis,27420
+2022,06440,Wetteraukreis,29459
+2023,06440,Wetteraukreis,31321
+2024,06440,Wetteraukreis,32594
+2019,06531,"Gießen, Landkreis",22962
+2020,06531,"Gießen, Landkreis",22967
+2021,06531,"Gießen, Landkreis",24086
+2022,06531,"Gießen, Landkreis",25845
+2023,06531,"Gießen, Landkreis",27204
+2024,06531,"Gießen, Landkreis",28433
+2019,06532,Lahn-Dill-Kreis,24166
+2020,06532,Lahn-Dill-Kreis,23901
+2021,06532,Lahn-Dill-Kreis,24708
+2022,06532,Lahn-Dill-Kreis,26311
+2023,06532,Lahn-Dill-Kreis,27656
+2024,06532,Lahn-Dill-Kreis,29080
+2019,06533,"Limburg-Weilburg, Landkreis",24247
+2020,06533,"Limburg-Weilburg, Landkreis",24393
+2021,06533,"Limburg-Weilburg, Landkreis",25200
+2022,06533,"Limburg-Weilburg, Landkreis",27551
+2023,06533,"Limburg-Weilburg, Landkreis",29050
+2024,06533,"Limburg-Weilburg, Landkreis",30536
+2019,06534,"Marburg-Biedenkopf, Landkreis",23163
+2020,06534,"Marburg-Biedenkopf, Landkreis",23284
+2021,06534,"Marburg-Biedenkopf, Landkreis",23929
+2022,06534,"Marburg-Biedenkopf, Landkreis",25975
+2023,06534,"Marburg-Biedenkopf, Landkreis",27572
+2024,06534,"Marburg-Biedenkopf, Landkreis",28919
+2019,06535,Vogelsbergkreis,24040
+2020,06535,Vogelsbergkreis,24205
+2021,06535,Vogelsbergkreis,25303
+2022,06535,Vogelsbergkreis,27352
+2023,06535,Vogelsbergkreis,28912
+2024,06535,Vogelsbergkreis,30241
+2019,06611,"Kassel, documenta-Stadt, Kreisfreie Stadt",21459
+2020,06611,"Kassel, documenta-Stadt, Kreisfreie Stadt",21619
+2021,06611,"Kassel, documenta-Stadt, Kreisfreie Stadt",22835
+2022,06611,"Kassel, documenta-Stadt, Kreisfreie Stadt",24724
+2023,06611,"Kassel, documenta-Stadt, Kreisfreie Stadt",26212
+2024,06611,"Kassel, documenta-Stadt, Kreisfreie Stadt",27274
+2019,06631,"Fulda, Landkreis",24565
+2020,06631,"Fulda, Landkreis",24665
+2021,06631,"Fulda, Landkreis",26013
+2022,06631,"Fulda, Landkreis",29223
+2023,06631,"Fulda, Landkreis",30468
+2024,06631,"Fulda, Landkreis",31702
+2019,06632,"Hersfeld-Rotenburg, Landkreis",23445
+2020,06632,"Hersfeld-Rotenburg, Landkreis",23735
+2021,06632,"Hersfeld-Rotenburg, Landkreis",24609
+2022,06632,"Hersfeld-Rotenburg, Landkreis",26251
+2023,06632,"Hersfeld-Rotenburg, Landkreis",27982
+2024,06632,"Hersfeld-Rotenburg, Landkreis",29409
+2019,06633,"Kassel, Landkreis",24847
+2020,06633,"Kassel, Landkreis",25072
+2021,06633,"Kassel, Landkreis",25795
+2022,06633,"Kassel, Landkreis",27715
+2023,06633,"Kassel, Landkreis",29141
+2024,06633,"Kassel, Landkreis",30669
+2019,06634,Schwalm-Eder-Kreis,23753
+2020,06634,Schwalm-Eder-Kreis,23944
+2021,06634,Schwalm-Eder-Kreis,24644
+2022,06634,Schwalm-Eder-Kreis,26571
+2023,06634,Schwalm-Eder-Kreis,27887
+2024,06634,Schwalm-Eder-Kreis,29238
+2019,06635,"Waldeck-Frankenberg, Landkreis",24141
+2020,06635,"Waldeck-Frankenberg, Landkreis",24248
+2021,06635,"Waldeck-Frankenberg, Landkreis",25047
+2022,06635,"Waldeck-Frankenberg, Landkreis",27395
+2023,06635,"Waldeck-Frankenberg, Landkreis",28681
+2024,06635,"Waldeck-Frankenberg, Landkreis",30051
+2019,06636,Werra-Meißner-Kreis,22134
+2020,06636,Werra-Meißner-Kreis,22491
+2021,06636,Werra-Meißner-Kreis,23354
+2022,06636,Werra-Meißner-Kreis,25263
+2023,06636,Werra-Meißner-Kreis,26811
+2024,06636,Werra-Meißner-Kreis,28185
+2019,13003,"Rostock, Hansestadt, Kreisfreie Stadt",21063
+2020,13003,"Rostock, Hansestadt, Kreisfreie Stadt",21538
+2021,13003,"Rostock, Hansestadt, Kreisfreie Stadt",22042
+2022,13003,"Rostock, Hansestadt, Kreisfreie Stadt",23722
+2023,13003,"Rostock, Hansestadt, Kreisfreie Stadt",24777
+2024,13003,"Rostock, Hansestadt, Kreisfreie Stadt",25694
+2019,13004,"Schwerin, Landeshauptstadt, Kreisfreie Stadt",21353
+2020,13004,"Schwerin, Landeshauptstadt, Kreisfreie Stadt",21981
+2021,13004,"Schwerin, Landeshauptstadt, Kreisfreie Stadt",22401
+2022,13004,"Schwerin, Landeshauptstadt, Kreisfreie Stadt",23316
+2023,13004,"Schwerin, Landeshauptstadt, Kreisfreie Stadt",24291
+2024,13004,"Schwerin, Landeshauptstadt, Kreisfreie Stadt",25349
+2019,13071,"Mecklenburgische Seenplatte, Landkreis",21674
+2020,13071,"Mecklenburgische Seenplatte, Landkreis",22675
+2021,13071,"Mecklenburgische Seenplatte, Landkreis",23221
+2022,13071,"Mecklenburgische Seenplatte, Landkreis",25271
+2023,13071,"Mecklenburgische Seenplatte, Landkreis",26005
+2024,13071,"Mecklenburgische Seenplatte, Landkreis",26967
+2019,13072,Landkreis Rostock,22699
+2020,13072,Landkreis Rostock,23471
+2021,13072,Landkreis Rostock,24137
+2022,13072,Landkreis Rostock,26348
+2023,13072,Landkreis Rostock,26892
+2024,13072,Landkreis Rostock,27790
+2019,13073,"Vorpommern-Rügen, Landkreis",22275
+2020,13073,"Vorpommern-Rügen, Landkreis",22850
+2021,13073,"Vorpommern-Rügen, Landkreis",23505
+2022,13073,"Vorpommern-Rügen, Landkreis",25988
+2023,13073,"Vorpommern-Rügen, Landkreis",26681
+2024,13073,"Vorpommern-Rügen, Landkreis",27612
+2019,13074,"Nordwestmecklenburg, Landkreis",22003
+2020,13074,"Nordwestmecklenburg, Landkreis",22492
+2021,13074,"Nordwestmecklenburg, Landkreis",23048
+2022,13074,"Nordwestmecklenburg, Landkreis",24884
+2023,13074,"Nordwestmecklenburg, Landkreis",25599
+2024,13074,"Nordwestmecklenburg, Landkreis",26633
+2019,13075,"Vorpommern-Greifswald, Landkreis",20860
+2020,13075,"Vorpommern-Greifswald, Landkreis",21704
+2021,13075,"Vorpommern-Greifswald, Landkreis",22387
+2022,13075,"Vorpommern-Greifswald, Landkreis",24500
+2023,13075,"Vorpommern-Greifswald, Landkreis",25195
+2024,13075,"Vorpommern-Greifswald, Landkreis",26184
+2019,13076,"Ludwigslust-Parchim, Landkreis",22622
+2020,13076,"Ludwigslust-Parchim, Landkreis",23355
+2021,13076,"Ludwigslust-Parchim, Landkreis",24639
+2022,13076,"Ludwigslust-Parchim, Landkreis",26690
+2023,13076,"Ludwigslust-Parchim, Landkreis",27132
+2024,13076,"Ludwigslust-Parchim, Landkreis",28139
+2019,03101,"Braunschweig, Kreisfreie Stadt",24351
+2020,03101,"Braunschweig, Kreisfreie Stadt",24415
+2021,03101,"Braunschweig, Kreisfreie Stadt",24531
+2022,03101,"Braunschweig, Kreisfreie Stadt",25450
+2023,03101,"Braunschweig, Kreisfreie Stadt",27022
+2024,03101,"Braunschweig, Kreisfreie Stadt",28338
+2019,03102,"Salzgitter, Kreisfreie Stadt",20975
+2020,03102,"Salzgitter, Kreisfreie Stadt",21063
+2021,03102,"Salzgitter, Kreisfreie Stadt",21376
+2022,03102,"Salzgitter, Kreisfreie Stadt",22359
+2023,03102,"Salzgitter, Kreisfreie Stadt",23815
+2024,03102,"Salzgitter, Kreisfreie Stadt",24855
+2019,03103,"Wolfsburg, Kreisfreie Stadt",26030
+2020,03103,"Wolfsburg, Kreisfreie Stadt",25857
+2021,03103,"Wolfsburg, Kreisfreie Stadt",25295
+2022,03103,"Wolfsburg, Kreisfreie Stadt",26335
+2023,03103,"Wolfsburg, Kreisfreie Stadt",27603
+2024,03103,"Wolfsburg, Kreisfreie Stadt",29071
+2019,03151,"Gifhorn, Landkreis",26027
+2020,03151,"Gifhorn, Landkreis",25918
+2021,03151,"Gifhorn, Landkreis",25879
+2022,03151,"Gifhorn, Landkreis",27715
+2023,03151,"Gifhorn, Landkreis",29171
+2024,03151,"Gifhorn, Landkreis",30686
+2019,03153,"Goslar, Landkreis",23373
+2020,03153,"Goslar, Landkreis",23676
+2021,03153,"Goslar, Landkreis",24898
+2022,03153,"Goslar, Landkreis",25910
+2023,03153,"Goslar, Landkreis",27574
+2024,03153,"Goslar, Landkreis",28699
+2019,03154,"Helmstedt, Landkreis",25145
+2020,03154,"Helmstedt, Landkreis",25395
+2021,03154,"Helmstedt, Landkreis",25283
+2022,03154,"Helmstedt, Landkreis",26754
+2023,03154,"Helmstedt, Landkreis",28435
+2024,03154,"Helmstedt, Landkreis",29897
+2019,03155,"Northeim, Landkreis",24677
+2020,03155,"Northeim, Landkreis",25267
+2021,03155,"Northeim, Landkreis",25525
+2022,03155,"Northeim, Landkreis",27033
+2023,03155,"Northeim, Landkreis",28533
+2024,03155,"Northeim, Landkreis",29741
+2019,03157,"Peine, Landkreis",24079
+2020,03157,"Peine, Landkreis",24202
+2021,03157,"Peine, Landkreis",24405
+2022,03157,"Peine, Landkreis",25944
+2023,03157,"Peine, Landkreis",27342
+2024,03157,"Peine, Landkreis",28577
+2019,03158,"Wolfenbüttel, Landkreis",24452
+2020,03158,"Wolfenbüttel, Landkreis",24529
+2021,03158,"Wolfenbüttel, Landkreis",24984
+2022,03158,"Wolfenbüttel, Landkreis",26683
+2023,03158,"Wolfenbüttel, Landkreis",28281
+2024,03158,"Wolfenbüttel, Landkreis",29610
+2019,03159,"Göttingen, Landkreis",22369
+2020,03159,"Göttingen, Landkreis",22648
+2021,03159,"Göttingen, Landkreis",23166
+2022,03159,"Göttingen, Landkreis",24575
+2023,03159,"Göttingen, Landkreis",25933
+2024,03159,"Göttingen, Landkreis",26933
+2019,03251,"Diepholz, Landkreis",25569
+2020,03251,"Diepholz, Landkreis",25509
+2021,03251,"Diepholz, Landkreis",26300
+2022,03251,"Diepholz, Landkreis",29312
+2023,03251,"Diepholz, Landkreis",30472
+2024,03251,"Diepholz, Landkreis",31477
+2019,03252,"Hameln-Pyrmont, Landkreis",23358
+2020,03252,"Hameln-Pyrmont, Landkreis",23656
+2021,03252,"Hameln-Pyrmont, Landkreis",24189
+2022,03252,"Hameln-Pyrmont, Landkreis",25247
+2023,03252,"Hameln-Pyrmont, Landkreis",26773
+2024,03252,"Hameln-Pyrmont, Landkreis",27894
+2019,03254,"Hildesheim, Landkreis",23522
+2020,03254,"Hildesheim, Landkreis",23797
+2021,03254,"Hildesheim, Landkreis",24378
+2022,03254,"Hildesheim, Landkreis",25727
+2023,03254,"Hildesheim, Landkreis",27319
+2024,03254,"Hildesheim, Landkreis",28479
+2019,03255,"Holzminden, Landkreis",23677
+2020,03255,"Holzminden, Landkreis",24070
+2021,03255,"Holzminden, Landkreis",25368
+2022,03255,"Holzminden, Landkreis",26242
+2023,03255,"Holzminden, Landkreis",27773
+2024,03255,"Holzminden, Landkreis",28915
+2019,03256,"Nienburg (Weser), Landkreis",22866
+2020,03256,"Nienburg (Weser), Landkreis",22968
+2021,03256,"Nienburg (Weser), Landkreis",23365
+2022,03256,"Nienburg (Weser), Landkreis",25197
+2023,03256,"Nienburg (Weser), Landkreis",26600
+2024,03256,"Nienburg (Weser), Landkreis",27745
+2019,03257,"Schaumburg, Landkreis",23890
+2020,03257,"Schaumburg, Landkreis",23996
+2021,03257,"Schaumburg, Landkreis",24712
+2022,03257,"Schaumburg, Landkreis",26247
+2023,03257,"Schaumburg, Landkreis",27731
+2024,03257,"Schaumburg, Landkreis",28890
+2019,03241,"Region Hannover, Landkreis",23888
+2020,03241,"Region Hannover, Landkreis",24041
+2021,03241,"Region Hannover, Landkreis",24710
+2022,03241,"Region Hannover, Landkreis",26293
+2023,03241,"Region Hannover, Landkreis",27680
+2024,03241,"Region Hannover, Landkreis",28803
+2019,03351,"Celle, Landkreis",23498
+2020,03351,"Celle, Landkreis",23442
+2021,03351,"Celle, Landkreis",23963
+2022,03351,"Celle, Landkreis",25669
+2023,03351,"Celle, Landkreis",27203
+2024,03351,"Celle, Landkreis",28399
+2019,03352,"Cuxhaven, Landkreis",23909
+2020,03352,"Cuxhaven, Landkreis",24095
+2021,03352,"Cuxhaven, Landkreis",24750
+2022,03352,"Cuxhaven, Landkreis",26825
+2023,03352,"Cuxhaven, Landkreis",27976
+2024,03352,"Cuxhaven, Landkreis",29113
+2019,03353,"Harburg, Landkreis",27853
+2020,03353,"Harburg, Landkreis",27797
+2021,03353,"Harburg, Landkreis",28250
+2022,03353,"Harburg, Landkreis",30219
+2023,03353,"Harburg, Landkreis",31415
+2024,03353,"Harburg, Landkreis",32687
+2019,03354,"Lüchow-Dannenberg, Landkreis",22700
+2020,03354,"Lüchow-Dannenberg, Landkreis",22758
+2021,03354,"Lüchow-Dannenberg, Landkreis",23032
+2022,03354,"Lüchow-Dannenberg, Landkreis",25130
+2023,03354,"Lüchow-Dannenberg, Landkreis",26437
+2024,03354,"Lüchow-Dannenberg, Landkreis",27580
+2019,03355,"Lüneburg, Landkreis",23913
+2020,03355,"Lüneburg, Landkreis",24162
+2021,03355,"Lüneburg, Landkreis",24992
+2022,03355,"Lüneburg, Landkreis",26919
+2023,03355,"Lüneburg, Landkreis",28480
+2024,03355,"Lüneburg, Landkreis",29381
+2019,03356,"Osterholz, Landkreis",25531
+2020,03356,"Osterholz, Landkreis",25338
+2021,03356,"Osterholz, Landkreis",25940
+2022,03356,"Osterholz, Landkreis",28384
+2023,03356,"Osterholz, Landkreis",29760
+2024,03356,"Osterholz, Landkreis",30999
+2019,03357,"Rotenburg (Wümme), Landkreis",25146
+2020,03357,"Rotenburg (Wümme), Landkreis",24828
+2021,03357,"Rotenburg (Wümme), Landkreis",25697
+2022,03357,"Rotenburg (Wümme), Landkreis",29004
+2023,03357,"Rotenburg (Wümme), Landkreis",29980
+2024,03357,"Rotenburg (Wümme), Landkreis",31078
+2019,03358,"Heidekreis, Landkreis",22946
+2020,03358,"Heidekreis, Landkreis",23089
+2021,03358,"Heidekreis, Landkreis",23396
+2022,03358,"Heidekreis, Landkreis",25056
+2023,03358,"Heidekreis, Landkreis",26300
+2024,03358,"Heidekreis, Landkreis",27676
+2019,03359,"Stade, Landkreis",25550
+2020,03359,"Stade, Landkreis",25335
+2021,03359,"Stade, Landkreis",25955
+2022,03359,"Stade, Landkreis",28092
+2023,03359,"Stade, Landkreis",29223
+2024,03359,"Stade, Landkreis",30568
+2019,03360,"Uelzen, Landkreis",23696
+2020,03360,"Uelzen, Landkreis",23698
+2021,03360,"Uelzen, Landkreis",24144
+2022,03360,"Uelzen, Landkreis",26374
+2023,03360,"Uelzen, Landkreis",27666
+2024,03360,"Uelzen, Landkreis",28707
+2019,03361,"Verden, Landkreis",26557
+2020,03361,"Verden, Landkreis",25838
+2021,03361,"Verden, Landkreis",26321
+2022,03361,"Verden, Landkreis",29504
+2023,03361,"Verden, Landkreis",30694
+2024,03361,"Verden, Landkreis",31819
+2019,03401,"Delmenhorst, Kreisfreie Stadt",19909
+2020,03401,"Delmenhorst, Kreisfreie Stadt",20006
+2021,03401,"Delmenhorst, Kreisfreie Stadt",20526
+2022,03401,"Delmenhorst, Kreisfreie Stadt",21664
+2023,03401,"Delmenhorst, Kreisfreie Stadt",22882
+2024,03401,"Delmenhorst, Kreisfreie Stadt",23863
+2019,03402,"Emden, Kreisfreie Stadt",20405
+2020,03402,"Emden, Kreisfreie Stadt",20667
+2021,03402,"Emden, Kreisfreie Stadt",21036
+2022,03402,"Emden, Kreisfreie Stadt",22779
+2023,03402,"Emden, Kreisfreie Stadt",23906
+2024,03402,"Emden, Kreisfreie Stadt",24955
+2019,03403,"Oldenburg (Oldb), Kreisfreie Stadt",22277
+2020,03403,"Oldenburg (Oldb), Kreisfreie Stadt",22401
+2021,03403,"Oldenburg (Oldb), Kreisfreie Stadt",23011
+2022,03403,"Oldenburg (Oldb), Kreisfreie Stadt",24413
+2023,03403,"Oldenburg (Oldb), Kreisfreie Stadt",25376
+2024,03403,"Oldenburg (Oldb), Kreisfreie Stadt",26342
+2019,03404,"Osnabrück, Kreisfreie Stadt",23472
+2020,03404,"Osnabrück, Kreisfreie Stadt",23561
+2021,03404,"Osnabrück, Kreisfreie Stadt",24871
+2022,03404,"Osnabrück, Kreisfreie Stadt",26899
+2023,03404,"Osnabrück, Kreisfreie Stadt",28188
+2024,03404,"Osnabrück, Kreisfreie Stadt",29013
+2019,03405,"Wilhelmshaven, Kreisfreie Stadt",19803
+2020,03405,"Wilhelmshaven, Kreisfreie Stadt",19955
+2021,03405,"Wilhelmshaven, Kreisfreie Stadt",20459
+2022,03405,"Wilhelmshaven, Kreisfreie Stadt",21574
+2023,03405,"Wilhelmshaven, Kreisfreie Stadt",22938
+2024,03405,"Wilhelmshaven, Kreisfreie Stadt",23926
+2019,03451,"Ammerland, Landkreis",24795
+2020,03451,"Ammerland, Landkreis",24629
+2021,03451,"Ammerland, Landkreis",25122
+2022,03451,"Ammerland, Landkreis",27648
+2023,03451,"Ammerland, Landkreis",28515
+2024,03451,"Ammerland, Landkreis",29683
+2019,03452,"Aurich, Landkreis",22560
+2020,03452,"Aurich, Landkreis",22739
+2021,03452,"Aurich, Landkreis",23236
+2022,03452,"Aurich, Landkreis",26120
+2023,03452,"Aurich, Landkreis",27228
+2024,03452,"Aurich, Landkreis",28311
+2019,03453,"Cloppenburg, Landkreis",24027
+2020,03453,"Cloppenburg, Landkreis",23403
+2021,03453,"Cloppenburg, Landkreis",23704
+2022,03453,"Cloppenburg, Landkreis",27110
+2023,03453,"Cloppenburg, Landkreis",27642
+2024,03453,"Cloppenburg, Landkreis",28681
+2019,03454,"Emsland, Landkreis",24739
+2020,03454,"Emsland, Landkreis",24366
+2021,03454,"Emsland, Landkreis",24870
+2022,03454,"Emsland, Landkreis",28614
+2023,03454,"Emsland, Landkreis",29317
+2024,03454,"Emsland, Landkreis",30352
+2019,03455,"Friesland, Landkreis",23244
+2020,03455,"Friesland, Landkreis",23241
+2021,03455,"Friesland, Landkreis",23762
+2022,03455,"Friesland, Landkreis",25778
+2023,03455,"Friesland, Landkreis",26855
+2024,03455,"Friesland, Landkreis",28159
+2019,03456,"Grafschaft Bentheim, Landkreis",22795
+2020,03456,"Grafschaft Bentheim, Landkreis",22605
+2021,03456,"Grafschaft Bentheim, Landkreis",22947
+2022,03456,"Grafschaft Bentheim, Landkreis",25418
+2023,03456,"Grafschaft Bentheim, Landkreis",26409
+2024,03456,"Grafschaft Bentheim, Landkreis",27306
+2019,03457,"Leer, Landkreis",22105
+2020,03457,"Leer, Landkreis",22199
+2021,03457,"Leer, Landkreis",22533
+2022,03457,"Leer, Landkreis",24934
+2023,03457,"Leer, Landkreis",26071
+2024,03457,"Leer, Landkreis",27203
+2019,03458,"Oldenburg, Landkreis",26162
+2020,03458,"Oldenburg, Landkreis",25714
+2021,03458,"Oldenburg, Landkreis",26142
+2022,03458,"Oldenburg, Landkreis",29247
+2023,03458,"Oldenburg, Landkreis",30453
+2024,03458,"Oldenburg, Landkreis",31600
+2019,03459,"Osnabrück, Landkreis",25147
+2020,03459,"Osnabrück, Landkreis",25157
+2021,03459,"Osnabrück, Landkreis",26013
+2022,03459,"Osnabrück, Landkreis",28114
+2023,03459,"Osnabrück, Landkreis",29534
+2024,03459,"Osnabrück, Landkreis",30786
+2019,03460,"Vechta, Landkreis",25646
+2020,03460,"Vechta, Landkreis",25443
+2021,03460,"Vechta, Landkreis",26122
+2022,03460,"Vechta, Landkreis",29644
+2023,03460,"Vechta, Landkreis",30512
+2024,03460,"Vechta, Landkreis",31666
+2019,03461,"Wesermarsch, Landkreis",23497
+2020,03461,"Wesermarsch, Landkreis",23397
+2021,03461,"Wesermarsch, Landkreis",24004
+2022,03461,"Wesermarsch, Landkreis",26226
+2023,03461,"Wesermarsch, Landkreis",27569
+2024,03461,"Wesermarsch, Landkreis",28727
+2019,03462,"Wittmund, Landkreis",23504
+2020,03462,"Wittmund, Landkreis",23643
+2021,03462,"Wittmund, Landkreis",23767
+2022,03462,"Wittmund, Landkreis",28282
+2023,03462,"Wittmund, Landkreis",29018
+2024,03462,"Wittmund, Landkreis",30081
+2019,05111,"Düsseldorf, Kreisfreie Stadt",28277
+2020,05111,"Düsseldorf, Kreisfreie Stadt",28553
+2021,05111,"Düsseldorf, Kreisfreie Stadt",29285
+2022,05111,"Düsseldorf, Kreisfreie Stadt",32381
+2023,05111,"Düsseldorf, Kreisfreie Stadt",34150
+2024,05111,"Düsseldorf, Kreisfreie Stadt",35187
+2019,05112,"Duisburg, Kreisfreie Stadt",18287
+2020,05112,"Duisburg, Kreisfreie Stadt",18669
+2021,05112,"Duisburg, Kreisfreie Stadt",19039
+2022,05112,"Duisburg, Kreisfreie Stadt",20291
+2023,05112,"Duisburg, Kreisfreie Stadt",21543
+2024,05112,"Duisburg, Kreisfreie Stadt",22633
+2019,05113,"Essen, Kreisfreie Stadt",22099
+2020,05113,"Essen, Kreisfreie Stadt",22806
+2021,05113,"Essen, Kreisfreie Stadt",23441
+2022,05113,"Essen, Kreisfreie Stadt",24447
+2023,05113,"Essen, Kreisfreie Stadt",25922
+2024,05113,"Essen, Kreisfreie Stadt",27034
+2019,05114,"Krefeld, Kreisfreie Stadt",22554
+2020,05114,"Krefeld, Kreisfreie Stadt",22634
+2021,05114,"Krefeld, Kreisfreie Stadt",23334
+2022,05114,"Krefeld, Kreisfreie Stadt",25101
+2023,05114,"Krefeld, Kreisfreie Stadt",26664
+2024,05114,"Krefeld, Kreisfreie Stadt",27742
+2019,05116,"Mönchengladbach, Kreisfreie Stadt",22000
+2020,05116,"Mönchengladbach, Kreisfreie Stadt",22446
+2021,05116,"Mönchengladbach, Kreisfreie Stadt",22924
+2022,05116,"Mönchengladbach, Kreisfreie Stadt",24795
+2023,05116,"Mönchengladbach, Kreisfreie Stadt",25946
+2024,05116,"Mönchengladbach, Kreisfreie Stadt",27021
+2019,05117,"Mülheim an der Ruhr, Kreisfreie Stadt",24632
+2020,05117,"Mülheim an der Ruhr, Kreisfreie Stadt",24770
+2021,05117,"Mülheim an der Ruhr, Kreisfreie Stadt",25342
+2022,05117,"Mülheim an der Ruhr, Kreisfreie Stadt",27227
+2023,05117,"Mülheim an der Ruhr, Kreisfreie Stadt",28883
+2024,05117,"Mülheim an der Ruhr, Kreisfreie Stadt",29896
+2019,05119,"Oberhausen, Kreisfreie Stadt",19693
+2020,05119,"Oberhausen, Kreisfreie Stadt",20148
+2021,05119,"Oberhausen, Kreisfreie Stadt",20443
+2022,05119,"Oberhausen, Kreisfreie Stadt",21729
+2023,05119,"Oberhausen, Kreisfreie Stadt",23044
+2024,05119,"Oberhausen, Kreisfreie Stadt",24218
+2019,05120,"Remscheid, Kreisfreie Stadt",23090
+2020,05120,"Remscheid, Kreisfreie Stadt",22776
+2021,05120,"Remscheid, Kreisfreie Stadt",23475
+2022,05120,"Remscheid, Kreisfreie Stadt",25389
+2023,05120,"Remscheid, Kreisfreie Stadt",26774
+2024,05120,"Remscheid, Kreisfreie Stadt",27912
+2019,05122,"Solingen, Kreisfreie Stadt",23951
+2020,05122,"Solingen, Kreisfreie Stadt",23620
+2021,05122,"Solingen, Kreisfreie Stadt",24553
+2022,05122,"Solingen, Kreisfreie Stadt",26465
+2023,05122,"Solingen, Kreisfreie Stadt",27844
+2024,05122,"Solingen, Kreisfreie Stadt",28866
+2019,05124,"Wuppertal, Kreisfreie Stadt",21979
+2020,05124,"Wuppertal, Kreisfreie Stadt",21914
+2021,05124,"Wuppertal, Kreisfreie Stadt",22534
+2022,05124,"Wuppertal, Kreisfreie Stadt",24212
+2023,05124,"Wuppertal, Kreisfreie Stadt",25517
+2024,05124,"Wuppertal, Kreisfreie Stadt",26655
+2019,05154,"Kleve, Kreis",22824
+2020,05154,"Kleve, Kreis",22593
+2021,05154,"Kleve, Kreis",23009
+2022,05154,"Kleve, Kreis",25158
+2023,05154,"Kleve, Kreis",26189
+2024,05154,"Kleve, Kreis",26972
+2019,05158,"Mettmann, Kreis",26813
+2020,05158,"Mettmann, Kreis",26729
+2021,05158,"Mettmann, Kreis",27358
+2022,05158,"Mettmann, Kreis",29397
+2023,05158,"Mettmann, Kreis",31110
+2024,05158,"Mettmann, Kreis",32331
+2019,05162,"Rhein-Kreis Neuss, Kreis",26678
+2020,05162,"Rhein-Kreis Neuss, Kreis",26600
+2021,05162,"Rhein-Kreis Neuss, Kreis",27657
+2022,05162,"Rhein-Kreis Neuss, Kreis",30039
+2023,05162,"Rhein-Kreis Neuss, Kreis",31725
+2024,05162,"Rhein-Kreis Neuss, Kreis",32951
+2019,05166,"Viersen, Kreis",25366
+2020,05166,"Viersen, Kreis",25309
+2021,05166,"Viersen, Kreis",26108
+2022,05166,"Viersen, Kreis",28316
+2023,05166,"Viersen, Kreis",29822
+2024,05166,"Viersen, Kreis",30873
+2019,05170,"Wesel, Kreis",24128
+2020,05170,"Wesel, Kreis",24477
+2021,05170,"Wesel, Kreis",25008
+2022,05170,"Wesel, Kreis",27017
+2023,05170,"Wesel, Kreis",28511
+2024,05170,"Wesel, Kreis",29695
+2019,05314,"Bonn, Kreisfreie Stadt",25404
+2020,05314,"Bonn, Kreisfreie Stadt",25889
+2021,05314,"Bonn, Kreisfreie Stadt",26867
+2022,05314,"Bonn, Kreisfreie Stadt",28372
+2023,05314,"Bonn, Kreisfreie Stadt",30015
+2024,05314,"Bonn, Kreisfreie Stadt",31172
+2019,05315,"Köln, Kreisfreie Stadt",25255
+2020,05315,"Köln, Kreisfreie Stadt",25477
+2021,05315,"Köln, Kreisfreie Stadt",26600
+2022,05315,"Köln, Kreisfreie Stadt",28876
+2023,05315,"Köln, Kreisfreie Stadt",30499
+2024,05315,"Köln, Kreisfreie Stadt",31629
+2019,05316,"Leverkusen, Kreisfreie Stadt",23114
+2020,05316,"Leverkusen, Kreisfreie Stadt",23481
+2021,05316,"Leverkusen, Kreisfreie Stadt",23595
+2022,05316,"Leverkusen, Kreisfreie Stadt",25398
+2023,05316,"Leverkusen, Kreisfreie Stadt",26954
+2024,05316,"Leverkusen, Kreisfreie Stadt",28166
+2019,05358,"Düren, Kreis",22385
+2020,05358,"Düren, Kreis",22877
+2021,05358,"Düren, Kreis",23436
+2022,05358,"Düren, Kreis",25289
+2023,05358,"Düren, Kreis",26439
+2024,05358,"Düren, Kreis",27440
+2019,05362,Rhein-Erft-Kreis,24432
+2020,05362,Rhein-Erft-Kreis,24715
+2021,05362,Rhein-Erft-Kreis,25396
+2022,05362,Rhein-Erft-Kreis,27292
+2023,05362,Rhein-Erft-Kreis,28767
+2024,05362,Rhein-Erft-Kreis,29959
+2019,05366,"Euskirchen, Kreis",23137
+2020,05366,"Euskirchen, Kreis",23492
+2021,05366,"Euskirchen, Kreis",24037
+2022,05366,"Euskirchen, Kreis",26378
+2023,05366,"Euskirchen, Kreis",27459
+2024,05366,"Euskirchen, Kreis",28405
+2019,05370,"Heinsberg, Kreis",22297
+2020,05370,"Heinsberg, Kreis",22642
+2021,05370,"Heinsberg, Kreis",23097
+2022,05370,"Heinsberg, Kreis",25211
+2023,05370,"Heinsberg, Kreis",26346
+2024,05370,"Heinsberg, Kreis",27334
+2019,05374,Oberbergischer Kreis,24435
+2020,05374,Oberbergischer Kreis,24310
+2021,05374,Oberbergischer Kreis,25886
+2022,05374,Oberbergischer Kreis,27435
+2023,05374,Oberbergischer Kreis,28840
+2024,05374,Oberbergischer Kreis,29957
+2019,05378,Rheinisch-Bergischer Kreis,28115
+2020,05378,Rheinisch-Bergischer Kreis,28167
+2021,05378,Rheinisch-Bergischer Kreis,28878
+2022,05378,Rheinisch-Bergischer Kreis,31234
+2023,05378,Rheinisch-Bergischer Kreis,33001
+2024,05378,Rheinisch-Bergischer Kreis,34102
+2019,05382,Rhein-Sieg-Kreis,25655
+2020,05382,Rhein-Sieg-Kreis,25987
+2021,05382,Rhein-Sieg-Kreis,26782
+2022,05382,Rhein-Sieg-Kreis,28411
+2023,05382,Rhein-Sieg-Kreis,29946
+2024,05382,Rhein-Sieg-Kreis,31189
+2019,05334,"Städteregion Aachen, Kreis",21320
+2020,05334,"Städteregion Aachen, Kreis",21528
+2021,05334,"Städteregion Aachen, Kreis",21963
+2022,05334,"Städteregion Aachen, Kreis",23907
+2023,05334,"Städteregion Aachen, Kreis",25235
+2024,05334,"Städteregion Aachen, Kreis",26241
+2019,05512,"Bottrop, Kreisfreie Stadt",21920
+2020,05512,"Bottrop, Kreisfreie Stadt",22446
+2021,05512,"Bottrop, Kreisfreie Stadt",23150
+2022,05512,"Bottrop, Kreisfreie Stadt",24263
+2023,05512,"Bottrop, Kreisfreie Stadt",25668
+2024,05512,"Bottrop, Kreisfreie Stadt",26857
+2019,05513,"Gelsenkirchen, Kreisfreie Stadt",17349
+2020,05513,"Gelsenkirchen, Kreisfreie Stadt",17968
+2021,05513,"Gelsenkirchen, Kreisfreie Stadt",18070
+2022,05513,"Gelsenkirchen, Kreisfreie Stadt",19298
+2023,05513,"Gelsenkirchen, Kreisfreie Stadt",20518
+2024,05513,"Gelsenkirchen, Kreisfreie Stadt",21391
+2019,05515,"Münster, Kreisfreie Stadt",25468
+2020,05515,"Münster, Kreisfreie Stadt",25917
+2021,05515,"Münster, Kreisfreie Stadt",26966
+2022,05515,"Münster, Kreisfreie Stadt",29256
+2023,05515,"Münster, Kreisfreie Stadt",30494
+2024,05515,"Münster, Kreisfreie Stadt",31353
+2019,05554,"Borken, Kreis",24809
+2020,05554,"Borken, Kreis",25051
+2021,05554,"Borken, Kreis",25810
+2022,05554,"Borken, Kreis",28868
+2023,05554,"Borken, Kreis",29891
+2024,05554,"Borken, Kreis",30701
+2019,05558,"Coesfeld, Kreis",25697
+2020,05558,"Coesfeld, Kreis",25982
+2021,05558,"Coesfeld, Kreis",27036
+2022,05558,"Coesfeld, Kreis",29559
+2023,05558,"Coesfeld, Kreis",30795
+2024,05558,"Coesfeld, Kreis",31737
+2019,05562,"Recklinghausen, Kreis",21790
+2020,05562,"Recklinghausen, Kreis",22259
+2021,05562,"Recklinghausen, Kreis",22752
+2022,05562,"Recklinghausen, Kreis",24297
+2023,05562,"Recklinghausen, Kreis",25708
+2024,05562,"Recklinghausen, Kreis",26915
+2019,05566,"Steinfurt, Kreis",24654
+2020,05566,"Steinfurt, Kreis",24797
+2021,05566,"Steinfurt, Kreis",25520
+2022,05566,"Steinfurt, Kreis",28157
+2023,05566,"Steinfurt, Kreis",29289
+2024,05566,"Steinfurt, Kreis",30179
+2019,05570,"Warendorf, Kreis",25137
+2020,05570,"Warendorf, Kreis",25536
+2021,05570,"Warendorf, Kreis",26454
+2022,05570,"Warendorf, Kreis",28667
+2023,05570,"Warendorf, Kreis",29863
+2024,05570,"Warendorf, Kreis",30835
+2019,05711,"Bielefeld, Kreisfreie Stadt",23299
+2020,05711,"Bielefeld, Kreisfreie Stadt",23879
+2021,05711,"Bielefeld, Kreisfreie Stadt",24437
+2022,05711,"Bielefeld, Kreisfreie Stadt",25554
+2023,05711,"Bielefeld, Kreisfreie Stadt",26805
+2024,05711,"Bielefeld, Kreisfreie Stadt",27775
+2019,05754,"Gütersloh, Kreis",27238
+2020,05754,"Gütersloh, Kreis",26882
+2021,05754,"Gütersloh, Kreis",27721
+2022,05754,"Gütersloh, Kreis",30368
+2023,05754,"Gütersloh, Kreis",31570
+2024,05754,"Gütersloh, Kreis",32552
+2019,05758,"Herford, Kreis",24229
+2020,05758,"Herford, Kreis",24795
+2021,05758,"Herford, Kreis",25325
+2022,05758,"Herford, Kreis",27032
+2023,05758,"Herford, Kreis",28291
+2024,05758,"Herford, Kreis",29389
+2019,05762,"Höxter, Kreis",24167
+2020,05762,"Höxter, Kreis",24576
+2021,05762,"Höxter, Kreis",25030
+2022,05762,"Höxter, Kreis",27401
+2023,05762,"Höxter, Kreis",28654
+2024,05762,"Höxter, Kreis",29669
+2019,05766,"Lippe, Kreis",23981
+2020,05766,"Lippe, Kreis",23731
+2021,05766,"Lippe, Kreis",24909
+2022,05766,"Lippe, Kreis",26904
+2023,05766,"Lippe, Kreis",28221
+2024,05766,"Lippe, Kreis",29342
+2019,05770,"Minden-Lübbecke, Kreis",23924
+2020,05770,"Minden-Lübbecke, Kreis",24225
+2021,05770,"Minden-Lübbecke, Kreis",24703
+2022,05770,"Minden-Lübbecke, Kreis",26821
+2023,05770,"Minden-Lübbecke, Kreis",28070
+2024,05770,"Minden-Lübbecke, Kreis",29116
+2019,05774,"Paderborn, Kreis",23375
+2020,05774,"Paderborn, Kreis",23652
+2021,05774,"Paderborn, Kreis",24197
+2022,05774,"Paderborn, Kreis",27842
+2023,05774,"Paderborn, Kreis",29090
+2024,05774,"Paderborn, Kreis",29941
+2019,05911,"Bochum, Kreisfreie Stadt",21892
+2020,05911,"Bochum, Kreisfreie Stadt",21989
+2021,05911,"Bochum, Kreisfreie Stadt",22648
+2022,05911,"Bochum, Kreisfreie Stadt",24488
+2023,05911,"Bochum, Kreisfreie Stadt",25933
+2024,05911,"Bochum, Kreisfreie Stadt",26980
+2019,05913,"Dortmund, Kreisfreie Stadt",20548
+2020,05913,"Dortmund, Kreisfreie Stadt",20926
+2021,05913,"Dortmund, Kreisfreie Stadt",21490
+2022,05913,"Dortmund, Kreisfreie Stadt",22936
+2023,05913,"Dortmund, Kreisfreie Stadt",24148
+2024,05913,"Dortmund, Kreisfreie Stadt",25161
+2019,05914,"Hagen, Kreisfreie Stadt",20552
+2020,05914,"Hagen, Kreisfreie Stadt",20657
+2021,05914,"Hagen, Kreisfreie Stadt",21384
+2022,05914,"Hagen, Kreisfreie Stadt",22500
+2023,05914,"Hagen, Kreisfreie Stadt",23827
+2024,05914,"Hagen, Kreisfreie Stadt",24882
+2019,05915,"Hamm, Kreisfreie Stadt",19929
+2020,05915,"Hamm, Kreisfreie Stadt",20406
+2021,05915,"Hamm, Kreisfreie Stadt",20881
+2022,05915,"Hamm, Kreisfreie Stadt",22273
+2023,05915,"Hamm, Kreisfreie Stadt",23496
+2024,05915,"Hamm, Kreisfreie Stadt",24491
+2019,05916,"Herne, Kreisfreie Stadt",19088
+2020,05916,"Herne, Kreisfreie Stadt",19770
+2021,05916,"Herne, Kreisfreie Stadt",19892
+2022,05916,"Herne, Kreisfreie Stadt",21054
+2023,05916,"Herne, Kreisfreie Stadt",22279
+2024,05916,"Herne, Kreisfreie Stadt",23475
+2019,05954,Ennepe-Ruhr-Kreis,25955
+2020,05954,Ennepe-Ruhr-Kreis,26236
+2021,05954,Ennepe-Ruhr-Kreis,27189
+2022,05954,Ennepe-Ruhr-Kreis,29441
+2023,05954,Ennepe-Ruhr-Kreis,31074
+2024,05954,Ennepe-Ruhr-Kreis,32337
+2019,05958,Hochsauerlandkreis,25892
+2020,05958,Hochsauerlandkreis,25899
+2021,05958,Hochsauerlandkreis,26835
+2022,05958,Hochsauerlandkreis,29716
+2023,05958,Hochsauerlandkreis,30974
+2024,05958,Hochsauerlandkreis,31997
+2019,05962,Märkischer Kreis,25040
+2020,05962,Märkischer Kreis,24360
+2021,05962,Märkischer Kreis,25789
+2022,05962,Märkischer Kreis,27607
+2023,05962,Märkischer Kreis,29047
+2024,05962,Märkischer Kreis,30242
+2019,05966,"Olpe, Kreis",27753
+2020,05966,"Olpe, Kreis",27421
+2021,05966,"Olpe, Kreis",29184
+2022,05966,"Olpe, Kreis",32224
+2023,05966,"Olpe, Kreis",33740
+2024,05966,"Olpe, Kreis",34822
+2019,05970,"Siegen-Wittgenstein, Kreis",25122
+2020,05970,"Siegen-Wittgenstein, Kreis",25271
+2021,05970,"Siegen-Wittgenstein, Kreis",25441
+2022,05970,"Siegen-Wittgenstein, Kreis",26749
+2023,05970,"Siegen-Wittgenstein, Kreis",28249
+2024,05970,"Siegen-Wittgenstein, Kreis",29430
+2019,05974,"Soest, Kreis",24733
+2020,05974,"Soest, Kreis",24879
+2021,05974,"Soest, Kreis",26159
+2022,05974,"Soest, Kreis",28138
+2023,05974,"Soest, Kreis",29479
+2024,05974,"Soest, Kreis",30476
+2019,05978,"Unna, Kreis",22725
+2020,05978,"Unna, Kreis",23168
+2021,05978,"Unna, Kreis",23982
+2022,05978,"Unna, Kreis",25826
+2023,05978,"Unna, Kreis",27125
+2024,05978,"Unna, Kreis",28372
+2019,07111,"Koblenz, Kreisfreie Stadt",22457
+2020,07111,"Koblenz, Kreisfreie Stadt",22965
+2021,07111,"Koblenz, Kreisfreie Stadt",24590
+2022,07111,"Koblenz, Kreisfreie Stadt",26151
+2023,07111,"Koblenz, Kreisfreie Stadt",27485
+2024,07111,"Koblenz, Kreisfreie Stadt",28471
+2019,07131,"Ahrweiler, Landkreis",24723
+2020,07131,"Ahrweiler, Landkreis",25303
+2021,07131,"Ahrweiler, Landkreis",25959
+2022,07131,"Ahrweiler, Landkreis",29817
+2023,07131,"Ahrweiler, Landkreis",31232
+2024,07131,"Ahrweiler, Landkreis",32099
+2019,07132,"Altenkirchen (Westerwald), Landkreis",23110
+2020,07132,"Altenkirchen (Westerwald), Landkreis",23343
+2021,07132,"Altenkirchen (Westerwald), Landkreis",24039
+2022,07132,"Altenkirchen (Westerwald), Landkreis",26373
+2023,07132,"Altenkirchen (Westerwald), Landkreis",27566
+2024,07132,"Altenkirchen (Westerwald), Landkreis",28539
+2019,07133,"Bad Kreuznach, Landkreis",22892
+2020,07133,"Bad Kreuznach, Landkreis",23174
+2021,07133,"Bad Kreuznach, Landkreis",23709
+2022,07133,"Bad Kreuznach, Landkreis",25884
+2023,07133,"Bad Kreuznach, Landkreis",27225
+2024,07133,"Bad Kreuznach, Landkreis",28214
+2019,07134,"Birkenfeld, Landkreis",22474
+2020,07134,"Birkenfeld, Landkreis",22322
+2021,07134,"Birkenfeld, Landkreis",22778
+2022,07134,"Birkenfeld, Landkreis",25754
+2023,07134,"Birkenfeld, Landkreis",27282
+2024,07134,"Birkenfeld, Landkreis",28252
+2019,07137,"Mayen-Koblenz, Landkreis",23711
+2020,07137,"Mayen-Koblenz, Landkreis",24303
+2021,07137,"Mayen-Koblenz, Landkreis",24889
+2022,07137,"Mayen-Koblenz, Landkreis",27551
+2023,07137,"Mayen-Koblenz, Landkreis",28820
+2024,07137,"Mayen-Koblenz, Landkreis",29773
+2019,07138,"Neuwied, Landkreis",24127
+2020,07138,"Neuwied, Landkreis",24295
+2021,07138,"Neuwied, Landkreis",32942
+2022,07138,"Neuwied, Landkreis",26977
+2023,07138,"Neuwied, Landkreis",28117
+2024,07138,"Neuwied, Landkreis",29018
+2019,07141,Rhein-Lahn-Kreis,23208
+2020,07141,Rhein-Lahn-Kreis,23456
+2021,07141,Rhein-Lahn-Kreis,24385
+2022,07141,Rhein-Lahn-Kreis,26664
+2023,07141,Rhein-Lahn-Kreis,27974
+2024,07141,Rhein-Lahn-Kreis,29025
+2019,07143,Westerwaldkreis,25068
+2020,07143,Westerwaldkreis,25384
+2021,07143,Westerwaldkreis,26207
+2022,07143,Westerwaldkreis,29476
+2023,07143,Westerwaldkreis,30786
+2024,07143,Westerwaldkreis,31735
+2019,07135,"Cochem-Zell, Landkreis",24007
+2020,07135,"Cochem-Zell, Landkreis",23916
+2021,07135,"Cochem-Zell, Landkreis",24812
+2022,07135,"Cochem-Zell, Landkreis",27849
+2023,07135,"Cochem-Zell, Landkreis",28950
+2024,07135,"Cochem-Zell, Landkreis",29860
+2019,07140,Rhein-Hunsrück-Kreis,24985
+2020,07140,Rhein-Hunsrück-Kreis,24968
+2021,07140,Rhein-Hunsrück-Kreis,26180
+2022,07140,Rhein-Hunsrück-Kreis,29001
+2023,07140,Rhein-Hunsrück-Kreis,30117
+2024,07140,Rhein-Hunsrück-Kreis,30988
+2019,07211,"Trier, Kreisfreie Stadt",23504
+2020,07211,"Trier, Kreisfreie Stadt",23768
+2021,07211,"Trier, Kreisfreie Stadt",25606
+2022,07211,"Trier, Kreisfreie Stadt",27712
+2023,07211,"Trier, Kreisfreie Stadt",29248
+2024,07211,"Trier, Kreisfreie Stadt",30132
+2019,07231,"Bernkastel-Wittlich, Landkreis",24159
+2020,07231,"Bernkastel-Wittlich, Landkreis",24402
+2021,07231,"Bernkastel-Wittlich, Landkreis",25054
+2022,07231,"Bernkastel-Wittlich, Landkreis",27470
+2023,07231,"Bernkastel-Wittlich, Landkreis",28657
+2024,07231,"Bernkastel-Wittlich, Landkreis",29581
+2019,07232,Eifelkreis Bitburg-Prüm,24005
+2020,07232,Eifelkreis Bitburg-Prüm,24141
+2021,07232,Eifelkreis Bitburg-Prüm,25155
+2022,07232,Eifelkreis Bitburg-Prüm,27525
+2023,07232,Eifelkreis Bitburg-Prüm,29017
+2024,07232,Eifelkreis Bitburg-Prüm,30382
+2019,07233,"Vulkaneifel, Landkreis",24202
+2020,07233,"Vulkaneifel, Landkreis",24418
+2021,07233,"Vulkaneifel, Landkreis",25445
+2022,07233,"Vulkaneifel, Landkreis",27849
+2023,07233,"Vulkaneifel, Landkreis",29196
+2024,07233,"Vulkaneifel, Landkreis",30233
+2019,07235,"Trier-Saarburg, Landkreis",25167
+2020,07235,"Trier-Saarburg, Landkreis",25228
+2021,07235,"Trier-Saarburg, Landkreis",26281
+2022,07235,"Trier-Saarburg, Landkreis",28336
+2023,07235,"Trier-Saarburg, Landkreis",30211
+2024,07235,"Trier-Saarburg, Landkreis",31565
+2019,07311,"Frankenthal (Pfalz), Kreisfreie Stadt",23359
+2020,07311,"Frankenthal (Pfalz), Kreisfreie Stadt",23133
+2021,07311,"Frankenthal (Pfalz), Kreisfreie Stadt",23769
+2022,07311,"Frankenthal (Pfalz), Kreisfreie Stadt",25803
+2023,07311,"Frankenthal (Pfalz), Kreisfreie Stadt",27491
+2024,07311,"Frankenthal (Pfalz), Kreisfreie Stadt",28359
+2019,07312,"Kaiserslautern, Kreisfreie Stadt",20346
+2020,07312,"Kaiserslautern, Kreisfreie Stadt",20636
+2021,07312,"Kaiserslautern, Kreisfreie Stadt",21071
+2022,07312,"Kaiserslautern, Kreisfreie Stadt",23770
+2023,07312,"Kaiserslautern, Kreisfreie Stadt",24812
+2024,07312,"Kaiserslautern, Kreisfreie Stadt",25817
+2019,07313,"Landau in der Pfalz, Kreisfreie Stadt",22684
+2020,07313,"Landau in der Pfalz, Kreisfreie Stadt",23068
+2021,07313,"Landau in der Pfalz, Kreisfreie Stadt",24484
+2022,07313,"Landau in der Pfalz, Kreisfreie Stadt",26721
+2023,07313,"Landau in der Pfalz, Kreisfreie Stadt",27761
+2024,07313,"Landau in der Pfalz, Kreisfreie Stadt",28561
+2019,07314,"Ludwigshafen am Rhein, Kreisfreie Stadt",20333
+2020,07314,"Ludwigshafen am Rhein, Kreisfreie Stadt",21069
+2021,07314,"Ludwigshafen am Rhein, Kreisfreie Stadt",21477
+2022,07314,"Ludwigshafen am Rhein, Kreisfreie Stadt",23299
+2023,07314,"Ludwigshafen am Rhein, Kreisfreie Stadt",24771
+2024,07314,"Ludwigshafen am Rhein, Kreisfreie Stadt",25468
+2019,07315,"Mainz, Kreisfreie Stadt",23609
+2020,07315,"Mainz, Kreisfreie Stadt",24000
+2021,07315,"Mainz, Kreisfreie Stadt",24926
+2022,07315,"Mainz, Kreisfreie Stadt",28732
+2023,07315,"Mainz, Kreisfreie Stadt",30545
+2024,07315,"Mainz, Kreisfreie Stadt",31521
+2019,07316,"Neustadt an der Weinstraße, Kreisfreie Stadt",28066
+2020,07316,"Neustadt an der Weinstraße, Kreisfreie Stadt",28089
+2021,07316,"Neustadt an der Weinstraße, Kreisfreie Stadt",29724
+2022,07316,"Neustadt an der Weinstraße, Kreisfreie Stadt",40699
+2023,07316,"Neustadt an der Weinstraße, Kreisfreie Stadt",42194
+2024,07316,"Neustadt an der Weinstraße, Kreisfreie Stadt",42710
+2019,07317,"Pirmasens, Kreisfreie Stadt",21141
+2020,07317,"Pirmasens, Kreisfreie Stadt",20921
+2021,07317,"Pirmasens, Kreisfreie Stadt",22151
+2022,07317,"Pirmasens, Kreisfreie Stadt",24085
+2023,07317,"Pirmasens, Kreisfreie Stadt",25295
+2024,07317,"Pirmasens, Kreisfreie Stadt",26043
+2019,07318,"Speyer, Kreisfreie Stadt",26069
+2020,07318,"Speyer, Kreisfreie Stadt",26730
+2021,07318,"Speyer, Kreisfreie Stadt",27300
+2022,07318,"Speyer, Kreisfreie Stadt",29649
+2023,07318,"Speyer, Kreisfreie Stadt",31268
+2024,07318,"Speyer, Kreisfreie Stadt",32386
+2019,07319,"Worms, Kreisfreie Stadt",22712
+2020,07319,"Worms, Kreisfreie Stadt",21813
+2021,07319,"Worms, Kreisfreie Stadt",22391
+2022,07319,"Worms, Kreisfreie Stadt",25753
+2023,07319,"Worms, Kreisfreie Stadt",27035
+2024,07319,"Worms, Kreisfreie Stadt",27798
+2019,07320,"Zweibrücken, Kreisfreie Stadt",22046
+2020,07320,"Zweibrücken, Kreisfreie Stadt",22413
+2021,07320,"Zweibrücken, Kreisfreie Stadt",23360
+2022,07320,"Zweibrücken, Kreisfreie Stadt",25123
+2023,07320,"Zweibrücken, Kreisfreie Stadt",26654
+2024,07320,"Zweibrücken, Kreisfreie Stadt",27706
+2019,07331,"Alzey-Worms, Landkreis",24950
+2020,07331,"Alzey-Worms, Landkreis",24930
+2021,07331,"Alzey-Worms, Landkreis",25533
+2022,07331,"Alzey-Worms, Landkreis",27979
+2023,07331,"Alzey-Worms, Landkreis",29554
+2024,07331,"Alzey-Worms, Landkreis",30505
+2019,07332,"Bad Dürkheim, Landkreis",27949
+2020,07332,"Bad Dürkheim, Landkreis",28357
+2021,07332,"Bad Dürkheim, Landkreis",29104
+2022,07332,"Bad Dürkheim, Landkreis",32486
+2023,07332,"Bad Dürkheim, Landkreis",34447
+2024,07332,"Bad Dürkheim, Landkreis",35438
+2019,07333,Donnersbergkreis,23440
+2020,07333,Donnersbergkreis,23911
+2021,07333,Donnersbergkreis,24036
+2022,07333,Donnersbergkreis,27699
+2023,07333,Donnersbergkreis,29371
+2024,07333,Donnersbergkreis,30382
+2019,07334,"Germersheim, Landkreis",24740
+2020,07334,"Germersheim, Landkreis",24370
+2021,07334,"Germersheim, Landkreis",25074
+2022,07334,"Germersheim, Landkreis",27327
+2023,07334,"Germersheim, Landkreis",28819
+2024,07334,"Germersheim, Landkreis",29808
+2019,07335,"Kaiserslautern, Landkreis",22818
+2020,07335,"Kaiserslautern, Landkreis",22950
+2021,07335,"Kaiserslautern, Landkreis",23637
+2022,07335,"Kaiserslautern, Landkreis",25712
+2023,07335,"Kaiserslautern, Landkreis",27102
+2024,07335,"Kaiserslautern, Landkreis",28072
+2019,07336,"Kusel, Landkreis",22767
+2020,07336,"Kusel, Landkreis",22624
+2021,07336,"Kusel, Landkreis",23476
+2022,07336,"Kusel, Landkreis",24687
+2023,07336,"Kusel, Landkreis",26023
+2024,07336,"Kusel, Landkreis",27277
+2019,07337,"Südliche Weinstraße, Landkreis",25754
+2020,07337,"Südliche Weinstraße, Landkreis",26043
+2021,07337,"Südliche Weinstraße, Landkreis",26236
+2022,07337,"Südliche Weinstraße, Landkreis",29002
+2023,07337,"Südliche Weinstraße, Landkreis",30579
+2024,07337,"Südliche Weinstraße, Landkreis",31624
+2019,07338,Rhein-Pfalz-Kreis,28168
+2020,07338,Rhein-Pfalz-Kreis,28247
+2021,07338,Rhein-Pfalz-Kreis,29169
+2022,07338,Rhein-Pfalz-Kreis,31701
+2023,07338,Rhein-Pfalz-Kreis,33834
+2024,07338,Rhein-Pfalz-Kreis,34903
+2019,07339,"Mainz-Bingen, Landkreis",27822
+2020,07339,"Mainz-Bingen, Landkreis",27974
+2021,07339,"Mainz-Bingen, Landkreis",34149
+2022,07339,"Mainz-Bingen, Landkreis",34337
+2023,07339,"Mainz-Bingen, Landkreis",35989
+2024,07339,"Mainz-Bingen, Landkreis",37181
+2019,07340,"Südwestpfalz, Landkreis",25251
+2020,07340,"Südwestpfalz, Landkreis",25374
+2021,07340,"Südwestpfalz, Landkreis",26261
+2022,07340,"Südwestpfalz, Landkreis",28868
+2023,07340,"Südwestpfalz, Landkreis",30553
+2024,07340,"Südwestpfalz, Landkreis",31668
+2019,10041,"Saarbrücken, Regionalverband",22462
+2020,10041,"Saarbrücken, Regionalverband",21428
+2021,10041,"Saarbrücken, Regionalverband",22015
+2022,10041,"Saarbrücken, Regionalverband",23369
+2023,10041,"Saarbrücken, Regionalverband",24848
+2024,10041,"Saarbrücken, Regionalverband",25861
+2019,10042,"Merzig-Wadern, Landkreis",20495
+2020,10042,"Merzig-Wadern, Landkreis",19773
+2021,10042,"Merzig-Wadern, Landkreis",19889
+2022,10042,"Merzig-Wadern, Landkreis",21037
+2023,10042,"Merzig-Wadern, Landkreis",22260
+2024,10042,"Merzig-Wadern, Landkreis",23194
+2019,10043,"Neunkirchen, Landkreis",21819
+2020,10043,"Neunkirchen, Landkreis",22125
+2021,10043,"Neunkirchen, Landkreis",22558
+2022,10043,"Neunkirchen, Landkreis",23975
+2023,10043,"Neunkirchen, Landkreis",25596
+2024,10043,"Neunkirchen, Landkreis",26786
+2019,10044,"Saarlouis, Landkreis",22612
+2020,10044,"Saarlouis, Landkreis",22037
+2021,10044,"Saarlouis, Landkreis",22347
+2022,10044,"Saarlouis, Landkreis",23971
+2023,10044,"Saarlouis, Landkreis",25448
+2024,10044,"Saarlouis, Landkreis",26546
+2019,10045,Saarpfalz-Kreis,24468
+2020,10045,Saarpfalz-Kreis,24510
+2021,10045,Saarpfalz-Kreis,24597
+2022,10045,Saarpfalz-Kreis,26601
+2023,10045,Saarpfalz-Kreis,28361
+2024,10045,Saarpfalz-Kreis,29550
+2019,10046,"St. Wendel, Landkreis",24065
+2020,10046,"St. Wendel, Landkreis",24308
+2021,10046,"St. Wendel, Landkreis",24385
+2022,10046,"St. Wendel, Landkreis",26000
+2023,10046,"St. Wendel, Landkreis",27674
+2024,10046,"St. Wendel, Landkreis",28825
+2019,14612,"Dresden, Kreisfreie Stadt",21735
+2020,14612,"Dresden, Kreisfreie Stadt",22273
+2021,14612,"Dresden, Kreisfreie Stadt",22685
+2022,14612,"Dresden, Kreisfreie Stadt",24469
+2023,14612,"Dresden, Kreisfreie Stadt",25763
+2024,14612,"Dresden, Kreisfreie Stadt",26784
+2019,14625,"Bautzen, Landkreis",22075
+2020,14625,"Bautzen, Landkreis",22796
+2021,14625,"Bautzen, Landkreis",23156
+2022,14625,"Bautzen, Landkreis",24826
+2023,14625,"Bautzen, Landkreis",26241
+2024,14625,"Bautzen, Landkreis",27435
+2019,14626,"Görlitz, Landkreis",20687
+2020,14626,"Görlitz, Landkreis",21328
+2021,14626,"Görlitz, Landkreis",21475
+2022,14626,"Görlitz, Landkreis",23163
+2023,14626,"Görlitz, Landkreis",24290
+2024,14626,"Görlitz, Landkreis",25581
+2019,14627,"Meißen, Landkreis",22838
+2020,14627,"Meißen, Landkreis",23248
+2021,14627,"Meißen, Landkreis",23787
+2022,14627,"Meißen, Landkreis",25745
+2023,14627,"Meißen, Landkreis",27060
+2024,14627,"Meißen, Landkreis",28264
+2019,14628,"Sächsische Schweiz-Osterzgebirge, Landkreis",22389
+2020,14628,"Sächsische Schweiz-Osterzgebirge, Landkreis",22843
+2021,14628,"Sächsische Schweiz-Osterzgebirge, Landkreis",23207
+2022,14628,"Sächsische Schweiz-Osterzgebirge, Landkreis",25084
+2023,14628,"Sächsische Schweiz-Osterzgebirge, Landkreis",26390
+2024,14628,"Sächsische Schweiz-Osterzgebirge, Landkreis",27573
+2019,14511,"Chemnitz, Kreisfreie Stadt",21796
+2020,14511,"Chemnitz, Kreisfreie Stadt",22184
+2021,14511,"Chemnitz, Kreisfreie Stadt",22690
+2022,14511,"Chemnitz, Kreisfreie Stadt",24313
+2023,14511,"Chemnitz, Kreisfreie Stadt",25403
+2024,14511,"Chemnitz, Kreisfreie Stadt",26304
+2019,14521,Erzgebirgskreis,21705
+2020,14521,Erzgebirgskreis,22179
+2021,14521,Erzgebirgskreis,22634
+2022,14521,Erzgebirgskreis,24476
+2023,14521,Erzgebirgskreis,25840
+2024,14521,Erzgebirgskreis,27107
+2019,14522,"Mittelsachsen, Landkreis",21943
+2020,14522,"Mittelsachsen, Landkreis",22378
+2021,14522,"Mittelsachsen, Landkreis",22845
+2022,14522,"Mittelsachsen, Landkreis",24839
+2023,14522,"Mittelsachsen, Landkreis",26097
+2024,14522,"Mittelsachsen, Landkreis",27194
+2019,14523,Vogtlandkreis,21643
+2020,14523,Vogtlandkreis,22117
+2021,14523,Vogtlandkreis,22583
+2022,14523,Vogtlandkreis,24364
+2023,14523,Vogtlandkreis,25652
+2024,14523,Vogtlandkreis,26824
+2019,14524,"Zwickau, Landkreis",22248
+2020,14524,"Zwickau, Landkreis",22719
+2021,14524,"Zwickau, Landkreis",22991
+2022,14524,"Zwickau, Landkreis",24660
+2023,14524,"Zwickau, Landkreis",26028
+2024,14524,"Zwickau, Landkreis",27274
+2019,14713,"Leipzig, Kreisfreie Stadt",20842
+2020,14713,"Leipzig, Kreisfreie Stadt",21227
+2021,14713,"Leipzig, Kreisfreie Stadt",21662
+2022,14713,"Leipzig, Kreisfreie Stadt",23176
+2023,14713,"Leipzig, Kreisfreie Stadt",24115
+2024,14713,"Leipzig, Kreisfreie Stadt",24966
+2019,14729,"Leipzig, Landkreis",23340
+2020,14729,"Leipzig, Landkreis",23938
+2021,14729,"Leipzig, Landkreis",24273
+2022,14729,"Leipzig, Landkreis",26350
+2023,14729,"Leipzig, Landkreis",27560
+2024,14729,"Leipzig, Landkreis",28685
+2019,14730,"Nordsachsen, Landkreis",22485
+2020,14730,"Nordsachsen, Landkreis",22418
+2021,14730,"Nordsachsen, Landkreis",22770
+2022,14730,"Nordsachsen, Landkreis",24628
+2023,14730,"Nordsachsen, Landkreis",25844
+2024,14730,"Nordsachsen, Landkreis",26978
+2019,15001,"Dessau-Roßlau, Kreisfreie Stadt",22254
+2020,15001,"Dessau-Roßlau, Kreisfreie Stadt",22995
+2021,15001,"Dessau-Roßlau, Kreisfreie Stadt",23626
+2022,15001,"Dessau-Roßlau, Kreisfreie Stadt",24909
+2023,15001,"Dessau-Roßlau, Kreisfreie Stadt",25986
+2024,15001,"Dessau-Roßlau, Kreisfreie Stadt",27220
+2019,15002,"Halle (Saale), Kreisfreie Stadt",20264
+2020,15002,"Halle (Saale), Kreisfreie Stadt",21186
+2021,15002,"Halle (Saale), Kreisfreie Stadt",21854
+2022,15002,"Halle (Saale), Kreisfreie Stadt",23156
+2023,15002,"Halle (Saale), Kreisfreie Stadt",24023
+2024,15002,"Halle (Saale), Kreisfreie Stadt",25108
+2019,15003,"Magdeburg, Landeshauptstadt, Kreisfreie Stadt",20239
+2020,15003,"Magdeburg, Landeshauptstadt, Kreisfreie Stadt",21023
+2021,15003,"Magdeburg, Landeshauptstadt, Kreisfreie Stadt",21697
+2022,15003,"Magdeburg, Landeshauptstadt, Kreisfreie Stadt",22479
+2023,15003,"Magdeburg, Landeshauptstadt, Kreisfreie Stadt",23301
+2024,15003,"Magdeburg, Landeshauptstadt, Kreisfreie Stadt",24244
+2019,15081,Altmarkkreis Salzwedel,22000
+2020,15081,Altmarkkreis Salzwedel,22574
+2021,15081,Altmarkkreis Salzwedel,23089
+2022,15081,Altmarkkreis Salzwedel,24945
+2023,15081,Altmarkkreis Salzwedel,25681
+2024,15081,Altmarkkreis Salzwedel,26884
+2019,15082,"Anhalt-Bitterfeld, Landkreis",21575
+2020,15082,"Anhalt-Bitterfeld, Landkreis",22415
+2021,15082,"Anhalt-Bitterfeld, Landkreis",22998
+2022,15082,"Anhalt-Bitterfeld, Landkreis",24732
+2023,15082,"Anhalt-Bitterfeld, Landkreis",25568
+2024,15082,"Anhalt-Bitterfeld, Landkreis",26765
+2019,15086,"Jerichower Land, Landkreis",22601
+2020,15086,"Jerichower Land, Landkreis",23038
+2021,15086,"Jerichower Land, Landkreis",23802
+2022,15086,"Jerichower Land, Landkreis",25702
+2023,15086,"Jerichower Land, Landkreis",26289
+2024,15086,"Jerichower Land, Landkreis",27643
+2019,15083,"Börde, Landkreis",22607
+2020,15083,"Börde, Landkreis",23243
+2021,15083,"Börde, Landkreis",23671
+2022,15083,"Börde, Landkreis",25543
+2023,15083,"Börde, Landkreis",26499
+2024,15083,"Börde, Landkreis",27723
+2019,15084,Burgenlandkreis,21332
+2020,15084,Burgenlandkreis,22078
+2021,15084,Burgenlandkreis,22667
+2022,15084,Burgenlandkreis,24119
+2023,15084,Burgenlandkreis,24994
+2024,15084,Burgenlandkreis,26194
+2019,15085,"Harz, Landkreis",21586
+2020,15085,"Harz, Landkreis",22088
+2021,15085,"Harz, Landkreis",22578
+2022,15085,"Harz, Landkreis",24309
+2023,15085,"Harz, Landkreis",25330
+2024,15085,"Harz, Landkreis",26570
+2019,15087,"Mansfeld-Südharz, Landkreis",20586
+2020,15087,"Mansfeld-Südharz, Landkreis",21447
+2021,15087,"Mansfeld-Südharz, Landkreis",21895
+2022,15087,"Mansfeld-Südharz, Landkreis",23452
+2023,15087,"Mansfeld-Südharz, Landkreis",24507
+2024,15087,"Mansfeld-Südharz, Landkreis",25706
+2019,15088,Saalekreis,22423
+2020,15088,Saalekreis,23079
+2021,15088,Saalekreis,23615
+2022,15088,Saalekreis,25364
+2023,15088,Saalekreis,26355
+2024,15088,Saalekreis,27516
+2019,15089,Salzlandkreis,20662
+2020,15089,Salzlandkreis,21523
+2021,15089,Salzlandkreis,22017
+2022,15089,Salzlandkreis,23763
+2023,15089,Salzlandkreis,24704
+2024,15089,Salzlandkreis,25932
+2019,15090,"Stendal, Landkreis",21077
+2020,15090,"Stendal, Landkreis",21852
+2021,15090,"Stendal, Landkreis",22464
+2022,15090,"Stendal, Landkreis",24233
+2023,15090,"Stendal, Landkreis",25149
+2024,15090,"Stendal, Landkreis",26253
+2019,15091,"Wittenberg, Landkreis",21987
+2020,15091,"Wittenberg, Landkreis",22776
+2021,15091,"Wittenberg, Landkreis",23192
+2022,15091,"Wittenberg, Landkreis",25048
+2023,15091,"Wittenberg, Landkreis",25968
+2024,15091,"Wittenberg, Landkreis",27186
+2019,01001,"Flensburg, Kreisfreie Stadt",19537
+2020,01001,"Flensburg, Kreisfreie Stadt",19390
+2021,01001,"Flensburg, Kreisfreie Stadt",20063
+2022,01001,"Flensburg, Kreisfreie Stadt",21891
+2023,01001,"Flensburg, Kreisfreie Stadt",22852
+2024,01001,"Flensburg, Kreisfreie Stadt",23776
+2019,01002,"Kiel, Landeshauptstadt, Kreisfreie Stadt",20896
+2020,01002,"Kiel, Landeshauptstadt, Kreisfreie Stadt",21383
+2021,01002,"Kiel, Landeshauptstadt, Kreisfreie Stadt",22010
+2022,01002,"Kiel, Landeshauptstadt, Kreisfreie Stadt",23754
+2023,01002,"Kiel, Landeshauptstadt, Kreisfreie Stadt",24726
+2024,01002,"Kiel, Landeshauptstadt, Kreisfreie Stadt",25614
+2019,01003,"Lübeck, Hansestadt, Kreisfreie Stadt",22092
+2020,01003,"Lübeck, Hansestadt, Kreisfreie Stadt",22468
+2021,01003,"Lübeck, Hansestadt, Kreisfreie Stadt",22999
+2022,01003,"Lübeck, Hansestadt, Kreisfreie Stadt",24930
+2023,01003,"Lübeck, Hansestadt, Kreisfreie Stadt",26084
+2024,01003,"Lübeck, Hansestadt, Kreisfreie Stadt",27086
+2019,01004,"Neumünster, Kreisfreie Stadt",20884
+2020,01004,"Neumünster, Kreisfreie Stadt",21167
+2021,01004,"Neumünster, Kreisfreie Stadt",21665
+2022,01004,"Neumünster, Kreisfreie Stadt",23209
+2023,01004,"Neumünster, Kreisfreie Stadt",24342
+2024,01004,"Neumünster, Kreisfreie Stadt",25300
+2019,01051,"Dithmarschen, Kreis",25104
+2020,01051,"Dithmarschen, Kreis",25383
+2021,01051,"Dithmarschen, Kreis",25933
+2022,01051,"Dithmarschen, Kreis",30740
+2023,01051,"Dithmarschen, Kreis",31140
+2024,01051,"Dithmarschen, Kreis",31863
+2019,01053,"Herzogtum Lauenburg, Kreis",25517
+2020,01053,"Herzogtum Lauenburg, Kreis",25948
+2021,01053,"Herzogtum Lauenburg, Kreis",26296
+2022,01053,"Herzogtum Lauenburg, Kreis",28176
+2023,01053,"Herzogtum Lauenburg, Kreis",29295
+2024,01053,"Herzogtum Lauenburg, Kreis",30223
+2019,01054,"Nordfriesland, Kreis",28407
+2020,01054,"Nordfriesland, Kreis",28216
+2021,01054,"Nordfriesland, Kreis",28842
+2022,01054,"Nordfriesland, Kreis",34478
+2023,01054,"Nordfriesland, Kreis",34591
+2024,01054,"Nordfriesland, Kreis",35014
+2019,01055,"Ostholstein, Kreis",25896
+2020,01055,"Ostholstein, Kreis",26195
+2021,01055,"Ostholstein, Kreis",27055
+2022,01055,"Ostholstein, Kreis",29313
+2023,01055,"Ostholstein, Kreis",30352
+2024,01055,"Ostholstein, Kreis",31283
+2019,01056,"Pinneberg, Kreis",26604
+2020,01056,"Pinneberg, Kreis",26725
+2021,01056,"Pinneberg, Kreis",27547
+2022,01056,"Pinneberg, Kreis",29595
+2023,01056,"Pinneberg, Kreis",30839
+2024,01056,"Pinneberg, Kreis",31890
+2019,01057,"Plön, Kreis",25391
+2020,01057,"Plön, Kreis",26020
+2021,01057,"Plön, Kreis",26692
+2022,01057,"Plön, Kreis",28390
+2023,01057,"Plön, Kreis",29465
+2024,01057,"Plön, Kreis",30590
+2019,01058,"Rendsburg-Eckernförde, Kreis",26038
+2020,01058,"Rendsburg-Eckernförde, Kreis",26157
+2021,01058,"Rendsburg-Eckernförde, Kreis",27271
+2022,01058,"Rendsburg-Eckernförde, Kreis",29482
+2023,01058,"Rendsburg-Eckernförde, Kreis",30435
+2024,01058,"Rendsburg-Eckernförde, Kreis",31434
+2019,01059,"Schleswig-Flensburg, Kreis",24756
+2020,01059,"Schleswig-Flensburg, Kreis",24724
+2021,01059,"Schleswig-Flensburg, Kreis",25245
+2022,01059,"Schleswig-Flensburg, Kreis",27910
+2023,01059,"Schleswig-Flensburg, Kreis",28514
+2024,01059,"Schleswig-Flensburg, Kreis",29385
+2019,01060,"Segeberg, Kreis",25702
+2020,01060,"Segeberg, Kreis",25785
+2021,01060,"Segeberg, Kreis",26978
+2022,01060,"Segeberg, Kreis",28324
+2023,01060,"Segeberg, Kreis",29390
+2024,01060,"Segeberg, Kreis",30394
+2019,01061,"Steinburg, Kreis",24072
+2020,01061,"Steinburg, Kreis",24296
+2021,01061,"Steinburg, Kreis",25611
+2022,01061,"Steinburg, Kreis",28610
+2023,01061,"Steinburg, Kreis",29515
+2024,01061,"Steinburg, Kreis",30350
+2019,01062,"Stormarn, Kreis",27978
+2020,01062,"Stormarn, Kreis",28270
+2021,01062,"Stormarn, Kreis",28994
+2022,01062,"Stormarn, Kreis",31193
+2023,01062,"Stormarn, Kreis",32671
+2024,01062,"Stormarn, Kreis",33711
+2019,16051,"Erfurt, Kreisfreie Stadt",20787
+2020,16051,"Erfurt, Kreisfreie Stadt",21227
+2021,16051,"Erfurt, Kreisfreie Stadt",21687
+2022,16051,"Erfurt, Kreisfreie Stadt",23251
+2023,16051,"Erfurt, Kreisfreie Stadt",24291
+2024,16051,"Erfurt, Kreisfreie Stadt",25315
+2019,16052,"Gera, Kreisfreie Stadt",20739
+2020,16052,"Gera, Kreisfreie Stadt",21444
+2021,16052,"Gera, Kreisfreie Stadt",21903
+2022,16052,"Gera, Kreisfreie Stadt",23223
+2023,16052,"Gera, Kreisfreie Stadt",23987
+2024,16052,"Gera, Kreisfreie Stadt",24721
+2019,16053,"Jena, Kreisfreie Stadt",21342
+2020,16053,"Jena, Kreisfreie Stadt",21964
+2021,16053,"Jena, Kreisfreie Stadt",22604
+2022,16053,"Jena, Kreisfreie Stadt",24707
+2023,16053,"Jena, Kreisfreie Stadt",26111
+2024,16053,"Jena, Kreisfreie Stadt",27126
+2019,16055,"Weimar, Kreisfreie Stadt",20703
+2020,16055,"Weimar, Kreisfreie Stadt",21241
+2021,16055,"Weimar, Kreisfreie Stadt",21926
+2022,16055,"Weimar, Kreisfreie Stadt",23614
+2023,16055,"Weimar, Kreisfreie Stadt",24761
+2024,16055,"Weimar, Kreisfreie Stadt",25768
+2019,16061,"Eichsfeld, Landkreis",22303
+2020,16061,"Eichsfeld, Landkreis",22825
+2021,16061,"Eichsfeld, Landkreis",23007
+2022,16061,"Eichsfeld, Landkreis",25057
+2023,16061,"Eichsfeld, Landkreis",26089
+2024,16061,"Eichsfeld, Landkreis",27132
+2019,16062,"Nordhausen, Landkreis",20617
+2020,16062,"Nordhausen, Landkreis",21170
+2021,16062,"Nordhausen, Landkreis",21677
+2022,16062,"Nordhausen, Landkreis",23312
+2023,16062,"Nordhausen, Landkreis",24324
+2024,16062,"Nordhausen, Landkreis",25478
+2019,16064,Unstrut-Hainich-Kreis,20403
+2020,16064,Unstrut-Hainich-Kreis,21237
+2021,16064,Unstrut-Hainich-Kreis,21825
+2022,16064,Unstrut-Hainich-Kreis,23575
+2023,16064,Unstrut-Hainich-Kreis,24562
+2024,16064,Unstrut-Hainich-Kreis,25628
+2019,16065,Kyffhäuserkreis,20198
+2020,16065,Kyffhäuserkreis,20894
+2021,16065,Kyffhäuserkreis,21433
+2022,16065,Kyffhäuserkreis,23205
+2023,16065,Kyffhäuserkreis,24185
+2024,16065,Kyffhäuserkreis,25373
+2019,16067,"Gotha, Landkreis",20934
+2020,16067,"Gotha, Landkreis",21239
+2021,16067,"Gotha, Landkreis",21694
+2022,16067,"Gotha, Landkreis",23603
+2023,16067,"Gotha, Landkreis",24674
+2024,16067,"Gotha, Landkreis",25751
+2019,16068,"Sömmerda, Landkreis",21383
+2020,16068,"Sömmerda, Landkreis",21936
+2021,16068,"Sömmerda, Landkreis",22515
+2022,16068,"Sömmerda, Landkreis",24739
+2023,16068,"Sömmerda, Landkreis",25605
+2024,16068,"Sömmerda, Landkreis",26670
+2019,16069,"Hildburghausen, Landkreis",22323
+2020,16069,"Hildburghausen, Landkreis",22700
+2021,16069,"Hildburghausen, Landkreis",23019
+2022,16069,"Hildburghausen, Landkreis",24841
+2023,16069,"Hildburghausen, Landkreis",26184
+2024,16069,"Hildburghausen, Landkreis",27429
+2019,16071,"Weimarer Land, Landkreis",21632
+2020,16071,"Weimarer Land, Landkreis",22261
+2021,16071,"Weimarer Land, Landkreis",22960
+2022,16071,"Weimarer Land, Landkreis",25079
+2023,16071,"Weimarer Land, Landkreis",26018
+2024,16071,"Weimarer Land, Landkreis",27090
+2019,16074,Saale-Holzland-Kreis,21897
+2020,16074,Saale-Holzland-Kreis,22574
+2021,16074,Saale-Holzland-Kreis,23071
+2022,16074,Saale-Holzland-Kreis,25216
+2023,16074,Saale-Holzland-Kreis,26312
+2024,16074,Saale-Holzland-Kreis,27367
+2019,16075,Saale-Orla-Kreis,21454
+2020,16075,Saale-Orla-Kreis,22143
+2021,16075,Saale-Orla-Kreis,22539
+2022,16075,Saale-Orla-Kreis,24800
+2023,16075,Saale-Orla-Kreis,25924
+2024,16075,Saale-Orla-Kreis,27059
+2019,16076,"Greiz, Landkreis",22201
+2020,16076,"Greiz, Landkreis",22713
+2021,16076,"Greiz, Landkreis",23032
+2022,16076,"Greiz, Landkreis",25241
+2023,16076,"Greiz, Landkreis",26408
+2024,16076,"Greiz, Landkreis",27482
+2019,16077,"Altenburger Land, Landkreis",21610
+2020,16077,"Altenburger Land, Landkreis",22459
+2021,16077,"Altenburger Land, Landkreis",22688
+2022,16077,"Altenburger Land, Landkreis",24666
+2023,16077,"Altenburger Land, Landkreis",25644
+2024,16077,"Altenburger Land, Landkreis",26610
+2019,16066,"Schmalkalden-Meiningen, Landkreis",22253
+2020,16066,"Schmalkalden-Meiningen, Landkreis",22592
+2021,16066,"Schmalkalden-Meiningen, Landkreis",23098
+2022,16066,"Schmalkalden-Meiningen, Landkreis",24975
+2023,16066,"Schmalkalden-Meiningen, Landkreis",26143
+2024,16066,"Schmalkalden-Meiningen, Landkreis",27299
+2019,16063,Wartburgkreis,22093
+2020,16063,Wartburgkreis,22922
+2021,16063,Wartburgkreis,23327
+2022,16063,Wartburgkreis,25246
+2023,16063,Wartburgkreis,26556
+2024,16063,Wartburgkreis,27733
+2019,16054,"Suhl, Kreisfreie Stadt",23065
+2020,16054,"Suhl, Kreisfreie Stadt",23362
+2021,16054,"Suhl, Kreisfreie Stadt",24175
+2022,16054,"Suhl, Kreisfreie Stadt",25151
+2023,16054,"Suhl, Kreisfreie Stadt",26055
+2024,16054,"Suhl, Kreisfreie Stadt",27623
+2019,16070,Ilm-Kreis,21048
+2020,16070,Ilm-Kreis,21519
+2021,16070,Ilm-Kreis,22099
+2022,16070,Ilm-Kreis,24063
+2023,16070,Ilm-Kreis,25045
+2024,16070,Ilm-Kreis,26063
+2019,16073,"Saalfeld-Rudolstadt, Landkreis",21776
+2020,16073,"Saalfeld-Rudolstadt, Landkreis",22276
+2021,16073,"Saalfeld-Rudolstadt, Landkreis",22631
+2022,16073,"Saalfeld-Rudolstadt, Landkreis",24492
+2023,16073,"Saalfeld-Rudolstadt, Landkreis",25684
+2024,16073,"Saalfeld-Rudolstadt, Landkreis",26938
+2019,16072,"Sonneberg, Landkreis",21813
+2020,16072,"Sonneberg, Landkreis",22369
+2021,16072,"Sonneberg, Landkreis",22784
+2022,16072,"Sonneberg, Landkreis",24427
+2023,16072,"Sonneberg, Landkreis",25634
+2024,16072,"Sonneberg, Landkreis",26969

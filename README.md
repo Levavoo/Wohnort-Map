@@ -1,5 +1,8 @@
 # Wohnort-Kompass
 
+[Aktualisierte Datenquellen, neun CSV-Tabellen und Gebietsstände (Dezember 2026)](resources/2026-12/README.md)
+
+
 Wohnort-Kompass ist ein Monorepo fuer einen datenbasierten Wohnortvergleich fuer Gemeinden in Deutschland. Das Projekt kombiniert:
 
 - ein `FastAPI`-Backend mit `SQLModel`, `Alembic` und `PostGIS`

@@ -1,0 +1,1011 @@
+observation_year,publisher_subdistrict_id,area,state,detached_one_two_family_eur_per_sqm_band
+2023,10010000,Flensburg,Schleswig-Holstein,2500 bis unter 3000
+2024,10010000,Flensburg,Schleswig-Holstein,2500 bis unter 3000
+2023,10020000,Kiel,Schleswig-Holstein,3000 bis unter 3500
+2024,10020000,Kiel,Schleswig-Holstein,3000 bis unter 3500
+2023,10030000,Lübeck,Schleswig-Holstein,3000 bis unter 3500
+2024,10030000,Lübeck,Schleswig-Holstein,3000 bis unter 3500
+2023,10040000,Neumünster,Schleswig-Holstein,2000 bis unter 2250
+2024,10040000,Neumünster,Schleswig-Holstein,2000 bis unter 2250
+2023,10510000,"Dithmarschen, Ldkr.",Schleswig-Holstein,1500 bis unter 2000
+2024,10510000,"Dithmarschen, Ldkr.",Schleswig-Holstein,1500 bis unter 2000
+2023,10530001,"Herzogtum Lauenburg, Ldkr. -Großraum Hamburg",Schleswig-Holstein,3000 bis unter 3500
+2024,10530001,"Herzogtum Lauenburg, Ldkr. -Großraum Hamburg",Schleswig-Holstein,3500 und mehr
+2023,10530002,"Herzogtum Lauenburg, Ldkr. - ohne Großraum Hamburg",Schleswig-Holstein,2500 bis unter 3000
+2024,10530002,"Herzogtum Lauenburg, Ldkr. - ohne Großraum Hamburg",Schleswig-Holstein,2500 bis unter 3000
+2023,10540001,"Nordfriesland, Ldkr.- Tourismuslagen",Schleswig-Holstein,2000 bis unter 2250
+2024,10540001,"Nordfriesland, Ldkr.- Tourismuslagen",Schleswig-Holstein,2500 bis unter 3000
+2023,10540002,"Nordfriesland, Ldkr.- Kreisgebiet, Nicht-Tourismuslagen",Schleswig-Holstein,1500 bis unter 2000
+2024,10540002,"Nordfriesland, Ldkr.- Kreisgebiet, Nicht-Tourismuslagen",Schleswig-Holstein,1500 bis unter 2000
+2023,10550000,"Ostholstein, Ldkr.",Schleswig-Holstein,2500 bis unter 3000
+2024,10550000,"Ostholstein, Ldkr.",Schleswig-Holstein,2500 bis unter 3000
+2023,10560001,"Pinneberg, Ldkr.- Großraum Hamburg",Schleswig-Holstein,3000 bis unter 3500
+2024,10560001,"Pinneberg, Ldkr.- Großraum Hamburg",Schleswig-Holstein,3000 bis unter 3500
+2023,10560002,"Pinneberg, Ldkr.- ohne Großraum Hamburg",Schleswig-Holstein,2500 bis unter 3000
+2024,10560002,"Pinneberg, Ldkr.- ohne Großraum Hamburg",Schleswig-Holstein,2500 bis unter 3000
+2023,10570000,"Plön, Ldkr.",Schleswig-Holstein,2500 bis unter 3000
+2024,10570000,"Plön, Ldkr.",Schleswig-Holstein,2500 bis unter 3000
+2023,10580000,"Rendsburg-Eckernförde, Ldkr.",Schleswig-Holstein,2500 bis unter 3000
+2024,10580000,"Rendsburg-Eckernförde, Ldkr.",Schleswig-Holstein,2250 bis unter 2500
+2023,10590000,"Schleswig-Flensburg, Ldkr.",Schleswig-Holstein,2000 bis unter 2250
+2024,10590000,"Schleswig-Flensburg, Ldkr.",Schleswig-Holstein,1500 bis unter 2000
+2023,10600001,"Segeberg, Ldkr.- Großraum Hamburg",Schleswig-Holstein,3000 bis unter 3500
+2024,10600001,"Segeberg, Ldkr.- Großraum Hamburg",Schleswig-Holstein,3000 bis unter 3500
+2023,10600002,"Segeberg, Ldkr.- ohne Großraum Hamburg",Schleswig-Holstein,2500 bis unter 3000
+2024,10600002,"Segeberg, Ldkr.- ohne Großraum Hamburg",Schleswig-Holstein,2500 bis unter 3000
+2023,10610000,"Steinburg, Ldkr.",Schleswig-Holstein,1500 bis unter 2000
+2024,10610000,"Steinburg, Ldkr.",Schleswig-Holstein,1500 bis unter 2000
+2023,10620001,"Stormarn, Ldkr.- Großraum Hamburg",Schleswig-Holstein,3500 und mehr
+2024,10620001,"Stormarn, Ldkr.- Großraum Hamburg",Schleswig-Holstein,3500 und mehr
+2023,10620002,"Stormarn, Ldkr.- ohne Großraum Hamburg",Schleswig-Holstein,3000 bis unter 3500
+2024,10620002,"Stormarn, Ldkr.- ohne Großraum Hamburg",Schleswig-Holstein,3000 bis unter 3500
+2023,2e+07,Hamburg,Hamburg,3500 und mehr
+2024,2e+07,Hamburg,Hamburg,3500 und mehr
+2023,31010000,Braunschweig,Niedersachsen,2500 bis unter 3000
+2024,31010000,Braunschweig,Niedersachsen,2500 bis unter 3000
+2023,31020000,Salzgitter,Niedersachsen,1500 bis unter 2000
+2024,31020000,Salzgitter,Niedersachsen,1500 bis unter 2000
+2023,31030000,Wolfsburg,Niedersachsen,2250 bis unter 2500
+2024,31030000,Wolfsburg,Niedersachsen,2250 bis unter 2500
+2023,31510000,"Gifhorn, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,31510000,"Gifhorn, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,31530000,"Goslar, Ldkr.",Niedersachsen,bis unter 1500
+2024,31530000,"Goslar, Ldkr.",Niedersachsen,bis unter 1500
+2023,31540000,"Helmstedt, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,31540000,"Helmstedt, Ldkr.",Niedersachsen,bis unter 1500
+2023,31550000,"Northeim, Ldkr.",Niedersachsen,bis unter 1500
+2024,31550000,"Northeim, Ldkr.",Niedersachsen,bis unter 1500
+2023,31570000,"Peine, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,31570000,"Peine, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,31580000,"Wolfenbüttel, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,31580000,"Wolfenbüttel, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,31590001,"Göttingen, Ldkr.- Altkreis Göttingen - Stadt Göttingen",Niedersachsen,2500 bis unter 3000
+2024,31590001,"Göttingen, Ldkr.- Altkreis Göttingen - Stadt Göttingen",Niedersachsen,3000 bis unter 3500
+2023,31590002,"Göttingen, Ldkr.- Altkreis Göttingen - ohne Stadt Götting",Niedersachsen,1500 bis unter 2000
+2024,31590002,"Göttingen, Ldkr.- Altkreis Göttingen - ohne Stadt Götting",Niedersachsen,1500 bis unter 2000
+2023,31590003,"Göttingen, Ldkr.- Altkreis Osterode am Harz",Niedersachsen,bis unter 1500
+2024,31590003,"Göttingen, Ldkr.- Altkreis Osterode am Harz",Niedersachsen,bis unter 1500
+2023,32410001,"Hannover, Region- Stadt Hannover",Niedersachsen,3000 bis unter 3500
+2024,32410001,"Hannover, Region- Stadt Hannover",Niedersachsen,3000 bis unter 3500
+2023,32410002,"Hannover, Region- Großraum Hannover",Niedersachsen,2500 bis unter 3000
+2024,32410002,"Hannover, Region- Großraum Hannover",Niedersachsen,2500 bis unter 3000
+2023,32410003,"Hannover, Region- Ländliche Gemeinden",Niedersachsen,2250 bis unter 2500
+2024,32410003,"Hannover, Region- Ländliche Gemeinden",Niedersachsen,2000 bis unter 2250
+2023,32510000,"Diepholz, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,32510000,"Diepholz, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,32520000,"Hameln-Pyrmont, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,32520000,"Hameln-Pyrmont, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,32540000,"Hildesheim, Ldkr.",Niedersachsen,bis unter 1500
+2024,32540000,"Hildesheim, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,32550000,"Holzminden, Ldkr.",Niedersachsen,bis unter 1500
+2024,32550000,"Holzminden, Ldkr.",Niedersachsen,bis unter 1500
+2023,32560000,"Nienburg (Weser), Ldkr.",Niedersachsen,bis unter 1500
+2024,32560000,"Nienburg (Weser), Ldkr.",Niedersachsen,bis unter 1500
+2023,32570000,"Schaumburg, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,32570000,"Schaumburg, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,33510000,"Celle, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,33510000,"Celle, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,33520000,"Cuxhaven, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,33520000,"Cuxhaven, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,33530001,Harburg- Großraum Hamburg,Niedersachsen,3000 bis unter 3500
+2024,33530001,Harburg- Großraum Hamburg,Niedersachsen,3000 bis unter 3500
+2023,33530002,"Harburg, Ldkr.- ohne Großraum Hamburg",Niedersachsen,3000 bis unter 3500
+2024,33530002,"Harburg, Ldkr.- ohne Großraum Hamburg",Niedersachsen,2500 bis unter 3000
+2023,33540000,"Lüchow-Dannenberg, Ldkr.",Niedersachsen,bis unter 1500
+2024,33540000,"Lüchow-Dannenberg, Ldkr.",Niedersachsen,bis unter 1500
+2023,33550000,"Lüneburg, Ldkr.",Niedersachsen,2500 bis unter 3000
+2024,33550000,"Lüneburg, Ldkr.",Niedersachsen,2500 bis unter 3000
+2023,33560000,"Osterholz, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,33560000,"Osterholz, Ldkr.",Niedersachsen,2000 bis unter 2250
+2023,33570000,"Rotenburg (Wümme), Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,33570000,"Rotenburg (Wümme), Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,33580000,"Heidekreis, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,33580000,"Heidekreis, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,33590001,"Stade, Ldkr.- Großraum Hamburg",Niedersachsen,2500 bis unter 3000
+2024,33590001,"Stade, Ldkr.- Großraum Hamburg",Niedersachsen,2500 bis unter 3000
+2023,33590002,"Stade, Ldkr.- ohne Küstenbereich",Niedersachsen,2000 bis unter 2250
+2024,33590002,"Stade, Ldkr.- ohne Küstenbereich",Niedersachsen,2000 bis unter 2250
+2023,33600000,"Uelzen, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,33600000,"Uelzen, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,33610000,"Verden, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,33610000,"Verden, Ldkr.",Niedersachsen,2000 bis unter 2250
+2023,34010000,Delmenhorst,Niedersachsen,1500 bis unter 2000
+2024,34010000,Delmenhorst,Niedersachsen,1500 bis unter 2000
+2023,34020000,Emden,Niedersachsen,1500 bis unter 2000
+2024,34020000,Emden,Niedersachsen,1500 bis unter 2000
+2023,34030000,Oldenburg (Oldenburg),Niedersachsen,2500 bis unter 3000
+2024,34030000,Oldenburg (Oldenburg),Niedersachsen,2500 bis unter 3000
+2023,34040000,Osnabrück,Niedersachsen,2500 bis unter 3000
+2024,34040000,Osnabrück,Niedersachsen,2250 bis unter 2500
+2023,34050000,Wilhelmshaven,Niedersachsen,1500 bis unter 2000
+2024,34050000,Wilhelmshaven,Niedersachsen,1500 bis unter 2000
+2023,34510000,"Ammerland, Ldkr.",Niedersachsen,2000 bis unter 2250
+2024,34510000,"Ammerland, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,34520001,"Aurich, Ldkr.- Küste",Niedersachsen,1500 bis unter 2000
+2024,34520001,"Aurich, Ldkr.- Küste",Niedersachsen,1500 bis unter 2000
+2023,34520002,"Aurich, Ldkr.- ohne Küstenbereich",Niedersachsen,1500 bis unter 2000
+2024,34520002,"Aurich, Ldkr.- ohne Küstenbereich",Niedersachsen,bis unter 1500
+2023,34530000,"Cloppenburg, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,34530000,"Cloppenburg, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,34540000,"Emsland, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,34540000,"Emsland, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,34550001,"Friesland, Ldkr.- Küste",Niedersachsen,bis unter 1500
+2024,34550001,"Friesland, Ldkr.- Küste",Niedersachsen,1500 bis unter 2000
+2023,34550002,"Friesland, Ldkr.- ohne Küstenbereich",Niedersachsen,1500 bis unter 2000
+2024,34550002,"Friesland, Ldkr.- ohne Küstenbereich",Niedersachsen,1500 bis unter 2000
+2023,34560000,"Grafschaft Bentheim, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,34560000,"Grafschaft Bentheim, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,34570001,"Leer, Ldkr.- Küste",Niedersachsen,3000 bis unter 3500
+2024,34570001,"Leer, Ldkr.- Küste",Niedersachsen,2500 bis unter 3000
+2023,34570002,"Leer, Ldkr.- ohne Küstenbereich",Niedersachsen,1500 bis unter 2000
+2024,34570002,"Leer, Ldkr.- ohne Küstenbereich",Niedersachsen,1500 bis unter 2000
+2023,34580000,"Oldenburg, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,34580000,"Oldenburg, Ldkr.",Niedersachsen,2000 bis unter 2250
+2023,34590000,"Osnabrück, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,34590000,"Osnabrück, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,34600000,"Vechta, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,34600000,"Vechta, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,34610000,"Wesermarsch, Ldkr.",Niedersachsen,1500 bis unter 2000
+2024,34610000,"Wesermarsch, Ldkr.",Niedersachsen,1500 bis unter 2000
+2023,34620001,"Wittmund, Ldkr.- Küste",Niedersachsen,2250 bis unter 2500
+2024,34620001,"Wittmund, Ldkr.- Küste",Niedersachsen,2000 bis unter 2250
+2023,34620002,"Wittmund, Ldkr.- ohne Küstenbereich",Niedersachsen,1500 bis unter 2000
+2024,34620002,"Wittmund, Ldkr.- ohne Küstenbereich",Niedersachsen,bis unter 1500
+2023,40110000,Bremen,Bremen,2250 bis unter 2500
+2024,40110000,Bremen,Bremen,2250 bis unter 2500
+2023,40120000,Bremerhaven,Bremen,2000 bis unter 2250
+2024,40120000,Bremerhaven,Bremen,2000 bis unter 2250
+2023,51110000,Düsseldorf,Nordrhein-Westfalen,3500 und mehr
+2024,51110000,Düsseldorf,Nordrhein-Westfalen,3500 und mehr
+2023,51120000,Duisburg,Nordrhein-Westfalen,2500 bis unter 3000
+2024,51120000,Duisburg,Nordrhein-Westfalen,2000 bis unter 2250
+2023,51130000,Essen,Nordrhein-Westfalen,2500 bis unter 3000
+2024,51130000,Essen,Nordrhein-Westfalen,3000 bis unter 3500
+2023,51140000,Krefeld,Nordrhein-Westfalen,3500 und mehr
+2024,51140000,Krefeld,Nordrhein-Westfalen,3000 bis unter 3500
+2023,51160000,Mönchengladbach,Nordrhein-Westfalen,2500 bis unter 3000
+2024,51160000,Mönchengladbach,Nordrhein-Westfalen,2500 bis unter 3000
+2023,51170000,Mülheim an der Ruhr,Nordrhein-Westfalen,2500 bis unter 3000
+2024,51170000,Mülheim an der Ruhr,Nordrhein-Westfalen,3000 bis unter 3500
+2023,51190000,Oberhausen,Nordrhein-Westfalen,3000 bis unter 3500
+2024,51190000,Oberhausen,Nordrhein-Westfalen,3000 bis unter 3500
+2023,51200000,Remscheid,Nordrhein-Westfalen,2250 bis unter 2500
+2024,51200000,Remscheid,Nordrhein-Westfalen,2250 bis unter 2500
+2023,51220000,Solingen,Nordrhein-Westfalen,2500 bis unter 3000
+2024,51220000,Solingen,Nordrhein-Westfalen,2500 bis unter 3000
+2023,51240000,Wuppertal,Nordrhein-Westfalen,2500 bis unter 3000
+2024,51240000,Wuppertal,Nordrhein-Westfalen,2500 bis unter 3000
+2023,51540000,"Kleve, Ldkr.",Nordrhein-Westfalen,2250 bis unter 2500
+2024,51540000,"Kleve, Ldkr.",Nordrhein-Westfalen,2250 bis unter 2500
+2023,51580001,"Mettmann, Ldkr.(Region Düsseld.)",Nordrhein-Westfalen,3000 bis unter 3500
+2024,51580001,"Mettmann, Ldkr.(Region Düsseld.)",Nordrhein-Westfalen,3500 und mehr
+2023,51580002,"Mettmann, Ldkr.(Märkische Städteregion)",Nordrhein-Westfalen,3000 bis unter 3500
+2024,51580002,"Mettmann, Ldkr.(Märkische Städteregion)",Nordrhein-Westfalen,3000 bis unter 3500
+2023,51580003,"Mettmann, Ldkr.(Region Düsseld.)- Stadt Ratingen",Nordrhein-Westfalen,3500 und mehr
+2024,51580003,"Mettmann, Ldkr.(Region Düsseld.)- Stadt Ratingen",Nordrhein-Westfalen,3500 und mehr
+2023,51580004,"Mettmann, Ldkr.(Märkische Städteregion)- Stadt Velbert",Nordrhein-Westfalen,2500 bis unter 3000
+2024,51580004,"Mettmann, Ldkr.(Märkische Städteregion)- Stadt Velbert",Nordrhein-Westfalen,2500 bis unter 3000
+2023,51620001,Rhein-Kreis-Neuss- Land ohne Stadt Neuss,Nordrhein-Westfalen,3500 und mehr
+2024,51620001,Rhein-Kreis-Neuss- Land ohne Stadt Neuss,Nordrhein-Westfalen,3500 und mehr
+2023,51620002,Rhein-Kreis Neuss-Stadt Neuss,Nordrhein-Westfalen,3000 bis unter 3500
+2024,51620002,Rhein-Kreis Neuss-Stadt Neuss,Nordrhein-Westfalen,3000 bis unter 3500
+2023,51660000,"Viersen, Kreis",Nordrhein-Westfalen,2500 bis unter 3000
+2024,51660000,"Viersen, Kreis",Nordrhein-Westfalen,2500 bis unter 3000
+2023,51700001,"Wesel, Ldkr.(Niederrhein)",Nordrhein-Westfalen,2250 bis unter 2500
+2024,51700001,"Wesel, Ldkr.(Niederrhein)",Nordrhein-Westfalen,2250 bis unter 2500
+2023,51700002,"Wesel, Ldkr.(Ruhrgebiet)- Stadt Dinslaken",Nordrhein-Westfalen,2500 bis unter 3000
+2024,51700002,"Wesel, Ldkr.(Ruhrgebiet)- Stadt Dinslaken",Nordrhein-Westfalen,2500 bis unter 3000
+2023,51700003,"Wesel, Ldkr.(Niederrhein)- Stadt Moers",Nordrhein-Westfalen,2500 bis unter 3000
+2024,51700003,"Wesel, Ldkr.(Niederrhein)- Stadt Moers",Nordrhein-Westfalen,2500 bis unter 3000
+2023,51700004,"Wesel, Ldkr.(Niederrhein)- Stadt Wesel",Nordrhein-Westfalen,2500 bis unter 3000
+2024,51700004,"Wesel, Ldkr.(Niederrhein)- Stadt Wesel",Nordrhein-Westfalen,2500 bis unter 3000
+2023,53140000,Bonn,Nordrhein-Westfalen,3500 und mehr
+2024,53140000,Bonn,Nordrhein-Westfalen,3500 und mehr
+2023,53150000,Köln,Nordrhein-Westfalen,3500 und mehr
+2024,53150000,Köln,Nordrhein-Westfalen,3500 und mehr
+2023,53160000,Leverkusen,Nordrhein-Westfalen,3000 bis unter 3500
+2024,53160000,Leverkusen,Nordrhein-Westfalen,3000 bis unter 3500
+2023,53340001,Aachen,Nordrhein-Westfalen,3000 bis unter 3500
+2024,53340001,Aachen,Nordrhein-Westfalen,2500 bis unter 3000
+2023,53340002,"Aachen, Ldkr.",Nordrhein-Westfalen,2000 bis unter 2250
+2024,53340002,"Aachen, Ldkr.",Nordrhein-Westfalen,2250 bis unter 2500
+2023,53580001,"Düren, Ldkr.- Land ohne Stadt Düren",Nordrhein-Westfalen,1500 bis unter 2000
+2024,53580001,"Düren, Ldkr.- Land ohne Stadt Düren",Nordrhein-Westfalen,2250 bis unter 2500
+2023,53580002,"Düren, Ldkr.- Stadt Düren",Nordrhein-Westfalen,2000 bis unter 2250
+2024,53580002,"Düren, Ldkr.- Stadt Düren",Nordrhein-Westfalen,2000 bis unter 2250
+2023,53620000,Rhein-Erft-Kreis,Nordrhein-Westfalen,2500 bis unter 3000
+2024,53620000,Rhein-Erft-Kreis,Nordrhein-Westfalen,2500 bis unter 3000
+2023,53660000,"Euskirchen, Kreis",Nordrhein-Westfalen,1500 bis unter 2000
+2024,53660000,"Euskirchen, Kreis",Nordrhein-Westfalen,2000 bis unter 2250
+2023,53700000,"Heinsberg, Ldkr.",Nordrhein-Westfalen,2250 bis unter 2500
+2024,53700000,"Heinsberg, Ldkr.",Nordrhein-Westfalen,2000 bis unter 2250
+2023,53740000,Oberbergischer Kreis,Nordrhein-Westfalen,2000 bis unter 2250
+2024,53740000,Oberbergischer Kreis,Nordrhein-Westfalen,2000 bis unter 2250
+2023,53780001,Rheinisch-Bergischer-Kreis- Stadt Bergisch Gladbach,Nordrhein-Westfalen,3500 und mehr
+2024,53780001,Rheinisch-Bergischer-Kreis- Stadt Bergisch Gladbach,Nordrhein-Westfalen,3500 und mehr
+2023,53780002,Rheinisch-Bergischer-Kreis- Land ohne Stadt B. Gladbach,Nordrhein-Westfalen,3000 bis unter 3500
+2024,53780002,Rheinisch-Bergischer-Kreis- Land ohne Stadt B. Gladbach,Nordrhein-Westfalen,2500 bis unter 3000
+2023,53820000,Rhein-Sieg-Kreis,Nordrhein-Westfalen,2500 bis unter 3000
+2024,53820000,Rhein-Sieg-Kreis,Nordrhein-Westfalen,2500 bis unter 3000
+2023,55120000,Bottrop,Nordrhein-Westfalen,2500 bis unter 3000
+2024,55120000,Bottrop,Nordrhein-Westfalen,2500 bis unter 3000
+2023,55130000,Gelsenkirchen,Nordrhein-Westfalen,2500 bis unter 3000
+2024,55130000,Gelsenkirchen,Nordrhein-Westfalen,2250 bis unter 2500
+2023,55150000,Münster,Nordrhein-Westfalen,3500 und mehr
+2024,55150000,Münster,Nordrhein-Westfalen,3500 und mehr
+2023,55540001,Borken-Ldkr.- Land ohne Stadt Bochholt,Nordrhein-Westfalen,2250 bis unter 2500
+2024,55540001,Borken-Ldkr.- Land ohne Stadt Bochholt,Nordrhein-Westfalen,2000 bis unter 2250
+2023,55540002,"Borken, Ldkr.- Stadt Bocholt",Nordrhein-Westfalen,2250 bis unter 2500
+2024,55540002,"Borken, Ldkr.- Stadt Bocholt",Nordrhein-Westfalen,2250 bis unter 2500
+2023,55580000,"Coesfeld, Ldkr.",Nordrhein-Westfalen,2000 bis unter 2250
+2024,55580000,"Coesfeld, Ldkr.",Nordrhein-Westfalen,2250 bis unter 2500
+2023,55620001,Recklinghausen,Nordrhein-Westfalen,2500 bis unter 3000
+2024,55620001,Recklinghausen,Nordrhein-Westfalen,2500 bis unter 3000
+2023,55620002,"Recklinghausen, Ldkr. (Münsterland)",Nordrhein-Westfalen,2500 bis unter 3000
+2024,55620002,"Recklinghausen, Ldkr. (Münsterland)",Nordrhein-Westfalen,2500 bis unter 3000
+2023,55620003,"Recklinghausen, Ldkr.(Münsterland)- Stadt Dorsten",Nordrhein-Westfalen,2500 bis unter 3000
+2024,55620003,"Recklinghausen, Ldkr.(Münsterland)- Stadt Dorsten",Nordrhein-Westfalen,2500 bis unter 3000
+2023,55620004,"Recklinghausen, Ldkr.(Ruhrgebiet)- Stadt Gladbeck",Nordrhein-Westfalen,2250 bis unter 2500
+2024,55620004,"Recklinghausen, Ldkr.(Ruhrgebiet)- Stadt Gladbeck",Nordrhein-Westfalen,2500 bis unter 3000
+2023,55620005,"Recklinghausen, Ldkr.(Ruhrgebiet)- Stadt Recklinghausen",Nordrhein-Westfalen,2500 bis unter 3000
+2024,55620005,"Recklinghausen, Ldkr.(Ruhrgebiet)- Stadt Recklinghausen",Nordrhein-Westfalen,2250 bis unter 2500
+2023,55660001,"Steinfurt, Ldkr.- Land ohne Stadt Rheine",Nordrhein-Westfalen,2000 bis unter 2250
+2024,55660001,"Steinfurt, Ldkr.- Land ohne Stadt Rheine",Nordrhein-Westfalen,2000 bis unter 2250
+2023,55660002,"Steinfurt, Ldkr.- Stadt Rheine",Nordrhein-Westfalen,2000 bis unter 2250
+2024,55660002,"Steinfurt, Ldkr.- Stadt Rheine",Nordrhein-Westfalen,2000 bis unter 2250
+2023,55700000,"Warendorf, Ldkr.",Nordrhein-Westfalen,2000 bis unter 2250
+2024,55700000,"Warendorf, Ldkr.",Nordrhein-Westfalen,2250 bis unter 2500
+2023,57110000,Bielefeld,Nordrhein-Westfalen,2500 bis unter 3000
+2024,57110000,Bielefeld,Nordrhein-Westfalen,2500 bis unter 3000
+2023,57540001,"Gütersloh, Ldkr.- Land ohne Stadt Gütersloh",Nordrhein-Westfalen,2250 bis unter 2500
+2024,57540001,"Gütersloh, Ldkr.- Land ohne Stadt Gütersloh",Nordrhein-Westfalen,2250 bis unter 2500
+2023,57540002,"Güterloh, Ldkr.- Stadt Gütersloh",Nordrhein-Westfalen,2500 bis unter 3000
+2024,57540002,"Güterloh, Ldkr.- Stadt Gütersloh",Nordrhein-Westfalen,2500 bis unter 3000
+2023,57580001,Herford- Ldkr.,Nordrhein-Westfalen,1500 bis unter 2000
+2024,57580001,Herford- Ldkr.,Nordrhein-Westfalen,bis unter 1500
+2023,57620000,"Höxter, Ldkr.",Nordrhein-Westfalen,bis unter 1500
+2024,57620000,"Höxter, Ldkr.",Nordrhein-Westfalen,bis unter 1500
+2023,57660000,"Lippe, Ldkr.",Nordrhein-Westfalen,1500 bis unter 2000
+2024,57660000,"Lippe, Ldkr.",Nordrhein-Westfalen,1500 bis unter 2000
+2023,57700001,"Minden-Lübbecke, Ldkr.- Land ohne Stadt Minden",Nordrhein-Westfalen,1500 bis unter 2000
+2024,57700001,"Minden-Lübbecke, Ldkr.- Land ohne Stadt Minden",Nordrhein-Westfalen,1500 bis unter 2000
+2023,57700002,"Minden-Lübbecke, Ldkr.- Stadt Minden",Nordrhein-Westfalen,1500 bis unter 2000
+2024,57700002,"Minden-Lübbecke, Ldkr.- Stadt Minden",Nordrhein-Westfalen,1500 bis unter 2000
+2023,57740001,"Paderborn, Ldkr.- Land ohne Stadt Paderborn",Nordrhein-Westfalen,1500 bis unter 2000
+2024,57740001,"Paderborn, Ldkr.- Land ohne Stadt Paderborn",Nordrhein-Westfalen,2000 bis unter 2250
+2023,57740002,"Paderborn, Ldkr.- Stadt Paderborn",Nordrhein-Westfalen,3000 bis unter 3500
+2024,57740002,"Paderborn, Ldkr.- Stadt Paderborn",Nordrhein-Westfalen,2500 bis unter 3000
+2023,59110000,Bochum,Nordrhein-Westfalen,2250 bis unter 2500
+2024,59110000,Bochum,Nordrhein-Westfalen,2250 bis unter 2500
+2023,59130000,Dortmund,Nordrhein-Westfalen,2250 bis unter 2500
+2024,59130000,Dortmund,Nordrhein-Westfalen,2500 bis unter 3000
+2023,59140000,Hagen,Nordrhein-Westfalen,2000 bis unter 2250
+2024,59140000,Hagen,Nordrhein-Westfalen,1500 bis unter 2000
+2023,59150000,Hamm,Nordrhein-Westfalen,2250 bis unter 2500
+2024,59150000,Hamm,Nordrhein-Westfalen,2500 bis unter 3000
+2023,59160000,Herne,Nordrhein-Westfalen,2250 bis unter 2500
+2024,59160000,Herne,Nordrhein-Westfalen,2500 bis unter 3000
+2023,59540001,Ennepe-Ruhr-Kreis (Märkische Städteregion),Nordrhein-Westfalen,2500 bis unter 3000
+2024,59540001,Ennepe-Ruhr-Kreis (Märkische Städteregion),Nordrhein-Westfalen,2250 bis unter 2500
+2023,59540002,Ennepe-Ruhr-Kreis (Ruhrgebiet),Nordrhein-Westfalen,2500 bis unter 3000
+2024,59540002,Ennepe-Ruhr-Kreis (Ruhrgebiet),Nordrhein-Westfalen,2250 bis unter 2500
+2023,59580001,Hochsauerlandkreis- Stadt Arnsberg,Nordrhein-Westfalen,1500 bis unter 2000
+2024,59580001,Hochsauerlandkreis- Stadt Arnsberg,Nordrhein-Westfalen,1500 bis unter 2000
+2023,59580002,Hochsauerlandkreis- Land,Nordrhein-Westfalen,1500 bis unter 2000
+2024,59580002,Hochsauerlandkreis- Land,Nordrhein-Westfalen,1500 bis unter 2000
+2023,59620001,"Märkischer Kreis, Ldkr.- Land ohne Iserlohn und Lüdensch.",Nordrhein-Westfalen,1500 bis unter 2000
+2024,59620001,"Märkischer Kreis, Ldkr.- Land ohne Iserlohn und Lüdensch.",Nordrhein-Westfalen,1500 bis unter 2000
+2023,59620002,"Märkischer Kreis, Stadt Iserlohn",Nordrhein-Westfalen,2000 bis unter 2250
+2024,59620002,"Märkischer Kreis, Stadt Iserlohn",Nordrhein-Westfalen,2000 bis unter 2250
+2023,59620003,Märkischer Kreis- Stadt Lüdenscheid,Nordrhein-Westfalen,1500 bis unter 2000
+2024,59620003,Märkischer Kreis- Stadt Lüdenscheid,Nordrhein-Westfalen,1500 bis unter 2000
+2023,59660000,"Olpe, Kreis",Nordrhein-Westfalen,1500 bis unter 2000
+2024,59660000,"Olpe, Kreis",Nordrhein-Westfalen,1500 bis unter 2000
+2023,59700001,"Siegen-Wittgenstein, Ldkr.- Land ohne Stadt Siegen",Nordrhein-Westfalen,1500 bis unter 2000
+2024,59700001,"Siegen-Wittgenstein, Ldkr.- Land ohne Stadt Siegen",Nordrhein-Westfalen,1500 bis unter 2000
+2023,59700002,"Siegen-Wittgenstein, Ldkr.- Stadt Siegen",Nordrhein-Westfalen,1500 bis unter 2000
+2024,59700002,"Siegen-Wittgenstein, Ldkr.- Stadt Siegen",Nordrhein-Westfalen,1500 bis unter 2000
+2023,59740001,"Soest, Ldkr.(Münsterland)",Nordrhein-Westfalen,2000 bis unter 2250
+2024,59740001,"Soest, Ldkr.(Münsterland)",Nordrhein-Westfalen,2000 bis unter 2250
+2023,59740002,"Soest, Ldkr.(Sauer- u. Siegerland)",Nordrhein-Westfalen,1500 bis unter 2000
+2024,59740002,"Soest, Ldkr.(Sauer- u. Siegerland)",Nordrhein-Westfalen,1500 bis unter 2000
+2023,59740003,"Soest, Ldkr.(Münsterland)- Stadt Lippstadt",Nordrhein-Westfalen,2000 bis unter 2250
+2024,59740003,"Soest, Ldkr.(Münsterland)- Stadt Lippstadt",Nordrhein-Westfalen,2000 bis unter 2250
+2023,59780001,"Unna, Ldkr.(Münsterland)",Nordrhein-Westfalen,2500 bis unter 3000
+2024,59780001,"Unna, Ldkr.(Münsterland)",Nordrhein-Westfalen,2250 bis unter 2500
+2023,59780002,Unna,Nordrhein-Westfalen,2000 bis unter 2250
+2024,59780002,Unna,Nordrhein-Westfalen,2000 bis unter 2250
+2023,59780003,"Unna, Ldkr.(Ruhrgebiet)- Stadt Lünen",Nordrhein-Westfalen,2250 bis unter 2500
+2024,59780003,"Unna, Ldkr.(Ruhrgebiet)- Stadt Lünen",Nordrhein-Westfalen,2250 bis unter 2500
+2023,59780004,"Unna, Ldkr.(Ruhrgebiet)- Stadt Unna",Nordrhein-Westfalen,2250 bis unter 2500
+2024,59780004,"Unna, Ldkr.(Ruhrgebiet)- Stadt Unna",Nordrhein-Westfalen,2000 bis unter 2250
+2023,64110000,Darmstadt,Hessen,3500 und mehr
+2024,64110000,Darmstadt,Hessen,3500 und mehr
+2023,64120000,Frankfurt am Main,Hessen,3500 und mehr
+2024,64120000,Frankfurt am Main,Hessen,3500 und mehr
+2023,64130000,Offenbach am Main,Hessen,3500 und mehr
+2024,64130000,Offenbach am Main,Hessen,3500 und mehr
+2023,64140000,Wiesbaden,Hessen,3500 und mehr
+2024,64140000,Wiesbaden,Hessen,3500 und mehr
+2023,64310000,"Bergstraße, Ldkr.",Hessen,2500 bis unter 3000
+2024,64310000,"Bergstraße, Ldkr.",Hessen,2500 bis unter 3000
+2023,64320001,"Darmstadt-Dieburg, Ldkr.- Rhein-Main-Gebiet",Hessen,3000 bis unter 3500
+2024,64320001,"Darmstadt-Dieburg, Ldkr.- Rhein-Main-Gebiet",Hessen,3000 bis unter 3500
+2023,64320002,"Darmstadt-Dieburg, Ldkr.- Land ohne Rhein-Main-Gebiet",Hessen,2500 bis unter 3000
+2024,64320002,"Darmstadt-Dieburg, Ldkr.- Land ohne Rhein-Main-Gebiet",Hessen,2500 bis unter 3000
+2023,64330002,"Groß-Gerau, Ldkr.- Rhein-Main-Gebiet",Hessen,3500 und mehr
+2024,64330002,"Groß-Gerau, Ldkr.- Rhein-Main-Gebiet",Hessen,3000 bis unter 3500
+2023,64330003,"Groß-Gerau, Ldkr.- Land ohne Rhein-Main-Gebiet",Hessen,3000 bis unter 3500
+2024,64330003,"Groß-Gerau, Ldkr.- Land ohne Rhein-Main-Gebiet",Hessen,2500 bis unter 3000
+2023,64340001,Hochtaunuskreis - Stadt Bad Homburg - Rhein-Main-Gebiet,Hessen,3500 und mehr
+2024,64340001,Hochtaunuskreis - Stadt Bad Homburg - Rhein-Main-Gebiet,Hessen,3500 und mehr
+2023,64340002,Hochtaunuskreis - Stadt Oberursel - Rhein-Main-Gebiet,Hessen,3500 und mehr
+2024,64340002,Hochtaunuskreis - Stadt Oberursel - Rhein-Main-Gebiet,Hessen,3500 und mehr
+2023,64340003,Hochtaunuskreis- Rhein-Main-Gebiet,Hessen,3500 und mehr
+2024,64340003,Hochtaunuskreis- Rhein-Main-Gebiet,Hessen,3500 und mehr
+2023,64340004,Hochtaunuskreis- Land ohne Rhein-Main-Gebiet,Hessen,3000 bis unter 3500
+2024,64340004,Hochtaunuskreis- Land ohne Rhein-Main-Gebiet,Hessen,2500 bis unter 3000
+2023,64350002,"Main-Kinzig-Kreis, Rhein-Main- Gebiet",Hessen,2500 bis unter 3000
+2024,64350002,"Main-Kinzig-Kreis, Rhein-Main- Gebiet",Hessen,2500 bis unter 3000
+2023,64350003,Main-Kinzig-Kreis- Land ohne Rhein-Main-Gebiet,Hessen,2000 bis unter 2250
+2024,64350003,Main-Kinzig-Kreis- Land ohne Rhein-Main-Gebiet,Hessen,2000 bis unter 2250
+2023,64360000,Main-Taunus-Kreis,Hessen,3500 und mehr
+2024,64360000,Main-Taunus-Kreis,Hessen,3500 und mehr
+2023,64370000,Odenwaldkreis,Hessen,1500 bis unter 2000
+2024,64370000,Odenwaldkreis,Hessen,1500 bis unter 2000
+2023,64380000,"Offenbach, Ldkr.",Hessen,3500 und mehr
+2024,64380000,"Offenbach, Ldkr.",Hessen,3500 und mehr
+2023,64390000,Rheingau-Taunus-Kreis,Hessen,3000 bis unter 3500
+2024,64390000,Rheingau-Taunus-Kreis,Hessen,2500 bis unter 3000
+2023,64400001,Wetteraukreis- Rhein-Main-Gebiet,Hessen,3500 und mehr
+2024,64400001,Wetteraukreis- Rhein-Main-Gebiet,Hessen,3000 bis unter 3500
+2023,64400002,Wetteraukreis- Land ohne Rhein-Main-Gebiet,Hessen,2500 bis unter 3000
+2024,64400002,Wetteraukreis- Land ohne Rhein-Main-Gebiet,Hessen,2000 bis unter 2250
+2023,65310001,Ldkr. Gießen - Stadt Gießen,Hessen,2500 bis unter 3000
+2024,65310001,Ldkr. Gießen - Stadt Gießen,Hessen,2500 bis unter 3000
+2023,65310002,"Gießen, Ldkr.- Land ohne Stadt Gießen",Hessen,2250 bis unter 2500
+2024,65310002,"Gießen, Ldkr.- Land ohne Stadt Gießen",Hessen,1500 bis unter 2000
+2023,65320000,Lahn-Dill-Kreis,Hessen,1500 bis unter 2000
+2024,65320000,Lahn-Dill-Kreis,Hessen,1500 bis unter 2000
+2023,65330000,"Limburg-Weilburg, Ldkr.",Hessen,1500 bis unter 2000
+2024,65330000,"Limburg-Weilburg, Ldkr.",Hessen,1500 bis unter 2000
+2023,65340001,"Marburg-Biedenkopf, Ldkr.- Stadt Marburg",Hessen,2250 bis unter 2500
+2024,65340001,"Marburg-Biedenkopf, Ldkr.- Stadt Marburg",Hessen,2500 bis unter 3000
+2023,65340002,"Marburg-Biedenkopf, Ldkr.- Land ohne Marburg",Hessen,1500 bis unter 2000
+2024,65340002,"Marburg-Biedenkopf, Ldkr.- Land ohne Marburg",Hessen,1500 bis unter 2000
+2023,65350000,Vogelsbergkreis,Hessen,bis unter 1500
+2024,65350000,Vogelsbergkreis,Hessen,bis unter 1500
+2023,66110000,Kassel,Hessen,2500 bis unter 3000
+2024,66110000,Kassel,Hessen,2250 bis unter 2500
+2023,66310001,"Fulda, Ldkr.- Stadt Fulda",Hessen,2500 bis unter 3000
+2024,66310001,"Fulda, Ldkr.- Stadt Fulda",Hessen,2000 bis unter 2250
+2023,66310002,"Fulda, Ldkr.- Land ohne Fulda",Hessen,1500 bis unter 2000
+2024,66310002,"Fulda, Ldkr.- Land ohne Fulda",Hessen,1500 bis unter 2000
+2023,66320000,"Hersfeld-Rotenburg, Ldkr.",Hessen,bis unter 1500
+2024,66320000,"Hersfeld-Rotenburg, Ldkr.",Hessen,bis unter 1500
+2023,66330000,"Kassel, Ldkr.",Hessen,1500 bis unter 2000
+2024,66330000,"Kassel, Ldkr.",Hessen,1500 bis unter 2000
+2023,66340000,Schwalm-Eder-Kreis,Hessen,bis unter 1500
+2024,66340000,Schwalm-Eder-Kreis,Hessen,bis unter 1500
+2023,66350000,"Waldeck-Frankenberg, Ldkr.",Hessen,bis unter 1500
+2024,66350000,"Waldeck-Frankenberg, Ldkr.",Hessen,1500 bis unter 2000
+2023,66360000,Werra-Meißner-Kreis,Hessen,bis unter 1500
+2024,66360000,Werra-Meißner-Kreis,Hessen,bis unter 1500
+2023,71110000,Koblenz,Rheinland-Pfalz,3000 bis unter 3500
+2024,71110000,Koblenz,Rheinland-Pfalz,2500 bis unter 3000
+2023,71310000,"Ahrweiler, Ldkr.",Rheinland-Pfalz,2250 bis unter 2500
+2024,71310000,"Ahrweiler, Ldkr.",Rheinland-Pfalz,2000 bis unter 2250
+2023,71320000,"Altenkirchen (Westerwald), Ldkr.",Rheinland-Pfalz,bis unter 1500
+2024,71320000,"Altenkirchen (Westerwald), Ldkr.",Rheinland-Pfalz,bis unter 1500
+2023,71330000,"Bad Kreuznach, Ldkr.",Rheinland-Pfalz,2250 bis unter 2500
+2024,71330000,"Bad Kreuznach, Ldkr.",Rheinland-Pfalz,2500 bis unter 3000
+2023,71340000,"Birkenfeld, Ldkr.",Rheinland-Pfalz,bis unter 1500
+2024,71340000,"Birkenfeld, Ldkr.",Rheinland-Pfalz,bis unter 1500
+2023,71350000,"Cochem-Zell, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2024,71350000,"Cochem-Zell, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2023,71370000,"Mayen-Koblenz, Ldkr.",Rheinland-Pfalz,2000 bis unter 2250
+2024,71370000,"Mayen-Koblenz, Ldkr.",Rheinland-Pfalz,2250 bis unter 2500
+2023,71380000,"Neuwied, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2024,71380000,"Neuwied, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2023,71400000,Rhein-Hunsrück-Kreis,Rheinland-Pfalz,1500 bis unter 2000
+2024,71400000,Rhein-Hunsrück-Kreis,Rheinland-Pfalz,2000 bis unter 2250
+2023,71410000,Rhein-Lahn-Kreis,Rheinland-Pfalz,bis unter 1500
+2024,71410000,Rhein-Lahn-Kreis,Rheinland-Pfalz,1500 bis unter 2000
+2023,71430000,Westerwaldkreis,Rheinland-Pfalz,1500 bis unter 2000
+2024,71430000,Westerwaldkreis,Rheinland-Pfalz,1500 bis unter 2000
+2023,72110000,Trier,Rheinland-Pfalz,2500 bis unter 3000
+2024,72110000,Trier,Rheinland-Pfalz,2500 bis unter 3000
+2023,72310000,"Bernkastel-Wittlich, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2024,72310000,"Bernkastel-Wittlich, Ldkr.",Rheinland-Pfalz,2000 bis unter 2250
+2023,72320000,"Eifelkreis Bitburg-Prüm, Ldkr.",Rheinland-Pfalz,2000 bis unter 2250
+2024,72320000,"Eifelkreis Bitburg-Prüm, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2023,72330000,"Vulkaneifel, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2024,72330000,"Vulkaneifel, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2023,72350000,"Trier-Saarburg, Ldkr.",Rheinland-Pfalz,2000 bis unter 2250
+2024,72350000,"Trier-Saarburg, Ldkr.",Rheinland-Pfalz,2000 bis unter 2250
+2023,73110000,Frankenthal (Pfalz),Rheinland-Pfalz,2250 bis unter 2500
+2024,73110000,Frankenthal (Pfalz),Rheinland-Pfalz,2500 bis unter 3000
+2023,73120000,Kaiserslautern,Rheinland-Pfalz,2000 bis unter 2250
+2024,73120000,Kaiserslautern,Rheinland-Pfalz,2000 bis unter 2250
+2023,73130000,Landau in der Pfalz,Rheinland-Pfalz,3000 bis unter 3500
+2024,73130000,Landau in der Pfalz,Rheinland-Pfalz,3500 und mehr
+2023,73140000,Ludwigshafen am Rhein,Rheinland-Pfalz,2500 bis unter 3000
+2024,73140000,Ludwigshafen am Rhein,Rheinland-Pfalz,2500 bis unter 3000
+2023,73150000,Mainz,Rheinland-Pfalz,3500 und mehr
+2024,73150000,Mainz,Rheinland-Pfalz,3500 und mehr
+2023,73160000,"Neustadt an der Weinstraße, krsfr.",Rheinland-Pfalz,3000 bis unter 3500
+2024,73160000,"Neustadt an der Weinstraße, krsfr.",Rheinland-Pfalz,2500 bis unter 3000
+2023,73170000,Pirmasens,Rheinland-Pfalz,bis unter 1500
+2024,73170000,Pirmasens,Rheinland-Pfalz,bis unter 1500
+2023,73180000,Speyer,Rheinland-Pfalz,3500 und mehr
+2024,73180000,Speyer,Rheinland-Pfalz,3000 bis unter 3500
+2023,73190000,Worms,Rheinland-Pfalz,3000 bis unter 3500
+2024,73190000,Worms,Rheinland-Pfalz,2500 bis unter 3000
+2023,73200000,Zweibrücken,Rheinland-Pfalz,bis unter 1500
+2024,73200000,Zweibrücken,Rheinland-Pfalz,bis unter 1500
+2023,73310000,"Alzey-Worms, Ldkr.",Rheinland-Pfalz,2500 bis unter 3000
+2024,73310000,"Alzey-Worms, Ldkr.",Rheinland-Pfalz,2500 bis unter 3000
+2023,73320000,"Bad Dürkheim, Ldkr.",Rheinland-Pfalz,2500 bis unter 3000
+2024,73320000,"Bad Dürkheim, Ldkr.",Rheinland-Pfalz,2500 bis unter 3000
+2023,73330000,Donnersbergkreis,Rheinland-Pfalz,2000 bis unter 2250
+2024,73330000,Donnersbergkreis,Rheinland-Pfalz,1500 bis unter 2000
+2023,73340000,"Germersheim, Ldkr.",Rheinland-Pfalz,2500 bis unter 3000
+2024,73340000,"Germersheim, Ldkr.",Rheinland-Pfalz,2500 bis unter 3000
+2023,73350000,"Kaiserslautern, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2024,73350000,"Kaiserslautern, Ldkr.",Rheinland-Pfalz,2250 bis unter 2500
+2023,73360000,"Kusel, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2024,73360000,"Kusel, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2023,73370000,"Südliche Weinstraße, Ldkr.",Rheinland-Pfalz,2500 bis unter 3000
+2024,73370000,"Südliche Weinstraße, Ldkr.",Rheinland-Pfalz,2250 bis unter 2500
+2023,73380000,Rhein-Pfalz-Kreis,Rheinland-Pfalz,3000 bis unter 3500
+2024,73380000,Rhein-Pfalz-Kreis,Rheinland-Pfalz,2500 bis unter 3000
+2023,73390000,"Mainz-Bingen, Ldkr.",Rheinland-Pfalz,3000 bis unter 3500
+2024,73390000,"Mainz-Bingen, Ldkr.",Rheinland-Pfalz,3000 bis unter 3500
+2023,73400000,"Südwestpfalz, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2024,73400000,"Südwestpfalz, Ldkr.",Rheinland-Pfalz,1500 bis unter 2000
+2023,81110000,Stuttgart,Baden-Württemberg,3500 und mehr
+2024,81110000,Stuttgart,Baden-Württemberg,3500 und mehr
+2023,81150000,"Böblingen, Ldkr.",Baden-Württemberg,3000 bis unter 3500
+2024,81150000,"Böblingen, Ldkr.",Baden-Württemberg,3000 bis unter 3500
+2023,81160000,"Esslingen, Ldkr.",Baden-Württemberg,3000 bis unter 3500
+2024,81160000,"Esslingen, Ldkr.",Baden-Württemberg,3000 bis unter 3500
+2023,81170000,"Göppingen, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2024,81170000,"Göppingen, Ldkr.",Baden-Württemberg,2250 bis unter 2500
+2023,81180000,"Ludwigsburg, Ldkr.",Baden-Württemberg,3500 und mehr
+2024,81180000,"Ludwigsburg, Ldkr.",Baden-Württemberg,3500 und mehr
+2023,81190001,Rems-Murr-Kreis - Subkreis 1,Baden-Württemberg,3500 und mehr
+2024,81190001,Rems-Murr-Kreis - Subkreis 1,Baden-Württemberg,3500 und mehr
+2023,81190002,Rems-Murr-Kreis - Subkreis 2,Baden-Württemberg,2250 bis unter 2500
+2024,81190002,Rems-Murr-Kreis - Subkreis 2,Baden-Württemberg,2250 bis unter 2500
+2023,81190003,Rems-Murr-Kreis - Subkreis 3,Baden-Württemberg,3000 bis unter 3500
+2024,81190003,Rems-Murr-Kreis - Subkreis 3,Baden-Württemberg,3000 bis unter 3500
+2023,81190004,Rems-Murr-Kreis - Subkreis 4,Baden-Württemberg,3500 und mehr
+2024,81190004,Rems-Murr-Kreis - Subkreis 4,Baden-Württemberg,3500 und mehr
+2023,81190005,Rems-Murr-Kreis - Subkreis 5,Baden-Württemberg,2250 bis unter 2500
+2024,81190005,Rems-Murr-Kreis - Subkreis 5,Baden-Württemberg,2250 bis unter 2500
+2023,81190006,Rems-Murr-Kreis - Subkreis 6,Baden-Württemberg,3500 und mehr
+2024,81190006,Rems-Murr-Kreis - Subkreis 6,Baden-Württemberg,3000 bis unter 3500
+2023,81190007,Rems-Murr-Kreis - Subkreis 7,Baden-Württemberg,3000 bis unter 3500
+2024,81190007,Rems-Murr-Kreis - Subkreis 7,Baden-Württemberg,2500 bis unter 3000
+2023,81210000,Heilbronn,Baden-Württemberg,3000 bis unter 3500
+2024,81210000,Heilbronn,Baden-Württemberg,3500 und mehr
+2023,81250001,"Heilbronn, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2024,81250001,"Heilbronn, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2023,81250002,"Heilbronn, Ldkr. - Subkreis 2",Baden-Württemberg,3000 bis unter 3500
+2024,81250002,"Heilbronn, Ldkr. - Subkreis 2",Baden-Württemberg,3000 bis unter 3500
+2023,81260001,Hohenlohekreis - Subkreis 1,Baden-Württemberg,2000 bis unter 2250
+2024,81260001,Hohenlohekreis - Subkreis 1,Baden-Württemberg,2000 bis unter 2250
+2023,81260002,Hohenlohekreis - Subkreis 2,Baden-Württemberg,2500 bis unter 3000
+2024,81260002,Hohenlohekreis - Subkreis 2,Baden-Württemberg,2500 bis unter 3000
+2023,81270001,"Schwäbisch Hall, Ldkr. - Subkreis 1",Baden-Württemberg,2000 bis unter 2250
+2024,81270001,"Schwäbisch Hall, Ldkr. - Subkreis 1",Baden-Württemberg,2000 bis unter 2250
+2023,81270002,"Schwäbisch Hall, Ldkr. - Subkreis 2",Baden-Württemberg,2250 bis unter 2500
+2024,81270002,"Schwäbisch Hall, Ldkr. - Subkreis 2",Baden-Württemberg,2250 bis unter 2500
+2023,81270003,"Schwäbisch Hall, Ldkr. - Subkreis 3",Baden-Württemberg,2500 bis unter 3000
+2024,81270003,"Schwäbisch Hall, Ldkr. - Subkreis 3",Baden-Württemberg,2500 bis unter 3000
+2023,81280000,Main-Tauber-Kreis,Baden-Württemberg,1500 bis unter 2000
+2024,81280000,Main-Tauber-Kreis,Baden-Württemberg,1500 bis unter 2000
+2023,81350000,"Heidenheim, Ldkr.",Baden-Württemberg,2000 bis unter 2250
+2024,81350000,"Heidenheim, Ldkr.",Baden-Württemberg,2000 bis unter 2250
+2023,81360000,Ostalbkreis,Baden-Württemberg,2250 bis unter 2500
+2024,81360000,Ostalbkreis,Baden-Württemberg,2250 bis unter 2500
+2023,82110000,Baden-Baden,Baden-Württemberg,3500 und mehr
+2024,82110000,Baden-Baden,Baden-Württemberg,3500 und mehr
+2023,82120000,Karlsruhe,Baden-Württemberg,3500 und mehr
+2024,82120000,Karlsruhe,Baden-Württemberg,3500 und mehr
+2023,82150000,"Karlsruhe, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2024,82150000,"Karlsruhe, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2023,82160001,"Rastatt, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2024,82160001,"Rastatt, Ldkr. - Subkreis 1",Baden-Württemberg,2250 bis unter 2500
+2023,82160002,"Rastatt, Ldkr. - Subkreis 2",Baden-Württemberg,2250 bis unter 2500
+2024,82160002,"Rastatt, Ldkr. - Subkreis 2",Baden-Württemberg,2250 bis unter 2500
+2023,82160003,"Rastatt, Ldkr. - Subkreis 3",Baden-Württemberg,3000 bis unter 3500
+2024,82160003,"Rastatt, Ldkr. - Subkreis 3",Baden-Württemberg,3000 bis unter 3500
+2023,82210000,Heidelberg,Baden-Württemberg,3500 und mehr
+2024,82210000,Heidelberg,Baden-Württemberg,3500 und mehr
+2023,82220000,Mannheim,Baden-Württemberg,3000 bis unter 3500
+2024,82220000,Mannheim,Baden-Württemberg,2500 bis unter 3000
+2023,82250000,Neckar-Odenwald-Kreis,Baden-Württemberg,1500 bis unter 2000
+2024,82250000,Neckar-Odenwald-Kreis,Baden-Württemberg,1500 bis unter 2000
+2023,82260001,Rhein-Neckar-Kreis - Subkreis 1,Baden-Württemberg,3000 bis unter 3500
+2024,82260001,Rhein-Neckar-Kreis - Subkreis 1,Baden-Württemberg,3000 bis unter 3500
+2023,82260002,Rhein-Neckar-Kreis - Subkreis 2,Baden-Württemberg,3000 bis unter 3500
+2024,82260002,Rhein-Neckar-Kreis - Subkreis 2,Baden-Württemberg,3000 bis unter 3500
+2023,82260003,Rhein-Neckar-Kreis - Subkreis 3,Baden-Württemberg,2000 bis unter 2250
+2024,82260003,Rhein-Neckar-Kreis - Subkreis 3,Baden-Württemberg,2250 bis unter 2500
+2023,82260004,Rhein-Neckar-Kreis - Subkreis 4,Baden-Württemberg,3000 bis unter 3500
+2024,82260004,Rhein-Neckar-Kreis - Subkreis 4,Baden-Württemberg,2500 bis unter 3000
+2023,82310000,Pforzheim,Baden-Württemberg,3000 bis unter 3500
+2024,82310000,Pforzheim,Baden-Württemberg,2500 bis unter 3000
+2023,82350001,"Calw, Ldkr. - Subkreis 1",Baden-Württemberg,2250 bis unter 2500
+2024,82350001,"Calw, Ldkr. - Subkreis 1",Baden-Württemberg,2250 bis unter 2500
+2023,82350002,"Calw, Ldkr. - Subkreis 2",Baden-Württemberg,2500 bis unter 3000
+2024,82350002,"Calw, Ldkr. - Subkreis 2",Baden-Württemberg,2500 bis unter 3000
+2023,82360000,"Enzkreis, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2024,82360000,"Enzkreis, Ldkr.",Baden-Württemberg,2250 bis unter 2500
+2023,82370001,"Freudenstadt, Ldkr. - Subkreis 1",Baden-Württemberg,2000 bis unter 2250
+2024,82370001,"Freudenstadt, Ldkr. - Subkreis 1",Baden-Württemberg,2000 bis unter 2250
+2023,82370002,"Freudenstadt, Ldkr. - Subkreis 2",Baden-Württemberg,2250 bis unter 2500
+2024,82370002,"Freudenstadt, Ldkr. - Subkreis 2",Baden-Württemberg,2000 bis unter 2250
+2023,83110000,Freiburg im Breisgau,Baden-Württemberg,3500 und mehr
+2024,83110000,Freiburg im Breisgau,Baden-Württemberg,3500 und mehr
+2023,83150001,"Breisgau-Hochschwarzwald, Ldkr. - Subkreis 1",Baden-Württemberg,3500 und mehr
+2024,83150001,"Breisgau-Hochschwarzwald, Ldkr. - Subkreis 1",Baden-Württemberg,3000 bis unter 3500
+2023,83150002,"Breisgau-Hochschwarzwald, Ldkr. - Subkreis 2",Baden-Württemberg,3500 und mehr
+2024,83150002,"Breisgau-Hochschwarzwald, Ldkr. - Subkreis 2",Baden-Württemberg,3500 und mehr
+2023,83160000,"Emmendingen, Ldkr.",Baden-Württemberg,3000 bis unter 3500
+2024,83160000,"Emmendingen, Ldkr.",Baden-Württemberg,3000 bis unter 3500
+2023,83170001,Ortenaukreis - Subkreis 1,Baden-Württemberg,2250 bis unter 2500
+2024,83170001,Ortenaukreis - Subkreis 1,Baden-Württemberg,2250 bis unter 2500
+2023,83170002,Ortenaukreis - Subkreis 2,Baden-Württemberg,2500 bis unter 3000
+2024,83170002,Ortenaukreis - Subkreis 2,Baden-Württemberg,2250 bis unter 2500
+2023,83170003,Ortenaukreis - Subkreis 3,Baden-Württemberg,2250 bis unter 2500
+2024,83170003,Ortenaukreis - Subkreis 3,Baden-Württemberg,2250 bis unter 2500
+2023,83170004,Ortenaukreis - Subkreis 4,Baden-Württemberg,2250 bis unter 2500
+2024,83170004,Ortenaukreis - Subkreis 4,Baden-Württemberg,2250 bis unter 2500
+2023,83170005,Ortenaukreis - Subkreis 5,Baden-Württemberg,2500 bis unter 3000
+2024,83170005,Ortenaukreis - Subkreis 5,Baden-Württemberg,2500 bis unter 3000
+2023,83250000,"Rottweil, Ldkr.",Baden-Württemberg,1500 bis unter 2000
+2024,83250000,"Rottweil, Ldkr.",Baden-Württemberg,1500 bis unter 2000
+2023,83260001,Schwarzwald-Baar-Kreis - Subkreis 1,Baden-Württemberg,2000 bis unter 2250
+2024,83260001,Schwarzwald-Baar-Kreis - Subkreis 1,Baden-Württemberg,2000 bis unter 2250
+2023,83260002,Schwarzwald-Baar-Kreis - Subkreis 2,Baden-Württemberg,2500 bis unter 3000
+2024,83260002,Schwarzwald-Baar-Kreis - Subkreis 2,Baden-Württemberg,2250 bis unter 2500
+2023,83270001,"Tuttlingen, Ldkr. - Subkreis 1",Baden-Württemberg,2250 bis unter 2500
+2024,83270001,"Tuttlingen, Ldkr. - Subkreis 1",Baden-Württemberg,2250 bis unter 2500
+2023,83270002,"Tuttlingen, Ldkr. - Subkreis 2",Baden-Württemberg,2500 bis unter 3000
+2024,83270002,"Tuttlingen, Ldkr. - Subkreis 2",Baden-Württemberg,2250 bis unter 2500
+2023,83350001,"Konstanz, Ldkr.- Stadt Konstanz",Baden-Württemberg,3500 und mehr
+2024,83350001,"Konstanz, Ldkr.- Stadt Konstanz",Baden-Württemberg,3500 und mehr
+2023,83350002,"Konstanz, Ldkr.",Baden-Württemberg,3000 bis unter 3500
+2024,83350002,"Konstanz, Ldkr.",Baden-Württemberg,3000 bis unter 3500
+2023,83360001,"Lörrach, Ldkr. - Subkreis 1",Baden-Württemberg,3500 und mehr
+2024,83360001,"Lörrach, Ldkr. - Subkreis 1",Baden-Württemberg,3500 und mehr
+2023,83360002,"Lörrach, Ldkr. - Subkreis 2",Baden-Württemberg,3500 und mehr
+2024,83360002,"Lörrach, Ldkr. - Subkreis 2",Baden-Württemberg,3500 und mehr
+2023,83360003,"Lörrach, Ldkr. - Subkreis 3",Baden-Württemberg,3500 und mehr
+2024,83360003,"Lörrach, Ldkr. - Subkreis 3",Baden-Württemberg,3500 und mehr
+2023,83370000,"Waldshut, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2024,83370000,"Waldshut, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2023,84150000,"Reutlingen, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2024,84150000,"Reutlingen, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2023,84160001,"Tübingen, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2024,84160001,"Tübingen, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2023,84160002,"Tübingen, Ldkr. - Subkreis 2",Baden-Württemberg,3500 und mehr
+2024,84160002,"Tübingen, Ldkr. - Subkreis 2",Baden-Württemberg,3000 bis unter 3500
+2023,84170001,Zollernalbkreis - Subkreis 1,Baden-Württemberg,1500 bis unter 2000
+2024,84170001,Zollernalbkreis - Subkreis 1,Baden-Württemberg,1500 bis unter 2000
+2023,84170002,Zollernalbkreis - Subkreis 2,Baden-Württemberg,2500 bis unter 3000
+2024,84170002,Zollernalbkreis - Subkreis 2,Baden-Württemberg,2250 bis unter 2500
+2023,84170003,Zollernalbkreis - Subkreis 3,Baden-Württemberg,1500 bis unter 2000
+2024,84170003,Zollernalbkreis - Subkreis 3,Baden-Württemberg,1500 bis unter 2000
+2023,84210000,Ulm,Baden-Württemberg,3500 und mehr
+2024,84210000,Ulm,Baden-Württemberg,3000 bis unter 3500
+2023,84250000,"Alb-Donau-Kreis, Ldkr.",Baden-Württemberg,2500 bis unter 3000
+2024,84250000,"Alb-Donau-Kreis, Ldkr.",Baden-Württemberg,2250 bis unter 2500
+2023,84260001,"Biberach, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2024,84260001,"Biberach, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2023,84260002,"Biberach, Ldkr. - Subkreis 2",Baden-Württemberg,2500 bis unter 3000
+2024,84260002,"Biberach, Ldkr. - Subkreis 2",Baden-Württemberg,2250 bis unter 2500
+2023,84260003,"Biberach, Ldkr. - Subkreis 3",Baden-Württemberg,2000 bis unter 2250
+2024,84260003,"Biberach, Ldkr. - Subkreis 3",Baden-Württemberg,2000 bis unter 2250
+2023,84350001,"Bodenseekreis, Ldkr. - Subkreis 1",Baden-Württemberg,3500 und mehr
+2024,84350001,"Bodenseekreis, Ldkr. - Subkreis 1",Baden-Württemberg,3500 und mehr
+2023,84350002,"Bodenseekreis, Ldkr. - Subkreis 2",Baden-Württemberg,3500 und mehr
+2024,84350002,"Bodenseekreis, Ldkr. - Subkreis 2",Baden-Württemberg,3500 und mehr
+2023,84350003,"Bodenseekreis, Ldkr. - Subkreis 3",Baden-Württemberg,3500 und mehr
+2024,84350003,"Bodenseekreis, Ldkr. - Subkreis 3",Baden-Württemberg,3500 und mehr
+2023,84360001,"Ravensburg, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2024,84360001,"Ravensburg, Ldkr. - Subkreis 1",Baden-Württemberg,2500 bis unter 3000
+2023,84360002,"Ravensburg, Ldkr. - Subkreis 2",Baden-Württemberg,2500 bis unter 3000
+2024,84360002,"Ravensburg, Ldkr. - Subkreis 2",Baden-Württemberg,2500 bis unter 3000
+2023,84370000,"Sigmaringen, Ldkr.",Baden-Württemberg,2000 bis unter 2250
+2024,84370000,"Sigmaringen, Ldkr.",Baden-Württemberg,2000 bis unter 2250
+2023,91610000,Ingolstadt,Bayern,3500 und mehr
+2024,91610000,Ingolstadt,Bayern,3500 und mehr
+2023,91620000,München,Bayern,3500 und mehr
+2024,91620000,München,Bayern,3500 und mehr
+2023,91630000,Rosenheim,Bayern,3500 und mehr
+2024,91630000,Rosenheim,Bayern,3500 und mehr
+2023,91710000,"Altötting, Ldkr.",Bayern,2500 bis unter 3000
+2024,91710000,"Altötting, Ldkr.",Bayern,3000 bis unter 3500
+2023,91720000,"Berchtesgadener Land, Ldkr.",Bayern,3500 und mehr
+2024,91720000,"Berchtesgadener Land, Ldkr.",Bayern,3500 und mehr
+2023,91730000,"Bad Tölz-Wolfratshausen, Ldkr.",Bayern,3500 und mehr
+2024,91730000,"Bad Tölz-Wolfratshausen, Ldkr.",Bayern,3500 und mehr
+2023,91740000,"Dachau, Ldkr.",Bayern,3500 und mehr
+2024,91740000,"Dachau, Ldkr.",Bayern,3500 und mehr
+2023,91750000,"Ebersberg, Ldkr.",Bayern,3500 und mehr
+2024,91750000,"Ebersberg, Ldkr.",Bayern,3500 und mehr
+2023,91760000,"Eichstätt, Ldkr.",Bayern,3500 und mehr
+2024,91760000,"Eichstätt, Ldkr.",Bayern,3000 bis unter 3500
+2023,91770000,"Erding, Ldkr.",Bayern,3500 und mehr
+2024,91770000,"Erding, Ldkr.",Bayern,3500 und mehr
+2023,91780000,"Freising, Ldkr.",Bayern,3500 und mehr
+2024,91780000,"Freising, Ldkr.",Bayern,3500 und mehr
+2023,91790000,"Fürstenfeldbruck, Ldkr.",Bayern,3500 und mehr
+2024,91790000,"Fürstenfeldbruck, Ldkr.",Bayern,3500 und mehr
+2023,91800000,"Garmisch-Partenkirchen, Ldkr.",Bayern,3500 und mehr
+2024,91800000,"Garmisch-Partenkirchen, Ldkr.",Bayern,3500 und mehr
+2023,91810000,"Landsberg am Lech, Ldkr.",Bayern,3500 und mehr
+2024,91810000,"Landsberg am Lech, Ldkr.",Bayern,3500 und mehr
+2023,91820000,"Miesbach, Ldkr.",Bayern,3500 und mehr
+2024,91820000,"Miesbach, Ldkr.",Bayern,3500 und mehr
+2023,91830000,"Mühldorf a.Inn, Ldkr.",Bayern,3000 bis unter 3500
+2024,91830000,"Mühldorf a.Inn, Ldkr.",Bayern,3000 bis unter 3500
+2023,91840000,"München, Ldkr.",Bayern,3500 und mehr
+2024,91840000,"München, Ldkr.",Bayern,3500 und mehr
+2023,91850000,"Neuburg-Schrobenhausen, Ldkr.",Bayern,3500 und mehr
+2024,91850000,"Neuburg-Schrobenhausen, Ldkr.",Bayern,3000 bis unter 3500
+2023,91860000,"Pfaffenhofen a.d.Ilm, Ldkr.",Bayern,3500 und mehr
+2024,91860000,"Pfaffenhofen a.d.Ilm, Ldkr.",Bayern,3000 bis unter 3500
+2023,91870000,"Rosenheim, Ldkr.",Bayern,3500 und mehr
+2024,91870000,"Rosenheim, Ldkr.",Bayern,3500 und mehr
+2023,91880000,"Starnberg, Ldkr.",Bayern,3500 und mehr
+2024,91880000,"Starnberg, Ldkr.",Bayern,3500 und mehr
+2023,91890000,"Traunstein, Ldkr.",Bayern,3500 und mehr
+2024,91890000,"Traunstein, Ldkr.",Bayern,3500 und mehr
+2023,91900000,"Weilheim-Schongau, Ldkr.",Bayern,3500 und mehr
+2024,91900000,"Weilheim-Schongau, Ldkr.",Bayern,3500 und mehr
+2023,92610000,Landshut,Bayern,3500 und mehr
+2024,92610000,Landshut,Bayern,3500 und mehr
+2023,92620000,Passau,Bayern,2500 bis unter 3000
+2024,92620000,Passau,Bayern,2500 bis unter 3000
+2023,92630000,Straubing,Bayern,2000 bis unter 2250
+2024,92630000,Straubing,Bayern,2500 bis unter 3000
+2023,92710000,"Deggendorf, Ldkr.",Bayern,2250 bis unter 2500
+2024,92710000,"Deggendorf, Ldkr.",Bayern,2250 bis unter 2500
+2023,92720000,"Freyung-Grafenau, Ldkr.",Bayern,1500 bis unter 2000
+2024,92720000,"Freyung-Grafenau, Ldkr.",Bayern,1500 bis unter 2000
+2023,92730000,"Kelheim, Ldkr.",Bayern,2500 bis unter 3000
+2024,92730000,"Kelheim, Ldkr.",Bayern,2500 bis unter 3000
+2023,92740000,"Landshut, Ldkr.",Bayern,3000 bis unter 3500
+2024,92740000,"Landshut, Ldkr.",Bayern,3500 und mehr
+2023,92750000,"Passau, Ldkr.",Bayern,2000 bis unter 2250
+2024,92750000,"Passau, Ldkr.",Bayern,2000 bis unter 2250
+2023,92760000,"Regen, Ldkr.",Bayern,1500 bis unter 2000
+2024,92760000,"Regen, Ldkr.",Bayern,1500 bis unter 2000
+2023,92770000,"Rottal-Inn, Ldkr.",Bayern,2500 bis unter 3000
+2024,92770000,"Rottal-Inn, Ldkr.",Bayern,2500 bis unter 3000
+2023,92780000,"Straubing-Bogen, Ldkr.",Bayern,2250 bis unter 2500
+2024,92780000,"Straubing-Bogen, Ldkr.",Bayern,2250 bis unter 2500
+2023,92790000,"Dingolfing-Landau, Ldkr.",Bayern,2500 bis unter 3000
+2024,92790000,"Dingolfing-Landau, Ldkr.",Bayern,2500 bis unter 3000
+2023,93610000,Amberg,Bayern,2500 bis unter 3000
+2024,93610000,Amberg,Bayern,2250 bis unter 2500
+2023,93620000,Regensburg,Bayern,3500 und mehr
+2024,93620000,Regensburg,Bayern,3500 und mehr
+2023,93630000,Weiden i.d.OPf.,Bayern,2250 bis unter 2500
+2024,93630000,Weiden i.d.OPf.,Bayern,2000 bis unter 2250
+2023,93710000,"Amberg-Sulzbach, Ldkr.",Bayern,1500 bis unter 2000
+2024,93710000,"Amberg-Sulzbach, Ldkr.",Bayern,2000 bis unter 2250
+2023,93720000,"Cham, Ldkr.",Bayern,1500 bis unter 2000
+2024,93720000,"Cham, Ldkr.",Bayern,1500 bis unter 2000
+2023,93730000,"Neumarkt i.d.OPf., Ldkr.",Bayern,2500 bis unter 3000
+2024,93730000,"Neumarkt i.d.OPf., Ldkr.",Bayern,2500 bis unter 3000
+2023,93740000,"Neustadt a.d.Waldnaab, Ldkr.",Bayern,1500 bis unter 2000
+2024,93740000,"Neustadt a.d.Waldnaab, Ldkr.",Bayern,1500 bis unter 2000
+2023,93750000,"Regensburg, Ldkr.",Bayern,3000 bis unter 3500
+2024,93750000,"Regensburg, Ldkr.",Bayern,2500 bis unter 3000
+2023,93760000,"Schwandorf, Ldkr.",Bayern,2000 bis unter 2250
+2024,93760000,"Schwandorf, Ldkr.",Bayern,2000 bis unter 2250
+2023,93770000,"Tirschenreuth, Ldkr.",Bayern,1500 bis unter 2000
+2024,93770000,"Tirschenreuth, Ldkr.",Bayern,bis unter 1500
+2023,94610000,Bamberg,Bayern,3000 bis unter 3500
+2024,94610000,Bamberg,Bayern,3500 und mehr
+2023,94620000,Bayreuth,Bayern,3000 bis unter 3500
+2024,94620000,Bayreuth,Bayern,3000 bis unter 3500
+2023,94630000,Coburg,Bayern,2250 bis unter 2500
+2024,94630000,Coburg,Bayern,2250 bis unter 2500
+2023,94640000,Hof,Bayern,bis unter 1500
+2024,94640000,Hof,Bayern,1500 bis unter 2000
+2023,94710000,"Bamberg, Ldkr.",Bayern,2500 bis unter 3000
+2024,94710000,"Bamberg, Ldkr.",Bayern,2250 bis unter 2500
+2023,94720000,"Bayreuth, Ldkr.",Bayern,3500 und mehr
+2024,94720000,"Bayreuth, Ldkr.",Bayern,2000 bis unter 2250
+2023,94730000,"Coburg, Ldkr.",Bayern,1500 bis unter 2000
+2024,94730000,"Coburg, Ldkr.",Bayern,1500 bis unter 2000
+2023,94740000,"Forchheim, Ldkr.",Bayern,2500 bis unter 3000
+2024,94740000,"Forchheim, Ldkr.",Bayern,2500 bis unter 3000
+2023,94750000,"Hof, Ldkr.",Bayern,1500 bis unter 2000
+2024,94750000,"Hof, Ldkr.",Bayern,bis unter 1500
+2023,94760000,"Kronach, Ldkr.",Bayern,bis unter 1500
+2024,94760000,"Kronach, Ldkr.",Bayern,bis unter 1500
+2023,94770000,"Kulmbach, Ldkr.",Bayern,1500 bis unter 2000
+2024,94770000,"Kulmbach, Ldkr.",Bayern,1500 bis unter 2000
+2023,94780000,"Lichtenfels, Ldkr.",Bayern,1500 bis unter 2000
+2024,94780000,"Lichtenfels, Ldkr.",Bayern,1500 bis unter 2000
+2023,94790000,"Wunsiedel i.Fichtelgebirge, Ldkr.",Bayern,bis unter 1500
+2024,94790000,"Wunsiedel i.Fichtelgebirge, Ldkr.",Bayern,bis unter 1500
+2023,95610000,Ansbach,Bayern,3000 bis unter 3500
+2024,95610000,Ansbach,Bayern,3500 und mehr
+2023,95620000,Erlangen,Bayern,3500 und mehr
+2024,95620000,Erlangen,Bayern,3500 und mehr
+2023,95630000,Fürth,Bayern,3500 und mehr
+2024,95630000,Fürth,Bayern,3500 und mehr
+2023,95640000,Nürnberg,Bayern,3500 und mehr
+2024,95640000,Nürnberg,Bayern,3500 und mehr
+2023,95650000,Schwabach,Bayern,2500 bis unter 3000
+2024,95650000,Schwabach,Bayern,2250 bis unter 2500
+2023,95710000,"Ansbach, Ldkr.",Bayern,2000 bis unter 2250
+2024,95710000,"Ansbach, Ldkr.",Bayern,2250 bis unter 2500
+2023,95720000,"Erlangen-Höchstadt, Ldkr.",Bayern,3500 und mehr
+2024,95720000,"Erlangen-Höchstadt, Ldkr.",Bayern,3000 bis unter 3500
+2023,95730000,"Fürth, Ldkr.",Bayern,3500 und mehr
+2024,95730000,"Fürth, Ldkr.",Bayern,3500 und mehr
+2023,95740000,"Nürnberger Land, Ldkr.",Bayern,3000 bis unter 3500
+2024,95740000,"Nürnberger Land, Ldkr.",Bayern,3000 bis unter 3500
+2023,95750000,"Neustadt a.d.Aisch-Bad Windsheim, Ldkr.",Bayern,2000 bis unter 2250
+2024,95750000,"Neustadt a.d.Aisch-Bad Windsheim, Ldkr.",Bayern,2250 bis unter 2500
+2023,95760000,"Roth, Ldkr.",Bayern,3000 bis unter 3500
+2024,95760000,"Roth, Ldkr.",Bayern,2250 bis unter 2500
+2023,95770000,"Weißenburg-Gunzenhausen, Ldkr.",Bayern,2000 bis unter 2250
+2024,95770000,"Weißenburg-Gunzenhausen, Ldkr.",Bayern,2250 bis unter 2500
+2023,96610000,Aschaffenburg,Bayern,3500 und mehr
+2024,96610000,Aschaffenburg,Bayern,3500 und mehr
+2023,96620000,Schweinfurt,Bayern,3000 bis unter 3500
+2024,96620000,Schweinfurt,Bayern,2500 bis unter 3000
+2023,96630000,Würzburg,Bayern,3000 bis unter 3500
+2024,96630000,Würzburg,Bayern,3500 und mehr
+2023,96710001,"Aschaffenburg, Ldkr.- Rhein-Main-Gebiet",Bayern,3000 bis unter 3500
+2024,96710001,"Aschaffenburg, Ldkr.- Rhein-Main-Gebiet",Bayern,3000 bis unter 3500
+2023,96710002,"Aschaffenburg, Ldkr.- ohne Rhein-Main-Gebiet",Bayern,2250 bis unter 2500
+2024,96710002,"Aschaffenburg, Ldkr.- ohne Rhein-Main-Gebiet",Bayern,2250 bis unter 2500
+2023,96720000,"Bad Kissingen, Ldkr.",Bayern,1500 bis unter 2000
+2024,96720000,"Bad Kissingen, Ldkr.",Bayern,1500 bis unter 2000
+2023,96730000,"Rhön-Grabfeld, Ldkr.",Bayern,1500 bis unter 2000
+2024,96730000,"Rhön-Grabfeld, Ldkr.",Bayern,1500 bis unter 2000
+2023,96740000,"Haßberge, Ldkr.",Bayern,2250 bis unter 2500
+2024,96740000,"Haßberge, Ldkr.",Bayern,1500 bis unter 2000
+2023,96750000,"Kitzingen, Ldkr.",Bayern,2250 bis unter 2500
+2024,96750000,"Kitzingen, Ldkr.",Bayern,2250 bis unter 2500
+2023,96760000,"Miltenberg, Ldkr.",Bayern,2000 bis unter 2250
+2024,96760000,"Miltenberg, Ldkr.",Bayern,2000 bis unter 2250
+2023,96770000,"Main-Spessart, Ldkr.",Bayern,1500 bis unter 2000
+2024,96770000,"Main-Spessart, Ldkr.",Bayern,1500 bis unter 2000
+2023,96780000,"Schweinfurt, Ldkr.",Bayern,2000 bis unter 2250
+2024,96780000,"Schweinfurt, Ldkr.",Bayern,2500 bis unter 3000
+2023,96790000,"Würzburg, Ldkr.",Bayern,2250 bis unter 2500
+2024,96790000,"Würzburg, Ldkr.",Bayern,2250 bis unter 2500
+2023,97610000,Augsburg,Bayern,3500 und mehr
+2024,97610000,Augsburg,Bayern,3500 und mehr
+2023,97620000,Kaufbeuren,Bayern,3500 und mehr
+2024,97620000,Kaufbeuren,Bayern,3000 bis unter 3500
+2023,97630000,Kempten (Allgäu),Bayern,3500 und mehr
+2024,97630000,Kempten (Allgäu),Bayern,3500 und mehr
+2023,97640000,Memmingen,Bayern,3000 bis unter 3500
+2024,97640000,Memmingen,Bayern,3000 bis unter 3500
+2023,97710000,"Aichach-Friedberg, Ldkr.",Bayern,3500 und mehr
+2024,97710000,"Aichach-Friedberg, Ldkr.",Bayern,3500 und mehr
+2023,97720000,"Augsburg, Ldkr.",Bayern,3500 und mehr
+2024,97720000,"Augsburg, Ldkr.",Bayern,3000 bis unter 3500
+2023,97730000,"Dillingen a.d.Donau, Ldkr.",Bayern,2250 bis unter 2500
+2024,97730000,"Dillingen a.d.Donau, Ldkr.",Bayern,2500 bis unter 3000
+2023,97740000,"Günzburg, Ldkr.",Bayern,2000 bis unter 2250
+2024,97740000,"Günzburg, Ldkr.",Bayern,2250 bis unter 2500
+2023,97750000,"Neu-Ulm, Ldkr.",Bayern,3000 bis unter 3500
+2024,97750000,"Neu-Ulm, Ldkr.",Bayern,3500 und mehr
+2023,97760000,"Lindau (Bodensee), Ldkr.",Bayern,3500 und mehr
+2024,97760000,"Lindau (Bodensee), Ldkr.",Bayern,3500 und mehr
+2023,97770000,"Ostallgäu, Ldkr.",Bayern,3500 und mehr
+2024,97770000,"Ostallgäu, Ldkr.",Bayern,3000 bis unter 3500
+2023,97780000,"Unterallgäu, Ldkr.",Bayern,3000 bis unter 3500
+2024,97780000,"Unterallgäu, Ldkr.",Bayern,2500 bis unter 3000
+2023,97790000,"Donau-Ries, Ldkr.",Bayern,2250 bis unter 2500
+2024,97790000,"Donau-Ries, Ldkr.",Bayern,2250 bis unter 2500
+2023,97800000,"Oberallgäu, Ldkr.",Bayern,3500 und mehr
+2024,97800000,"Oberallgäu, Ldkr.",Bayern,3500 und mehr
+2023,100410001,"Saarbrücken, Regionalverband- Stadt Saarbrücken",Saarland,1500 bis unter 2000
+2024,100410001,"Saarbrücken, Regionalverband- Stadt Saarbrücken",Saarland,1500 bis unter 2000
+2023,100410002,"Saarbrücken, Regionalverband- Ländliche Gemeinden",Saarland,1500 bis unter 2000
+2024,100410002,"Saarbrücken, Regionalverband- Ländliche Gemeinden",Saarland,1500 bis unter 2000
+2023,100420000,"Merzig-Wadern, Ldkr.",Saarland,1500 bis unter 2000
+2024,100420000,"Merzig-Wadern, Ldkr.",Saarland,1500 bis unter 2000
+2023,100430000,"Neunkirchen, Ldkr.",Saarland,bis unter 1500
+2024,100430000,"Neunkirchen, Ldkr.",Saarland,bis unter 1500
+2023,100440000,"Saarlouis, Ldkr.",Saarland,1500 bis unter 2000
+2024,100440000,"Saarlouis, Ldkr.",Saarland,1500 bis unter 2000
+2023,100450000,Saarpfalz-Kreis,Saarland,1500 bis unter 2000
+2024,100450000,Saarpfalz-Kreis,Saarland,1500 bis unter 2000
+2023,100460000,"St. Wendel, Ldkr.",Saarland,bis unter 1500
+2024,100460000,"St. Wendel, Ldkr.",Saarland,bis unter 1500
+2023,"1,1e+08","Berlin, Ost/West",Berlin,3500 und mehr
+2024,"1,1e+08","Berlin, Ost/West",Berlin,3500 und mehr
+2023,120510000,Brandenburg an der Havel,Brandenburg,2000 bis unter 2250
+2024,120510000,Brandenburg an der Havel,Brandenburg,2000 bis unter 2250
+2023,120520000,Cottbus,Brandenburg,2000 bis unter 2250
+2024,120520000,Cottbus,Brandenburg,2000 bis unter 2250
+2023,120530000,Frankfurt (Oder),Brandenburg,2250 bis unter 2500
+2024,120530000,Frankfurt (Oder),Brandenburg,2000 bis unter 2250
+2023,120540000,Potsdam,Brandenburg,3500 und mehr
+2024,120540000,Potsdam,Brandenburg,3500 und mehr
+2023,120600001,"Barnim, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2024,120600001,"Barnim, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2023,120600002,"Barnim, Ldkr.- ohne Umland Berlin",Brandenburg,2250 bis unter 2500
+2024,120600002,"Barnim, Ldkr.- ohne Umland Berlin",Brandenburg,2000 bis unter 2250
+2023,120610001,"Dahme-Spreewald, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2024,120610001,"Dahme-Spreewald, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2023,120610002,"Dahme-Spreewald, Ldkr.- ohne Umland Berlin",Brandenburg,1500 bis unter 2000
+2024,120610002,"Dahme-Spreewald, Ldkr.- ohne Umland Berlin",Brandenburg,2250 bis unter 2500
+2023,120620000,"Elbe-Elster, Ldkr.",Brandenburg,bis unter 1500
+2024,120620000,"Elbe-Elster, Ldkr.",Brandenburg,bis unter 1500
+2023,120630001,"Havelland, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2024,120630001,"Havelland, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2023,120630002,"Havelland, Ldkr.- ohne Umland Berlin",Brandenburg,1500 bis unter 2000
+2024,120630002,"Havelland, Ldkr.- ohne Umland Berlin",Brandenburg,1500 bis unter 2000
+2023,120640001,"Märkisch-Oderland, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2024,120640001,"Märkisch-Oderland, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2023,120640002,"Märkisch-Oderland, Ldkr.- ohne Umland Berlin",Brandenburg,1500 bis unter 2000
+2024,120640002,"Märkisch-Oderland, Ldkr.- ohne Umland Berlin",Brandenburg,1500 bis unter 2000
+2023,120650001,"Oberhavel, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2024,120650001,"Oberhavel, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2023,120650002,"Oberhavel, Ldkr.- ohne Umland Berlin",Brandenburg,2250 bis unter 2500
+2024,120650002,"Oberhavel, Ldkr.- ohne Umland Berlin",Brandenburg,1500 bis unter 2000
+2023,120660000,"Oberspreewald-Lausitz, Ldkr.",Brandenburg,bis unter 1500
+2024,120660000,"Oberspreewald-Lausitz, Ldkr.",Brandenburg,bis unter 1500
+2023,120670001,"Oder-Spree, Ldkr.- Umland Berlin",Brandenburg,3000 bis unter 3500
+2024,120670001,"Oder-Spree, Ldkr.- Umland Berlin",Brandenburg,3000 bis unter 3500
+2023,120670002,"Oder-Spree, Ldkr.- ohne Umland Berlin",Brandenburg,1500 bis unter 2000
+2024,120670002,"Oder-Spree, Ldkr.- ohne Umland Berlin",Brandenburg,2000 bis unter 2250
+2023,120680000,"Ostprignitz-Ruppin, Ldkr.",Brandenburg,1500 bis unter 2000
+2024,120680000,"Ostprignitz-Ruppin, Ldkr.",Brandenburg,1500 bis unter 2000
+2023,120690001,"Potsdam-Mittelmark, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2024,120690001,"Potsdam-Mittelmark, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2023,120690002,"Potsdam-Mittelmark, Ldkr.- ohne Umland Berlin",Brandenburg,2000 bis unter 2250
+2024,120690002,"Potsdam-Mittelmark, Ldkr.- ohne Umland Berlin",Brandenburg,2000 bis unter 2250
+2023,120700000,"Prignitz, Ldkr.",Brandenburg,bis unter 1500
+2024,120700000,"Prignitz, Ldkr.",Brandenburg,bis unter 1500
+2023,120710000,"Spree-Neiße, Ldkr.",Brandenburg,bis unter 1500
+2024,120710000,"Spree-Neiße, Ldkr.",Brandenburg,bis unter 1500
+2023,120720001,"Teltow-Fläming, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2024,120720001,"Teltow-Fläming, Ldkr.- Umland Berlin",Brandenburg,3500 und mehr
+2023,120720002,"Teltow-Fläming, Ldkr., ohne Umland Berlin",Brandenburg,2000 bis unter 2250
+2024,120720002,"Teltow-Fläming, Ldkr., ohne Umland Berlin",Brandenburg,1500 bis unter 2000
+2023,120730000,"Uckermark, Ldkr.",Brandenburg,1500 bis unter 2000
+2024,120730000,"Uckermark, Ldkr.",Brandenburg,1500 bis unter 2000
+2023,130030000,Rostock,Mecklenburg-Vorpommern,3500 und mehr
+2024,130030000,Rostock,Mecklenburg-Vorpommern,3500 und mehr
+2023,130040000,Schwerin,Mecklenburg-Vorpommern,2500 bis unter 3000
+2024,130040000,Schwerin,Mecklenburg-Vorpommern,3000 bis unter 3500
+2023,130710000,"Mecklenburgische Seenplatte, Ldkr.",Mecklenburg-Vorpommern,bis unter 1500
+2024,130710000,"Mecklenburgische Seenplatte, Ldkr.",Mecklenburg-Vorpommern,1500 bis unter 2000
+2023,130720001,"Rostock, Ldkr.- Küstenstreifen",Mecklenburg-Vorpommern,3500 und mehr
+2024,130720001,"Rostock, Ldkr.- Küstenstreifen",Mecklenburg-Vorpommern,2000 bis unter 2250
+2023,130720008,"Rostock, Ldkr.- Binnenland",Mecklenburg-Vorpommern,2000 bis unter 2250
+2024,130720008,"Rostock, Ldkr.- Binnenland",Mecklenburg-Vorpommern,2000 bis unter 2250
+2023,130730003,"Vorpommern-Rügen, Ldkr.- Binnenland",Mecklenburg-Vorpommern,bis unter 1500
+2024,130730003,"Vorpommern-Rügen, Ldkr.- Binnenland",Mecklenburg-Vorpommern,1500 bis unter 2000
+2023,130730007,"Vorpommern-Rügen, Ldkr.- Küstenstreifen",Mecklenburg-Vorpommern,2500 bis unter 3000
+2024,130730007,"Vorpommern-Rügen, Ldkr.- Küstenstreifen",Mecklenburg-Vorpommern,2250 bis unter 2500
+2023,130740003,"Nordwestmecklenburg, Ldkr.- Binnenland",Mecklenburg-Vorpommern,1500 bis unter 2000
+2024,130740003,"Nordwestmecklenburg, Ldkr.- Binnenland",Mecklenburg-Vorpommern,1500 bis unter 2000
+2023,130740007,"Nordwestmecklenburg, Ldkr.- Küstenstreifen",Mecklenburg-Vorpommern,2500 bis unter 3000
+2024,130740007,"Nordwestmecklenburg, Ldkr.- Küstenstreifen",Mecklenburg-Vorpommern,2500 bis unter 3000
+2023,130750007,"Vorpommern-Greifswald, Ldkr.- Küstenstreifen",Mecklenburg-Vorpommern,2250 bis unter 2500
+2024,130750007,"Vorpommern-Greifswald, Ldkr.- Küstenstreifen",Mecklenburg-Vorpommern,2250 bis unter 2500
+2023,130750008,"Vorpommern-Greifswald, Ldkr.- Binnenland",Mecklenburg-Vorpommern,bis unter 1500
+2024,130750008,"Vorpommern-Greifswald, Ldkr.- Binnenland",Mecklenburg-Vorpommern,bis unter 1500
+2023,130760000,"Ludwigslust-Parchim, Ldkr.",Mecklenburg-Vorpommern,1500 bis unter 2000
+2024,130760000,"Ludwigslust-Parchim, Ldkr.",Mecklenburg-Vorpommern,bis unter 1500
+2023,145110000,Chemnitz,Sachsen,2250 bis unter 2500
+2024,145110000,Chemnitz,Sachsen,2000 bis unter 2250
+2023,145210000,Erzgebirgskreis,Sachsen,bis unter 1500
+2024,145210000,Erzgebirgskreis,Sachsen,bis unter 1500
+2023,145220000,"Mittelsachsen, Ldkr.",Sachsen,bis unter 1500
+2024,145220000,"Mittelsachsen, Ldkr.",Sachsen,bis unter 1500
+2023,145230000,Vogtlandkreis,Sachsen,bis unter 1500
+2024,145230000,Vogtlandkreis,Sachsen,bis unter 1500
+2023,145240000,"Zwickau, Ldkr.",Sachsen,bis unter 1500
+2024,145240000,"Zwickau, Ldkr.",Sachsen,bis unter 1500
+2023,146120000,Dresden,Sachsen,3000 bis unter 3500
+2024,146120000,Dresden,Sachsen,3500 und mehr
+2023,146250000,"Bautzen, Ldkr.",Sachsen,1500 bis unter 2000
+2024,146250000,"Bautzen, Ldkr.",Sachsen,bis unter 1500
+2023,146260000,"Görlitz, Ldkr.",Sachsen,bis unter 1500
+2024,146260000,"Görlitz, Ldkr.",Sachsen,bis unter 1500
+2023,146270001,"Meißen, Lkrs. - Radebeul (Subkreis 1)",Sachsen,3500 und mehr
+2024,146270001,"Meißen, Lkrs. - Radebeul (Subkreis 1)",Sachsen,3000 bis unter 3500
+2023,146270002,"Meißen, Lkrs. - Moritzburg (Subkreis 2)",Sachsen,2500 bis unter 3000
+2024,146270002,"Meißen, Lkrs. - Moritzburg (Subkreis 2)",Sachsen,2500 bis unter 3000
+2023,146270003,"Meißen, Lkrs. - restlicher Kreis (Subkreis 3)",Sachsen,bis unter 1500
+2024,146270003,"Meißen, Lkrs. - restlicher Kreis (Subkreis 3)",Sachsen,bis unter 1500
+2023,146280000,Sächsische Schweiz-Osterzgebirge,Sachsen,2250 bis unter 2500
+2024,146280000,Sächsische Schweiz-Osterzgebirge,Sachsen,1500 bis unter 2000
+2023,147130000,Leipzig,Sachsen,3000 bis unter 3500
+2024,147130000,Leipzig,Sachsen,3000 bis unter 3500
+2023,147290000,"Leipzig, Ldkr.",Sachsen,2000 bis unter 2250
+2024,147290000,"Leipzig, Ldkr.",Sachsen,1500 bis unter 2000
+2023,147300000,"Nordsachsen, Ldkr.",Sachsen,1500 bis unter 2000
+2024,147300000,"Nordsachsen, Ldkr.",Sachsen,1500 bis unter 2000
+2023,150010000,Dessau-Roßlau,Sachsen-Anhalt,1500 bis unter 2000
+2024,150010000,Dessau-Roßlau,Sachsen-Anhalt,1500 bis unter 2000
+2023,150020000,Halle (Saale),Sachsen-Anhalt,2500 bis unter 3000
+2024,150020000,Halle (Saale),Sachsen-Anhalt,2250 bis unter 2500
+2023,150030000,Magdeburg,Sachsen-Anhalt,2500 bis unter 3000
+2024,150030000,Magdeburg,Sachsen-Anhalt,2250 bis unter 2500
+2023,150810000,"Altmarkkreis Salzwedel, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2024,150810000,"Altmarkkreis Salzwedel, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2023,150820000,"Anhalt-Bitterfeld, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2024,150820000,"Anhalt-Bitterfeld, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2023,150830000,"Börde, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2024,150830000,"Börde, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2023,150840000,Burgenlandkreis,Sachsen-Anhalt,bis unter 1500
+2024,150840000,Burgenlandkreis,Sachsen-Anhalt,bis unter 1500
+2023,150850000,"Harz, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2024,150850000,"Harz, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2023,150860000,Jerichower Land,Sachsen-Anhalt,bis unter 1500
+2024,150860000,Jerichower Land,Sachsen-Anhalt,bis unter 1500
+2023,150870000,"Mansfeld-Südharz, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2024,150870000,"Mansfeld-Südharz, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2023,150880000,Saalekreis,Sachsen-Anhalt,bis unter 1500
+2024,150880000,Saalekreis,Sachsen-Anhalt,bis unter 1500
+2023,150890000,Salzlandkreis,Sachsen-Anhalt,bis unter 1500
+2024,150890000,Salzlandkreis,Sachsen-Anhalt,bis unter 1500
+2023,150900000,"Stendal, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2024,150900000,"Stendal, Ldkr.",Sachsen-Anhalt,bis unter 1500
+2023,150910000,Wittenberg,Sachsen-Anhalt,bis unter 1500
+2024,150910000,Wittenberg,Sachsen-Anhalt,bis unter 1500
+2023,160510000,Erfurt,Thüringen,2500 bis unter 3000
+2024,160510000,Erfurt,Thüringen,2500 bis unter 3000
+2023,160520000,Gera,Thüringen,1500 bis unter 2000
+2024,160520000,Gera,Thüringen,1500 bis unter 2000
+2023,160530000,Jena,Thüringen,3000 bis unter 3500
+2024,160530000,Jena,Thüringen,3000 bis unter 3500
+2023,160540000,Suhl,Thüringen,bis unter 1500
+2024,160540000,Suhl,Thüringen,bis unter 1500
+2023,160550000,Weimar,Thüringen,2000 bis unter 2250
+2024,160550000,Weimar,Thüringen,2500 bis unter 3000
+2023,160610000,"Eichsfeld, Kreis",Thüringen,bis unter 1500
+2024,160610000,"Eichsfeld, Kreis",Thüringen,bis unter 1500
+2023,160620000,"Nordhausen, Ldkr.",Thüringen,bis unter 1500
+2024,160620000,"Nordhausen, Ldkr.",Thüringen,bis unter 1500
+2023,160630000,Wartburgkreis,Thüringen,bis unter 1500
+2024,160630000,Wartburgkreis,Thüringen,bis unter 1500
+2023,160640000,Unstrut-Hainich-Kreis,Thüringen,bis unter 1500
+2024,160640000,Unstrut-Hainich-Kreis,Thüringen,bis unter 1500
+2023,160650000,Kyffhäuserkreis,Thüringen,bis unter 1500
+2024,160650000,Kyffhäuserkreis,Thüringen,bis unter 1500
+2023,160660000,"Schmalkalden-Meiningen, Ldkr.",Thüringen,bis unter 1500
+2024,160660000,"Schmalkalden-Meiningen, Ldkr.",Thüringen,bis unter 1500
+2023,160670000,"Gotha, Ldkr.",Thüringen,1500 bis unter 2000
+2024,160670000,"Gotha, Ldkr.",Thüringen,1500 bis unter 2000
+2023,160680000,"Sömmerda, Ldkr.",Thüringen,1500 bis unter 2000
+2024,160680000,"Sömmerda, Ldkr.",Thüringen,bis unter 1500
+2023,160690000,"Hildburghausen, Ldkr.",Thüringen,bis unter 1500
+2024,160690000,"Hildburghausen, Ldkr.",Thüringen,bis unter 1500
+2023,160700000,Ilm-Kreis,Thüringen,bis unter 1500
+2024,160700000,Ilm-Kreis,Thüringen,bis unter 1500
+2023,160710000,"Weimarer-Land, Ldkr.",Thüringen,1500 bis unter 2000
+2024,160710000,"Weimarer-Land, Ldkr.",Thüringen,1500 bis unter 2000
+2023,160720000,"Sonneberg, Ldkr.",Thüringen,bis unter 1500
+2024,160720000,"Sonneberg, Ldkr.",Thüringen,bis unter 1500
+2023,160730000,"Saalfeld-Rudolstadt, Kreis",Thüringen,bis unter 1500
+2024,160730000,"Saalfeld-Rudolstadt, Kreis",Thüringen,bis unter 1500
+2023,160740000,Saale-Holzland-Kreis,Thüringen,1500 bis unter 2000
+2024,160740000,Saale-Holzland-Kreis,Thüringen,1500 bis unter 2000
+2023,160750000,Saale-Orla-Kreis,Thüringen,bis unter 1500
+2024,160750000,Saale-Orla-Kreis,Thüringen,bis unter 1500
+2023,160760000,"Greiz, Ldkr.",Thüringen,bis unter 1500
+2024,160760000,"Greiz, Ldkr.",Thüringen,bis unter 1500
+2023,160770000,"Altenburger Land, Ldkr.",Thüringen,bis unter 1500
+2024,160770000,"Altenburger Land, Ldkr.",Thüringen,bis unter 1500

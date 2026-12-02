@@ -1,0 +1,401 @@
+district_key,district,settlement_transport_pct,agriculture_pct,forest_pct
+01001,"Flensburg, Stadt",55.51,19.11,7.7
+01002,"Kiel, Landeshauptstadt",58.89,23.35,6.94
+01003,"Lübeck, Hansestadt",37.88,29.98,15.7
+01004,"Neumünster, Stadt",52.04,37.47,4.61
+01051,Dithmarschen,11.33,75.14,3.82
+01053,Herzogtum Lauenburg,12.1,56.42,26.21
+01054,Nordfriesland,11.08,75.75,4.26
+01055,Ostholstein,12.5,71.18,10.15
+01056,Pinneberg,22.17,60.73,8.76
+01057,Plön,10.11,67.41,11.42
+01058,Rendsburg-Eckernförde,11.66,69.22,11.71
+01059,Schleswig-Flensburg,11.29,73.59,7.16
+01060,Segeberg,14.09,64.25,17.38
+01061,Steinburg,11.56,71.22,9.22
+01062,Stormarn,18.42,64.47,14
+02000,"Hamburg, Freie und Hansestadt",58.63,22.73,8.3
+03101,"Braunschweig, Stadt",47.22,36.02,13.38
+03102,"Salzgitter, Stadt",28.89,49.24,18.02
+03103,"Wolfsburg, Stadt",31.81,39.92,24.08
+03151,Gifhorn,11.31,50.32,35.02
+03153,Goslar,11.23,27.77,58.27
+03154,Helmstedt,12.55,58.47,25.69
+03155,Northeim,11.68,48.05,38.89
+03157,Peine,18.23,67.85,10.61
+03158,Wolfenbüttel,11.9,67.16,19.48
+03159,Göttingen,13.85,42.06,42.45
+03241,Region Hannover,22.58,51.32,20.43
+03251,Diepholz,12.84,69.73,10.33
+03252,Hameln-Pyrmont,14.56,51.65,31.97
+03254,Hildesheim,15.53,57.86,24.57
+03255,Holzminden,10.65,41.22,46.39
+03256,Nienburg (Weser),11.52,62.93,19.71
+03257,Schaumburg,18.08,53.14,26.33
+03351,Celle,12.04,36.72,46.53
+03352,Cuxhaven,11.75,71.81,9.59
+03353,Harburg,17.21,50.08,28.28
+03354,Lüchow-Dannenberg,8.39,50.54,37.83
+03355,Lüneburg,11.87,50.71,33.59
+03356,Osterholz,15.7,64.57,14.02
+03357,Rotenburg (Wümme),11.21,65.68,17.73
+03358,Heidekreis,10.75,39.14,41.75
+03359,Stade,12.75,69.67,7.55
+03360,Uelzen,9.09,52.45,36.28
+03361,Verden,15.33,66.57,13.74
+03401,"Delmenhorst, Stadt",49.7,44.37,3.71
+03402,"Emden, Stadt",28.94,59.59,2.34
+03403,"Oldenburg (Oldenburg), Stadt",59.43,27.91,7.14
+03404,"Osnabrück, Stadt",50.18,29.87,17.39
+03405,"Wilhelmshaven, Stadt",44.54,38.47,10.34
+03451,Ammerland,17.67,67.43,11.02
+03452,Aurich,14.93,72.07,4.59
+03453,Cloppenburg,14.43,66.5,14.13
+03454,Emsland,14.03,59.82,19.2
+03455,Friesland,16.59,71.85,7.52
+03456,Grafschaft Bentheim,14.97,62.64,17.22
+03457,Leer,15.27,70.44,3.51
+03458,Oldenburg,14.61,63.16,19.78
+03459,Osnabrück,15.16,61.29,20.59
+03460,Vechta,17.27,64.43,13.99
+03461,Wesermarsch,12.16,79.5,2.13
+03462,Wittmund,11.43,75.13,6.3
+04011,"Bremen, Stadt",58.88,29.01,3.6
+04012,"Bremerhaven, Stadt",47.23,19.07,3.92
+05111,"Düsseldorf, Stadt",61.75,17.49,13.39
+05112,"Duisburg, Stadt",61.05,16.08,11.52
+05113,"Essen, Stadt",66.18,14.75,15.8
+05114,"Krefeld, Stadt",56.26,30.11,10.1
+05116,"Mönchengladbach, Stadt",50.57,35.77,11.77
+05117,"Mülheim an der Ruhr, Stadt",56.11,22.35,18.93
+05119,"Oberhausen, Stadt",72.45,8.15,16.41
+05120,"Remscheid, Stadt",43.55,21.43,33.44
+05122,"Solingen, Klingenstadt",48.74,19.95,29.6
+05124,"Wuppertal, Stadt",49.87,19.37,28.37
+05154,Kleve,17.43,62.7,14.96
+05158,Mettmann,39.82,35.35,21.16
+05162,Rhein-Kreis Neuss,31.4,51.3,9.67
+05166,Viersen,26.53,50.62,19.48
+05170,Wesel,22.62,51.5,19.2
+05314,"Bonn, Stadt",52.23,12.07,31.31
+05315,"Köln, Stadt",60.44,15.89,17.98
+05316,"Leverkusen, Stadt",57.69,22.47,14.83
+05334,Städteregion Aachen,27.66,37.29,32.66
+05358,Düren,16.78,54.53,21.71
+05362,Rhein-Erft-Kreis,28.51,50.02,14.07
+05366,Euskirchen,13.72,45.1,38.93
+05370,Heinsberg,24.32,59.76,11.73
+05374,Oberbergischer Kreis,20.16,37.6,40.18
+05378,Rheinisch-Bergischer Kreis,25.91,34.31,37.71
+05382,Rhein-Sieg-Kreis,24.44,41.32,31.16
+05512,"Bottrop, Stadt",41.96,27.98,25.79
+05513,"Gelsenkirchen, Stadt",70.98,10.9,14.76
+05515,"Münster, Stadt",33.08,43.11,19.43
+05554,Borken,17.66,63.96,15.87
+05558,Coesfeld,14.16,66.35,16.5
+05562,Recklinghausen,33.14,34.34,27.83
+05566,Steinfurt,17.85,62.4,16.6
+05570,Warendorf,15.14,68.57,13.68
+05711,"Bielefeld, Stadt",43.91,31.4,23.2
+05754,Gütersloh,23.11,58.54,15.19
+05758,Herford,32.01,55.79,10.79
+05762,Höxter,11.96,57.2,29.46
+05766,Lippe,17.92,48.82,31.12
+05770,Minden-Lübbecke,21.1,62.06,12.56
+05774,Paderborn,16.19,51.57,29.43
+05911,"Bochum, Stadt",69.98,15.57,12.5
+05913,"Dortmund, Stadt",60.07,22.9,14.6
+05914,"Hagen, Stadt der FernUniversität",35.69,16,44.69
+05915,"Hamm, Stadt",33.63,51.69,11.19
+05916,"Herne, Stadt",74.08,7.97,14.74
+05954,Ennepe-Ruhr-Kreis,29.39,37.32,31.11
+05958,Hochsauerlandkreis,12.7,30.73,55.05
+05962,Märkischer Kreis,17.21,29.44,51.76
+05966,Olpe,15.33,23.36,59.31
+05970,Siegen-Wittgenstein,16.92,18.51,63.7
+05974,Soest,15.89,60.2,20.69
+05978,Unna,31.99,49.92,15.66
+06411,"Darmstadt, Wissenschaftsstadt",35.32,18.54,45.12
+06412,"Frankfurt am Main, Stadt",58.81,23.65,15.13
+06413,"Offenbach am Main, Stadt",49.22,13.99,33.73
+06414,"Wiesbaden, Landeshauptstadt",39.75,28.92,27.89
+06431,Bergstraße,16.91,39.59,40.52
+06432,Darmstadt-Dieburg,19.36,43.18,35.38
+06433,Groß-Gerau,24.23,45.16,24.61
+06434,Hochtaunuskreis,20.06,29.06,49.78
+06435,Main-Kinzig-Kreis,16.13,37.82,44.31
+06436,Main-Taunus-Kreis,32.8,40.72,24.57
+06437,Odenwaldkreis,10.93,31.72,56.52
+06438,Offenbach,29.72,23.13,44.47
+06439,Rheingau-Taunus-Kreis,13.64,28.66,55.71
+06440,Wetteraukreis,15.91,52.42,29.89
+06531,Gießen,18.03,44.32,35.94
+06532,Lahn-Dill-Kreis,16.31,31.97,50
+06533,Limburg-Weilburg,17.51,45.21,34.94
+06534,Marburg-Biedenkopf,14.04,42.7,41.62
+06535,Vogelsbergkreis,10.53,48.36,39.69
+06611,"Kassel, documenta-Stadt",61.59,13.65,22.02
+06631,Fulda,14.29,47.69,36.68
+06632,Hersfeld-Rotenburg,12.38,39.73,46.29
+06633,Kassel,14.37,43.73,40.43
+06634,Schwalm-Eder-Kreis,12.62,48.3,36.81
+06635,Waldeck-Frankenberg,9.99,41.35,46.64
+06636,Werra-Meißner-Kreis,11.64,42.66,43.57
+07111,"Koblenz, kreisfreie Stadt",37.19,22.52,34.38
+07131,Ahrweiler,14.24,30.74,53
+07132,Altenkirchen (Westerwald),16.69,30.49,51.57
+07133,Bad Kreuznach,14.3,43.25,41.06
+07134,Birkenfeld,11.68,31.46,55.1
+07135,Cochem-Zell,12.05,35.45,50.35
+07137,Mayen-Koblenz,17.63,46.6,32.69
+07138,Neuwied,19.29,32.38,45.85
+07140,Rhein-Hunsrück-Kreis,12.82,40.58,45.54
+07141,Rhein-Lahn-Kreis,13.2,37.66,46.84
+07143,Westerwaldkreis,17.12,37.59,42.82
+07211,"Trier, kreisfreie Stadt",32.7,20.16,43.16
+07231,Bernkastel-Wittlich,12.36,35.14,50.72
+07232,Eifelkreis Bitburg-Prüm,10.94,51.65,36.56
+07233,Vulkaneifel,11.25,40.98,46.3
+07235,Trier-Saarburg,13.23,36.95,48.23
+07311,"Frankenthal (Pfalz), kreisfreie Stadt",37.35,57.89,2.12
+07312,"Kaiserslautern, kreisfreie Stadt",29.78,8.22,61.28
+07313,"Landau in der Pfalz, kreisfreie Stadt",25.14,42.43,31.75
+07314,"Ludwigshafen am Rhein, kreisfreie Stadt",60.98,28.67,4.87
+07315,"Mainz, kreisfreie Stadt",49.53,41.35,4.83
+07316,"Neustadt an der Weinstraße, kreisfreie Stadt",20.08,34.9,43.94
+07317,"Pirmasens, kreisfreie Stadt",32.27,25.69,41.35
+07318,"Speyer, kreisfreie Stadt",44.88,17.96,24.77
+07319,"Worms, kreisfreie Stadt",30.46,60,4.29
+07320,"Zweibrücken, kreisfreie Stadt",28.3,45.29,25.13
+07331,Alzey-Worms,15.62,76.26,5.77
+07332,Bad Dürkheim,13.77,33.48,52.02
+07333,Donnersbergkreis,11.69,52.87,34.04
+07334,Germersheim,16.41,37.08,41
+07335,Kaiserslautern,16.31,32.16,50.5
+07336,Kusel,13.14,48.38,36.59
+07337,Südliche Weinstraße,13.23,40.57,45.31
+07338,Rhein-Pfalz-Kreis,22.76,53.24,17.9
+07339,Mainz-Bingen,19.06,60.62,16.72
+07340,Südwestpfalz,10.99,24.71,63.68
+08111,"Stuttgart, Stadtkreis",51.83,22.62,23.99
+08115,Böblingen,23.45,40.62,34.64
+08116,Esslingen,25.59,43.5,29.2
+08117,Göppingen,17.09,49.35,32.32
+08118,Ludwigsburg,25.47,53.82,18.31
+08119,Rems-Murr-Kreis,18.25,41.33,39.28
+08121,"Heilbronn, Stadtkreis",36.37,46.24,14.68
+08125,Heilbronn,18.23,54.47,25.59
+08126,Hohenlohekreis,13.86,56.02,28.25
+08127,Schwäbisch Hall,12.28,54.29,31.79
+08128,Main-Tauber-Kreis,11.3,57.19,29.7
+08135,Heidenheim,13.34,41.77,43.01
+08136,Ostalbkreis,13.54,45.93,39.36
+08211,"Baden-Baden, Stadtkreis",15.61,21.26,61.67
+08212,"Karlsruhe, Stadtkreis",46.87,22.4,26.06
+08215,Karlsruhe,18.88,43.74,34.02
+08216,Rastatt,14.77,30.09,50.79
+08221,"Heidelberg, Stadtkreis",30.6,26.19,40.55
+08222,"Mannheim, Stadtkreis",58.3,23.43,12.66
+08225,Neckar-Odenwald-Kreis,11.29,45.15,42.24
+08226,Rhein-Neckar-Kreis,20.51,40.99,35.77
+08231,"Pforzheim, Stadtkreis",32.52,15.16,51.44
+08235,Calw,11.83,25.32,61.72
+08236,Enzkreis,16.94,43.25,38.31
+08237,Freudenstadt,10.15,25.72,62.75
+08311,"Freiburg im Breisgau, Stadtkreis",32.25,22.35,43.19
+08315,Breisgau-Hochschwarzwald,10.88,39.1,47.64
+08316,Emmendingen,11.6,39.81,45.97
+08317,Ortenaukreis,12.37,37.25,47.33
+08325,Rottweil,13.53,41.95,43.01
+08326,Schwarzwald-Baar-Kreis,11.91,40.87,45.87
+08327,Tuttlingen,12.34,36.44,50.02
+08335,Konstanz,16.11,48.55,33.48
+08336,Lörrach,13.24,33.6,51.63
+08337,Waldshut,10.65,38.35,49.41
+08415,Reutlingen,13.61,46.87,38.08
+08416,Tübingen,18.61,45.04,34.72
+08417,Zollernalbkreis,14.03,43.65,40.99
+08421,"Ulm, Stadtkreis",34.16,41.84,21.49
+08425,Alb-Donau-Kreis,12.35,55.86,29.94
+08426,Biberach,12.39,57.2,28.62
+08435,Bodenseekreis,15.44,54.75,28.1
+08436,Ravensburg,11.14,57.22,28.8
+08437,Sigmaringen,10.44,48.83,38.94
+09161,Ingolstadt,37.17,39.04,15.84
+09162,"München, Landeshauptstadt",75.46,13.46,7.03
+09163,Rosenheim,42.13,35.49,17.03
+09171,Altötting,13.94,53.31,29.39
+09172,Berchtesgadener Land,7.29,22.36,53
+09173,Bad Tölz-Wolfratshausen,6.88,27.98,55.83
+09174,Dachau,13.85,65.37,17.82
+09175,Ebersberg,12.71,47.55,37.51
+09176,Eichstätt,10.14,45.58,40.82
+09177,Erding,12.9,68.83,14.82
+09178,Freising,14.22,61.7,19.9
+09179,Fürstenfeldbruck,19.42,55.13,23.03
+09180,Garmisch-Partenkirchen,5.47,19.5,54.73
+09181,Landsberg am Lech,11.47,50,30.09
+09182,Miesbach,7.84,30.22,55.25
+09183,Mühldorf a.Inn,11.33,63.29,22.81
+09184,München,21.09,30.11,44.89
+09185,Neuburg-Schrobenhausen,12.38,59.57,23.74
+09186,Pfaffenhofen a.d.Ilm,14.21,57.38,25.12
+09187,Rosenheim,11.55,46.59,36.09
+09188,Starnberg,15.03,31.4,36.8
+09189,Traunstein,8.86,42.67,37.71
+09190,Weilheim-Schongau,9.72,51.38,33.44
+09261,Landshut,34.19,39.42,19.81
+09262,Passau,32.82,25.24,33.02
+09263,Straubing,31.05,55.69,3
+09271,Deggendorf,12.57,53.04,29.35
+09272,Freyung-Grafenau,9.63,29.64,57.65
+09273,Kelheim,10.99,45.43,39.94
+09274,Landshut,11.66,62.63,22.98
+09275,Passau,13.45,54.36,28.95
+09276,Regen,8.85,24.32,64.43
+09277,Rottal-Inn,10.79,60.83,26.08
+09278,Straubing-Bogen,10.97,57.55,27.82
+09279,Dingolfing-Landau,12.37,61.38,21.98
+09361,Amberg,36,38.49,21.4
+09362,Regensburg,57.27,27.13,7.8
+09363,Weiden i.d.OPf.,30.25,33.82,31.29
+09371,Amberg-Sulzbach,9.86,39.12,48.3
+09372,Cham,10.5,42.81,43.82
+09373,Neumarkt i.d.OPf.,11.09,43.44,37.78
+09374,Neustadt a.d.Waldnaab,9.46,35.25,47.08
+09375,Regensburg,11.49,49.62,35.08
+09376,Schwandorf,11.21,38.99,44.29
+09377,Tirschenreuth,8.71,40.21,47.03
+09461,Bamberg,50.46,15.91,27.87
+09462,Bayreuth,42.71,32.59,20.24
+09463,Coburg,41.6,27.69,23.86
+09464,Hof,37.44,42.74,14.99
+09471,Bamberg,10.49,43.84,40.93
+09472,Bayreuth,9.62,40.08,47.21
+09473,Coburg,13.84,49.93,32.04
+09474,Forchheim,13.05,44.07,39.57
+09475,Hof,12.24,48.75,35.83
+09476,Kronach,10.1,28.1,59.43
+09477,Kulmbach,11.89,47.62,37.31
+09478,Lichtenfels,12.21,43.81,38.91
+09479,Wunsiedel i.Fichtelgebirge,11.81,37.67,46.31
+09561,Ansbach,24.03,42.15,29.09
+09562,Erlangen,42.19,29.77,22.27
+09563,Fürth,47.25,34.06,13.4
+09564,Nürnberg,61.73,16.89,16.99
+09565,Schwabach,34.71,31.32,29.09
+09571,Ansbach,10.99,55.79,28.67
+09572,Erlangen-Höchstadt,14.27,37.46,42.03
+09573,Fürth,18.19,52.61,25.72
+09574,Nürnberger Land,13.77,30.64,52.62
+09575,Neustadt a.d.Aisch-Bad Windsheim,10.17,56.71,29.36
+09576,Roth,12.45,37.74,45.29
+09577,Weißenburg-Gunzenhausen,10.92,48.66,34.52
+09661,Aschaffenburg,39.18,20.38,33.02
+09662,Schweinfurt,55.6,19.44,17.14
+09663,Würzburg,48.89,26.95,20.18
+09671,Aschaffenburg,14.44,23.16,58.46
+09672,Bad Kissingen,10.59,34.94,48.85
+09673,Rhön-Grabfeld,10.16,48.23,38.1
+09674,Haßberge,10.54,44.89,41.37
+09675,Kitzingen,14.38,58.17,23.17
+09676,Miltenberg,11.67,26.53,59.55
+09677,Main-Spessart,9.55,31.75,56.05
+09678,Schweinfurt,12.91,57.82,26.37
+09679,Würzburg,12.78,61.05,23.23
+09761,Augsburg,43.72,25.82,25.98
+09762,Kaufbeuren,38.83,32.78,24.86
+09763,Kempten (Allgäu),32.76,49.56,14.1
+09764,Memmingen,26.74,45.89,24.72
+09771,Aichach-Friedberg,12.5,58.97,25.65
+09772,Augsburg,16.08,47.88,33.39
+09773,Dillingen a.d.Donau,12.19,59.27,23.62
+09774,Günzburg,14.9,50.86,29.47
+09775,Neu-Ulm,18.96,46.28,29.83
+09776,Lindau (Bodensee),14.06,56.21,27.99
+09777,Ostallgäu,8.87,54.72,31.31
+09778,Unterallgäu,11.6,59.65,25.78
+09779,Donau-Ries,11.48,57.84,26.57
+09780,Oberallgäu,6.93,45.16,37.99
+10041,Regionalverband Saarbrücken,32.29,24.12,42.3
+10042,Merzig-Wadern,14.59,41.97,41.69
+10043,Neunkirchen,27.45,38.76,32.33
+10044,Saarlouis,24.23,43.77,29.86
+10045,Saarpfalz-Kreis,20.25,43.09,35.77
+10046,St. Wendel,16.3,43.53,38.83
+11000,"Berlin, Stadt",70.61,3.97,18.59
+12051,"Brandenburg an der Havel, Stadt",22.03,25.62,30.12
+12052,"Cottbus, Stadt",30.62,27.08,24.89
+12053,"Frankfurt (Oder), Stadt",22.81,43.32,29.15
+12054,"Potsdam, Stadt",32.02,28.43,25.86
+12060,Barnim,11.64,34.88,46.55
+12061,Dahme-Spreewald,9.76,37.44,46.26
+12062,Elbe-Elster,8.94,49.66,37.24
+12063,Havelland,10.97,55.66,26.56
+12064,Märkisch-Oderland,11.32,59.95,24.83
+12065,Oberhavel,10.64,40.57,42.74
+12066,Oberspreewald-Lausitz,12.28,32.62,45.24
+12067,Oder-Spree,10.13,35.94,48.95
+12068,Ostprignitz-Ruppin,7.02,53.07,33
+12069,Potsdam-Mittelmark,9.87,43.46,41.93
+12070,Prignitz,7.44,65.67,23.87
+12071,Spree-Neiße,10.71,33.82,46.32
+12072,Teltow-Fläming,10.08,45.24,41.47
+12073,Uckermark,6.61,62.41,24.59
+13003,Rostock,40.93,18.24,28.37
+13004,Schwerin,32.03,17.03,19.51
+13071,Mecklenburgische Seenplatte,6.84,57.42,24.78
+13072,Landkreis Rostock,8.96,67.99,17.12
+13073,Vorpommern-Rügen,8.71,65.52,18.82
+13074,Nordwestmecklenburg,9.09,70.4,14.49
+13075,Vorpommern-Greifswald,8.04,60.58,22.77
+13076,Ludwigslust-Parchim,7.68,58.79,28.56
+14511,"Chemnitz, Stadt",45.36,36.95,16.04
+14521,Erzgebirgskreis,12.66,39.55,44.95
+14522,Mittelsachsen,11.91,69.99,15.94
+14523,Vogtlandkreis,11.66,46.22,39.17
+14524,Zwickau,19.42,61.11,16.98
+14612,"Dresden, Stadt",44.5,29.19,22.99
+14625,Bautzen,10.95,45.43,35.19
+14626,Görlitz,12.76,43.88,35.04
+14627,Meißen,12.41,69,13.7
+14628,Sächsische Schweiz-Osterzgebirge,9.78,52.2,35.78
+14713,"Leipzig, Stadt",55.43,31.71,7.8
+14729,Leipzig,13.98,61.74,14.85
+14730,Nordsachsen,11.52,63.08,20.77
+15001,"Dessau-Roßlau, Stadt",20.48,35.54,39.81
+15002,"Halle (Saale), Stadt",52.93,24.14,18.52
+15003,"Magdeburg, Landeshauptstadt",47.74,36.84,8.92
+15081,Altmarkkreis Salzwedel,7.2,59.16,29.92
+15082,Anhalt-Bitterfeld,12.35,60.73,22.8
+15083,Börde,9.84,65.21,20.78
+15084,Burgenlandkreis,13.23,68.7,14.64
+15085,Harz,10,51.25,37.04
+15086,Jerichower Land,8.89,54.65,32.38
+15087,Mansfeld-Südharz,11.56,56.99,29.48
+15088,Saalekreis,15.12,69.75,11.01
+15089,Salzlandkreis,13.86,74.26,8.12
+15090,Stendal,7.74,64.69,22.7
+15091,Wittenberg,8.85,47.6,39.79
+16051,"Erfurt, Stadt",31.68,55.22,9.34
+16052,"Gera, Stadt",29.01,50.37,19.29
+16053,"Jena, Stadt",31.32,31.11,36.14
+16054,"Suhl, Stadt",19.26,9.65,70.52
+16055,"Weimar, Stadt",33.66,40.63,21.14
+16061,Eichsfeld,10.96,55.8,31.83
+16062,Nordhausen,11.93,53.78,31.31
+16063,Wartburgkreis,11.8,46.26,39.36
+16064,Unstrut-Hainich-Kreis,10.16,67.49,19.77
+16065,Kyffhäuserkreis,9.57,64.04,24.4
+16066,Schmalkalden-Meiningen,10.53,39.09,49.32
+16067,Gotha,12.87,55.06,28.65
+16068,Sömmerda,9.8,78.89,8.62
+16069,Hildburghausen,9.03,42.41,47.54
+16070,Ilm-Kreis,12.52,43.25,43.02
+16071,Weimarer Land,11.95,68.76,17.65
+16072,Sonneberg,10.75,24.97,63.16
+16073,Saalfeld-Rudolstadt,10.32,32.98,55.03
+16074,Saale-Holzland-Kreis,10.96,50.03,37.87
+16075,Saale-Orla-Kreis,8.99,46.96,41.02
+16076,Greiz,12.81,58.09,26.84
+16077,Altenburger Land,14.34,70.23,12.56

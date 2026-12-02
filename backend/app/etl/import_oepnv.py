@@ -2,9 +2,11 @@ import csv
 import io
 import logging
 import os
+import re
 import time
 import zipfile
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from urllib.parse import unquote, urlparse
 
 import httpx
@@ -91,38 +93,40 @@ def _download_gtfs(url: str) -> Path:
     if local_path is not None:
         return local_path
 
-    parsed = urlparse(url)
-    name = Path(parsed.path).name or "gtfs.zip"
-    if not name.endswith(".zip"):
-        name = f"{name}.zip"
-    target = settings.raw_data_path / "oepnv" / name
-    target.parent.mkdir(parents=True, exist_ok=True)
-
-    if target.exists() and zipfile.is_zipfile(target):
-        logger.info("GTFS Download uebersprungen, Datei vorhanden: %s", target)
-        return target
-
+    rolling_delfi = url == "https://mobi.nrw/gtfs-deutschland-gesamt.zip"
     auth = None
     if settings.oepnv_http_username and settings.oepnv_http_password:
         auth = (settings.oepnv_http_username, settings.oepnv_http_password)
 
-    logger.info("Download GTFS: %s", url)
+    directory = settings.raw_data_path / "oepnv"
+    directory.mkdir(parents=True, exist_ok=True)
+    name = Path(urlparse(url).path).name or "gtfs.zip"
+    target = directory / (name if name.endswith(".zip") else f"{name}.zip")
+    if not rolling_delfi and zipfile.is_zipfile(target):
+        return target
+
     with httpx.Client(timeout=180, follow_redirects=True, auth=auth) as client:
-        response = client.get(url)
-        response.raise_for_status()
-        target.write_bytes(response.content)
-
-    if not zipfile.is_zipfile(target):
-        content_type = response.headers.get("content-type", "")
-        final_url = str(response.url)
-        target.unlink(missing_ok=True)
-        raise RuntimeError(
-            f"Download ist kein GTFS-ZIP (content-type={content_type}). "
-            f"Wahrscheinlich Redirect/Login-Seite (final_url={final_url}). "
-            "Bitte gueltigen Direktlink nutzen oder ZIP manuell laden und als lokalen Pfad in OEPNV_GTFS_URLS setzen."
-        )
-
-    logger.info("GTFS geladen: %s", target)
+        with client.stream("GET", url) as response:
+            response.raise_for_status()
+            if rolling_delfi:
+                edition = Path(response.url.path).name
+                if re.fullmatch(r"[0-9]{8}_fahrplaene_gesamtdeutschland_gtfs\.zip", edition):
+                    target = directory / edition
+                    if zipfile.is_zipfile(target):
+                        return target
+            with NamedTemporaryFile(dir=directory, delete=False) as handle:
+                temporary = Path(handle.name)
+            try:
+                with temporary.open("wb") as handle:
+                    for block in response.iter_bytes(chunk_size=1024 * 1024):
+                        handle.write(block)
+                with zipfile.ZipFile(temporary) as archive:
+                    names = {Path(path).name.lower() for path in archive.namelist()}
+                    if not {"stops.txt", "trips.txt", "stop_times.txt"} <= names:
+                        raise ValueError("GTFS archive lacks required source tables")
+                temporary.replace(target)
+            finally:
+                temporary.unlink(missing_ok=True)
     return target
 
 

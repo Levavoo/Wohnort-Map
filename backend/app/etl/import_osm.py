@@ -1,8 +1,11 @@
+import hashlib
 import logging
 import os
 import subprocess
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 
+import httpx
 from sqlalchemy import text
 from sqlalchemy.engine import make_url
 
@@ -11,7 +14,6 @@ from app.core.db import engine
 from app.core.logging import configure_logging
 from app.etl.common import (
     clear_indicator_values,
-    download_file,
     get_or_create_indicator,
     normalize,
     tracked_etl_run,
@@ -388,13 +390,33 @@ def build_real_amenity_aggregation() -> bool:
 
 def maybe_download_geofabrik() -> Path | None:
     target = settings.raw_data_path / "osm" / "germany-latest.osm.pbf"
-    if target.exists():
+    force = os.environ.get("OSM_FORCE_IMPORT", "").lower() in {"1", "true", "yes"}
+    if target.exists() and not force:
         return target
-    try:
-        return download_file(settings.geofabrik_germany_pbf_url, target, timeout=120)
-    except Exception as exc:
-        logger.warning("Geofabrik Download fehlgeschlagen: %s", exc)
-        return None
+    url = settings.geofabrik_germany_pbf_url
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with httpx.Client(timeout=180, follow_redirects=True) as client:
+        # Geofabrik publishes a checksum next to each extract.
+        expected = None
+        if httpx.URL(url).host == "download.geofabrik.de":
+            checksum = client.get(url + ".md5")
+            checksum.raise_for_status()
+            expected = checksum.text.split()[0].lower()
+        digest = hashlib.md5(usedforsecurity=False)
+        with NamedTemporaryFile(dir=target.parent, delete=False) as handle:
+            temporary = Path(handle.name)
+        try:
+            with client.stream("GET", url) as response, temporary.open("wb") as output:
+                response.raise_for_status()
+                for block in response.iter_bytes(chunk_size=1024 * 1024):
+                    output.write(block)
+                    digest.update(block)
+            if temporary.stat().st_size == 0 or (expected and digest.hexdigest() != expected):
+                raise ValueError("Geofabrik checksum mismatch")
+            temporary.replace(target)
+        finally:
+            temporary.unlink(missing_ok=True)
+    return target
 
 
 def maybe_run_osm2pgsql(osm_path: Path | None) -> None:
@@ -458,15 +480,17 @@ def maybe_run_osm2pgsql(osm_path: Path | None) -> None:
         subprocess.run(command, check=True, env=env)
         logger.info("osm2pgsql Import erfolgreich")
     except FileNotFoundError:
-        logger.warning("osm2pgsql nicht installiert, Import uebersprungen")
+        logger.exception("osm2pgsql nicht installiert")
+        raise
     except subprocess.CalledProcessError as exc:
-        logger.warning("osm2pgsql Import fehlgeschlagen: %s", exc)
+        logger.error("osm2pgsql Import fehlgeschlagen: %s", exc)
+        raise
 
 
-def build_amenities_indicator() -> None:
+def build_amenities_indicator() -> int:
     with with_session() as session:
         if not build_real_amenity_aggregation():
-            return
+            return 0
         indicator = get_or_create_indicator(
             session,
             key="amenities_density",
@@ -502,7 +526,7 @@ def build_amenities_indicator() -> None:
         ).all()
         if not rows:
             logger.warning("Keine OSM-Aggregation gefunden, amenities wird nicht geschrieben.")
-            return
+            return 0
 
         raw_values = [float(row.amenities_raw) for row in rows]
         category_counts = [int(row.category_count) for row in rows]
@@ -525,6 +549,8 @@ def build_amenities_indicator() -> None:
                 normalized_value=norm,
                 quality_flag=quality_flag,
             )
+        session.commit()
+        return len(rows)
 
 
 def main() -> None:
@@ -540,8 +566,7 @@ def main() -> None:
     ) as run:
         osm_path = maybe_download_geofabrik()
         maybe_run_osm2pgsql(osm_path)
-        build_amenities_indicator()
-        run.set_rows_written(0)
+        run.set_rows_written(build_amenities_indicator())
         logger.info("OSM-Import abgeschlossen")
 
 

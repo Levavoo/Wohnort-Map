@@ -1,0 +1,146 @@
+[
+  {
+    "file": "tables/district_land_use_2024.csv",
+    "rows": 400,
+    "provider": "Deutschlandatlas HA26 / BBSR / Flächenerhebung",
+    "observation": "2024-12-31",
+    "source": "https://deutschlandatlas.bund.de/fileadmin/Downloaddateien/HA26/Deutschlandatlas_KRS1224_HA26.csv",
+    "checked": "2026-12-02",
+    "sha256": "88b3c51d529e783db05809eb8e259db8542ea8cd2d5145cad1df37191c5693af",
+    "input_sha256": {
+      "Deutschlandatlas_KRS1224_HA26.csv": "f2852842a08d41d9f5f47440aff1a60e9fa562aba5a10f2c75f949415c52717c"
+    },
+    "missing_cells": {}
+  },
+  {
+    "file": "tables/hospital_sites_2024.csv",
+    "rows": 2758,
+    "provider": "Statistische Ämter, Krankenhausverzeichnis, KHV_2024",
+    "observation": "2024-12-31",
+    "source": "https://www.statistikportal.de/sites/default/files/2026-06/krankenhausverzeichnis_24.xlsx",
+    "checked": "2026-12-02",
+    "sha256": "7ee724f19e73c434edb0269caf8308e3035828c76e8659d08c9e30686ba3a42d",
+    "input_sha256": {
+      "hosp.xlsx": "d2547942e9466b1b38e028309224863ff983ff7ebc5f76bba44fd97260ca6ec6"
+    },
+    "missing_cells": {
+      "house_no": 8
+    }
+  },
+  {
+    "file": "tables/housing_price_bands.csv",
+    "rows": 1010,
+    "provider": "AK OGA Immobilienmarktbericht Deutschland 2025, Abb. 4-55",
+    "observation": "2023–2024",
+    "source": "https://redaktion-akoga.niedersachsen.de/download/224079",
+    "checked": "2026-12-02",
+    "sha256": "5b844267cd305f75c7fceab865c67c7f538dcce493dadbea70c613da883b87aa",
+    "input_sha256": {
+      "housing": "b646783bc6cb9dbef89f3eb5b64614fd0a6836bd7fe887be8e8628b055a50612"
+    },
+    "missing_cells": {}
+  },
+  {
+    "file": "tables/income.csv",
+    "rows": 2400,
+    "provider": "VGRdL R2B3 Blatt 2.4",
+    "observation": "2019–2024",
+    "source": "https://www.statistikportal.de/sites/default/files/2026-11/vgrdl_r2b3_bs2025_1.xlsx",
+    "checked": "2026-12-02",
+    "sha256": "12ff26f361139cbce21d3c89b3991d2fb32b0af21db4496a2ad187cc81786e3c",
+    "input_sha256": {
+      "income.xlsx": "2e81f3d04e83dd52cd02145df6882a36b01bf33c4a03e5ec545ccef8326ec22b"
+    },
+    "missing_cells": {}
+  },
+  {
+    "file": "tables/municipal_land_use_2024.csv",
+    "rows": 10754,
+    "provider": "Regionalstatistik 33111-01-03-5 + 33111-02-02-5; GV-ISys. Partial coverage",
+    "observation": "2024-12-31",
+    "source": "https://www.regionalstatistik.de/genesis/online?operation=table&code=33111-01-03-5",
+    "checked": "2026-12-02",
+    "sha256": "3123e0ac885cdcd717f190d5a77f8b0bf2ca4ba880607c5c5246662ca1f804bf",
+    "input_sha256": {
+      "gv24.xlsx": "c32057a212e3344f285b4b52beafa20b64b484bad251fd0fd1a3c4c31789eb15",
+      "land24/01.csv": "d9652ec3703f076e6c5f5c79a4503c9ed413f87ab8c6383fa0cbd81a97cf1a2d",
+      "land24/02.csv": "f73539c0e6dc868b106a31955d2d0aa765409407ff1b2a9ce5104c40280228e7",
+      "land24/03.csv": "8a3e102d1c16afbd7b7ce456ecea2fa0be84e887a4f4985cf9e0231344642f96",
+      "land24/04.csv": "e81c4c8b3fb2ba213fa1633807014bdd01da82c1664a970641191e65d43152bd",
+      "land24/05.csv": "ad42c49bbd26fc6bfa318f8485ad98b05cd81547601d6bd837bcc7d57cb6ce36",
+      "land24/06.csv": "2899d4f424ce86b3fde7ed3c8cb287f2c0ad75512557cd7a91e2cd87c6291e61",
+      "land24/071.csv": "a047e4bb54df7aa30855dcffa8a10715a06b765c7955548bc36558ab3dcaaec3",
+      "land24/072.csv": "c1e363cfa532e4a4519d67bcf84b3abf189dab73b6d411715b32d483034a6202",
+      "land24/073.csv": "e2a61616ef72b84cd0734e2696a581ae6a1cd2ca263a88bfbd7c3bdea2921765",
+      "land24/081.csv": "647244bb392f69aedd85b7e2189caae12e948117afd655a205798c11a0343449",
+      "land24/082.csv": "c8ba1231c73fcd5b10da4f58b2df43a6648b78b7b09aef87b86fcba24c773e68",
+      "land24/083.csv": "b99fa13b159261182a3daec2935e11be08850b2580b90529c8d7675fa6db97d7",
+      "land24/084.csv": "ec57de6c56b7b826879e956b62c47548d6eafb5407dc2d421ab96db570057ede",
+      "land24/092.csv": "ce9b6da887abdf7dcf5a96ba797801756da482865ac7dbc9ba36574e86d59aaa",
+      "suv24/05.csv": "dc717e43f17fda346f5709a162039a9752a77c4bbb7bf4b964fa6bbcc98557bc"
+    },
+    "missing_cells": {
+      "forest_share_pct": 4229,
+      "settlement_transport_share_pct": 10358,
+      "agriculture_share_pct": 4229,
+      "transport_share_pct": 4229,
+      "settlement_transport_sqm_per_capita": 10358
+    }
+  },
+  {
+    "file": "tables/recorded_crime.csv",
+    "rows": 16400,
+    "provider": "BKA PKS 2025 T01 Kreise V1.1",
+    "observation": "2025",
+    "source": "https://www.bka.de/SharedDocs/Downloads/DE/Publikationen/PolizeilicheKriminalstatistik/2025/Kreis/Faelle/KR-F-01-T01-Kreise-Faelle-HZ_xls.xlsx?__blob=publicationFile&v=1",
+    "checked": "2026-12-02",
+    "sha256": "89752540d1445486da7413336bcc8a1296eceadb521f8cb6ea20814095044883",
+    "input_sha256": {
+      "pks.xlsx": "fca60de9477566bb2ab3b800a2d812a14b0f44f27467325bccbf29ad7c852974"
+    },
+    "missing_cells": {}
+  },
+  {
+    "file": "tables/scheduled_airports.csv",
+    "rows": 147,
+    "provider": "OurAirports; DE and all nine neighboring countries",
+    "observation": "retrieved 2026-12-02",
+    "source": "https://raw.githubusercontent.com/davidmegginson/ourairports-data/main/airports.csv",
+    "checked": "2026-12-02",
+    "sha256": "35492c359292efbfbb694d461d1fb9791397240361a4c920156e71647f21621c",
+    "input_sha256": {
+      "airport.csv": "8668bf306136f876632932c2d111bfdad26d4f386b201a75eeafef2f9c684e67"
+    },
+    "missing_cells": {
+      "iata": 6
+    }
+  },
+  {
+    "file": "tables/unemployment.csv",
+    "rows": 401,
+    "provider": "Bundesagentur für Arbeit, Gesamt, alle zivilen Erwerbspersonen",
+    "observation": "2026-11",
+    "source": "https://statistik.arbeitsagentur.de/Statistikdaten/Detail/Aktuell/iiia4/gemeinde-arbeitslose-quoten/arbeitslose-quoten-dlk-0-zip.zip?__blob=publicationFile&v=1",
+    "checked": "2026-12-02",
+    "sha256": "3fdb23b5307e9fd6808ae77e6600a8f772513fc2dfba087f3a4880a9199382e1",
+    "input_sha256": {
+      "ba.zip": "9137b3dfb2202ca0e2f97722ad8d4dd143c322103e2b1adec2978e147e0b4485"
+    },
+    "missing_cells": {
+      "publisher_missing_marker": 401
+    }
+  },
+  {
+    "file": "tables/municipal_population_2025.csv",
+    "rows": 10753,
+    "provider": "Statistische Ämter des Bundes und der Länder, GV-ISys Jahresausgabe",
+    "observation": "2025-12-31",
+    "source": "https://www.destatis.de/DE/Themen/Laender-Regionen/Regionales/Gemeindeverzeichnis/Administrativ/Archiv/GVAuszugJ/31122025_Auszug_GV.xlsx?__blob=publicationFile",
+    "checked": "2026-12-02",
+    "sha256": "504e7f771b32bc97cdb1babf09ee4580945eef24bc8757847e9e0682f2ad2101",
+    "input_sha256": {
+      "GV_2025.xlsx": "5bfb8b7a5ce0dc65988ff30b28146ec2f08dd0b29756c9c8c427cbd7baa00e79"
+    },
+    "missing_cells": {}
+  }
+]
