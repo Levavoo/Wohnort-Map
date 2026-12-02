@@ -6,6 +6,7 @@ from app.schemas.recommendation import (
     RecommendationInput,
     RecommendationResponse,
 )
+from app.services.match_map import build_match_map
 from app.services.scoring import ScoringService
 
 router = APIRouter(tags=["recommendations"])
@@ -18,6 +19,14 @@ def recommendations(
 ) -> RecommendationResponse:
     service = ScoringService(session)
     return service.get_recommendations(payload, persist_session=False)
+
+
+@router.post("/recommendations/map")
+def recommendation_map(
+    payload: RecommendationInput,
+    session: Session = Depends(get_session),
+) -> dict:
+    return build_match_map(session, payload)
 
 
 @router.get(

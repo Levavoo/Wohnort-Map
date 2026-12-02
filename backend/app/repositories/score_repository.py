@@ -174,7 +174,7 @@ class ScoreRepository:
             for category, minimum in min_scores.items():
                 if minimum is None:
                     continue
-                statement = statement.where(score_columns[category] >= minimum)
+                statement = statement.where(coverage_columns[category] > 0, score_columns[category] >= minimum)
         if coverage_min is not None:
             normalized_coverage_min = coverage_min / 100
             coverage_expression = (

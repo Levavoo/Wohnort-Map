@@ -84,6 +84,7 @@ function firstQueryValue(value: unknown): string | null {
 }
 
 function clampWeight(value: string | null, fallback: number): number {
+  if (value === null) return fallback
   const parsed = Number(value)
   if (!Number.isFinite(parsed)) {
     return fallback

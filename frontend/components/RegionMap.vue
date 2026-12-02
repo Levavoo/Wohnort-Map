@@ -1,140 +1,202 @@
 <template>
-  <ClientOnly>
-    <div class="relative">
-      <div ref="container" class="h-80 w-full rounded-xl border border-slate-200" />
-      <div
-        v-if="showLoadingOverlay"
-        class="absolute inset-0 z-10 flex items-center justify-center rounded-xl border border-slate-200 bg-white/85 backdrop-blur-sm"
-      >
-        <div class="flex items-center gap-3 rounded-lg border border-slate-200 bg-white px-4 py-3 text-sm font-medium text-slate-700 shadow-sm">
-          <span class="h-4 w-4 animate-spin rounded-full border-2 border-slate-300 border-t-blue-600" />
-          Kartendaten werden geladen
-        </div>
-      </div>
+  <section class="space-y-3 rounded-xl border bg-white p-3" aria-label="Ergebniskarte">
+    <div class="flex flex-wrap items-center gap-3">
+      <label class="font-semibold">Kartenausschnitt
+        <select v-model="state" class="ml-1 rounded border p-1 font-normal">
+          <option v-if="!preferences.state_code" value="">Deutschland</option>
+          <option v-for="s in states" :key="s.code" :value="s.code">{{ s.name }}</option>
+        </select>
+      </label>
+      <label><input v-model="showAirports" type="checkbox"> Linienflughäfen</label>
     </div>
-  </ClientOnly>
+    <p v-if="stateSummary && state" class="text-sm">{{ stateSummary }}</p>
+    <svg width="0" height="0" aria-hidden="true" class="absolute">
+      <defs><pattern id="match-map-missing" width="7" height="7" patternUnits="userSpaceOnUse">
+        <rect width="7" height="7" fill="#fffbeb"/><path d="M-1 1L1 -1 M0 7L7 0 M6 8L8 6" stroke="#92400e" stroke-width="2"/>
+      </pattern></defs>
+    </svg>
+    <div ref="container" class="isolate h-[55vh] min-h-80 w-full rounded-lg border" />
+    <p role="status" class="text-sm">{{ message }}</p>
+    <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+      <strong>{{ state ? 'Passung (Punkte)' : 'Gemeinden mit erfüllten Mindestwerten (%)' }}</strong>
+      <span v-for="band in bands" :key="band.label"><i class="swatch" :style="{ background: band.color }" /> {{ band.label }}</span>
+      <span v-if="state"><i class="swatch bg-slate-400" /> Minimum verfehlt</span>
+      <span><i class="swatch missing" /> Daten fehlen</span>
+      <span v-if="state"><i class="swatch bg-white" /> Erfüllt, Passung offen</span>
+    </div>
+    <div v-if="town" class="space-y-2 border-t pt-2 text-sm" aria-live="polite">
+      <strong>{{ town.name }}</strong> · {{ statusLabels[town.status] }}
+      <span v-if="town.score != null"> · Passung {{ town.score.toLocaleString('de-DE') }}/100</span>
+      <span v-if="town.population != null"> · {{ town.population.toLocaleString('de-DE') }} Einwohner</span>
+      <NuxtLink :to="'/region/' + town.slug" class="ml-2 text-sky-800 underline">Ortsprofil</NuxtLink>
+      <p v-for="reason in town.reasons" :key="reason">{{ reason }}</p>
+      <fieldset class="flex flex-wrap gap-3">
+        <legend class="mb-1 font-medium">Einrichtungen in {{ town.name }} (OpenStreetMap)</legend>
+        <label v-for="poi in amenities" :key="poi.key">
+          <input v-model="enabled" :value="poi.key" type="checkbox"> {{ poi.label }}
+          <span v-if="counts[poi.key] !== undefined">({{ counts[poi.key] }})</span>
+        </label>
+      </fieldset>
+    </div>
+    <p v-if="showAirports" class="text-xs text-slate-600">Linienflughäfen in Deutschland und Nachbarländern · OurAirports · Abruf 02.12.2026</p>
+    <p v-if="town && enabled.length" class="text-xs text-slate-600">Die Zahlen zeigen erfasste Standorte innerhalb der Gemeindegrenze.</p>
+    <p v-if="layerMessage" role="status" class="text-sm text-amber-800">{{ layerMessage }}</p>
+  </section>
 </template>
 
 <script setup lang="ts">
-import type { GeoJsonFeatureCollection, RecommendationItem } from '~/types/api'
-import type { Layer, LatLng } from 'leaflet'
+import type * as Leaflet from 'leaflet'
+import type { FeatureCollection } from 'geojson'
+import { germanStates } from '~/composables/useGermanStates'
+import { buildRecommendationPayload, type FinderPreferences } from '~/composables/usePreferenceQuery'
 
-const props = defineProps<{
-  items: RecommendationItem[]
-  stateBoundaries?: GeoJsonFeatureCollection | null
-  loading?: boolean
-}>()
-const router = useRouter()
-const container = ref<HTMLElement | null>(null)
-const tilesLoading = ref(true)
-let LLeaflet: typeof import('leaflet') | null = null
-let map: import('leaflet').Map | null = null
-let stateLayer: import('leaflet').GeoJSON | null = null
-let layer: import('leaflet').LayerGroup | null = null
-let markerIcon: import('leaflet').Icon | null = null
+type Status = 'matched' | 'failed' | 'unknown'
+type Town = { name: string; slug: string; ars: string; status: Status; score: number | null; population: number | null; reasons: string[]; period: string | null; criteria: { label: string; value: number | null; minimum: number }[] }
+type State = { name: string; state_code: string; matched: number; total: number; unknown: number; failed: number; status: Status; score: number | null }
+type Airport = { name: string; iata: string; lat: number; lon: number }
 
-const showLoadingOverlay = computed(() => props.loading || tilesLoading.value)
+const props = defineProps<{ preferences: FinderPreferences }>()
+const { apiFetch } = useApi()
+const { fetchAmenityPois } = useRegions()
+const state = ref(props.preferences.state_code || '')
+const states = computed(() => germanStates.filter(s => !props.preferences.state_code || s.code === props.preferences.state_code))
+const container = ref<HTMLElement>()
+const town = ref<Town | null>(null)
+const message = ref('')
+const stateSummary = ref('')
+const layerMessage = ref('')
+const showAirports = ref(false)
+const enabled = ref<string[]>([])
+const counts = ref<Record<string, number>>({})
+const bands = [
+  { min: 0, label: '0–<25', color: '#dbeafe' }, { min: 25, label: '25–<50', color: '#93c5fd' },
+  { min: 50, label: '50–<75', color: '#3b82f6' }, { min: 75, label: '75–100', color: '#1e40af' }
+]
+const amenities = [
+  { key: 'childcare', label: 'Kitas', color: '#b45309' },
+  { key: 'school', label: 'Schulen', color: '#7e22ce' },
+  { key: 'hospital', label: 'Krankenhäuser', color: '#be123c' }
+]
+const statusLabels = { matched: 'Mindestwerte erfüllt', failed: 'Minimum verfehlt', unknown: 'Daten fehlen' }
+let L: typeof Leaflet
+let map: Leaflet.Map | undefined
+let regions: Leaflet.GeoJSON | undefined
+let points: Leaflet.LayerGroup | undefined
+let airports: Airport[] | undefined
+let request = 0
+let layerRequest = 0
 
-onMounted(async () => {
-  LLeaflet = await import('leaflet')
-  if (!container.value) {
-    return
-  }
+function fill(p: Town | State) {
+  if (p.status === 'failed') return '#94a3b8'
+  if (p.status === 'unknown') return 'url(#match-map-missing)'
+  if (p.score == null) return '#ffffff'
+  return bands.reduce((current, band) => p.score! >= band.min ? band.color : current, bands[0].color)
+}
 
-  markerIcon = LLeaflet.icon({
-    iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
-    iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
-    shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
-    iconSize: [25, 41],
-    iconAnchor: [12, 41]
-  })
+function label(text: string) {
+  const node = document.createElement('span')
+  node.textContent = text
+  return node
+}
 
-  map = LLeaflet.map(container.value).setView([51.2, 10.4], 6)
-  const tileLayer = LLeaflet.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    attribution: '&copy; OpenStreetMap contributors'
-  })
-  tileLayer.on('loading', () => {
-    tilesLoading.value = true
-  })
-  tileLayer.on('load', () => {
-    tilesLoading.value = false
-  })
-  tileLayer.addTo(map)
-
-  layer = LLeaflet.layerGroup().addTo(map)
-  renderStateBoundaries()
-  renderMarkers()
-})
-
-function renderStateBoundaries() {
-  if (!LLeaflet || !map) {
-    return
-  }
-
-  stateLayer?.remove()
-  stateLayer = null
-
-  const featureCollection = props.stateBoundaries
-  if (!featureCollection?.features?.length) {
-    return
-  }
-
-  stateLayer = LLeaflet.geoJSON(featureCollection as never, {
-    style: {
-      color: '#2563eb',
-      weight: 2,
-      fillColor: '#93c5fd',
-      fillOpacity: 0.08
-    },
-    onEachFeature(feature: GeoJSON.Feature, itemLayer: Layer) {
-      const properties = (feature.properties || {}) as Record<string, unknown>
-      const stateName = typeof properties.state_name === 'string' ? properties.state_name : 'Bundesland'
-      itemLayer.bindPopup(stateName)
+async function drawRegions() {
+  if (!map) return
+  const ticket = ++request
+  const scope = state.value
+  town.value = null
+  stateSummary.value = ''
+  regions?.remove()
+  message.value = 'Kartendaten werden geladen …'
+  try {
+    const data = await apiFetch<FeatureCollection>('/recommendations/map', {
+      method: 'POST', body: { ...buildRecommendationPayload(props.preferences), state_code: scope || null }
+    })
+    if (!map || ticket !== request) return
+    const style = (p: Town | State) => ({ color: '#475569', weight: 1, fillColor: fill(p), fillOpacity: 0.8 })
+    regions = L.geoJSON(data, {
+      style: feature => style(feature!.properties as Town | State),
+      pointToLayer: (f, xy) => L.circleMarker(xy, { ...style(f.properties as Town), radius: 5 }),
+      onEachFeature(f, layer) {
+        const p = f.properties as State | Town
+        const title = 'state_code' in p
+          ? `${p.name}: ${p.matched}/${p.total} erfüllt · ${p.unknown} offen`
+          : `${p.name} · ${statusLabels[p.status]}`
+        layer.bindTooltip(label(title))
+        layer.on('click', () => {
+          if ('state_code' in p) state.value = p.state_code
+          else town.value = p
+        })
+      }
+    }).addTo(map)
+    const bounds = regions.getBounds()
+    if (bounds.isValid()) map.fitBounds(bounds, { padding: [6, 6], maxZoom: 12 })
+    if (scope) {
+      const byStatus = { matched: 0, failed: 0, unknown: 0 }
+      for (const f of data.features) byStatus[(f.properties as Town).status]++
+      stateSummary.value = `${byStatus.matched} von ${data.features.length} Gemeinden erfüllen die Mindestwerte · ${byStatus.failed} verfehlt · ${byStatus.unknown} offen`
     }
-  }).addTo(map)
+    const unmapped = data.features.filter(f => !f.geometry).length
+    message.value = !bounds.isValid() ? 'Keine Kartengeometrien verfügbar.' : scope
+      ? 'Gemeinde auswählen, um Werte und Einrichtungen zu sehen.' : 'Bundesland auswählen, um die Gemeinden zu vergleichen.'
+    if (unmapped) message.value += ` ${unmapped} Gemeinden ohne Kartenposition.`
+  } catch {
+    if (ticket === request) message.value = 'Kartendaten konnten nicht geladen werden.'
+  }
 }
 
-function renderMarkers() {
-  if (!LLeaflet || !map || !layer || !markerIcon) {
-    return
+async function drawPoints() {
+  if (!points) return
+  const ticket = ++layerRequest
+  points.clearLayers()
+  counts.value = {}
+  layerMessage.value = ''
+  const selected = town.value
+  const errors: string[] = []
+  function marker(lat: number, lon: number, title: string, color: string) {
+    L.circleMarker([lat, lon], { pane: 'markerPane', radius: 5, color: '#fff', weight: 1, fillColor: color, fillOpacity: 1 })
+      .bindTooltip(label(title)).addTo(points!)
   }
-  layer.clearLayers()
-
-  const points = props.items.filter((item) => item.centroid_lat != null && item.centroid_lon != null)
-  points.forEach((item) => {
-    const marker = LLeaflet!.marker([item.centroid_lat as number, item.centroid_lon as number], { icon: markerIcon! })
-    marker.bindPopup(`${item.name} (Passung zum Suchprofil ${item.score_profile.toFixed(1)})`)
-    marker.on('click', () => router.push(`/region/${item.slug || item.ars}`))
-    marker.addTo(layer as import('leaflet').LayerGroup)
+  const tasks = amenities.filter(a => selected && enabled.value.includes(a.key)).map(async a => {
+    try {
+      const data = await fetchAmenityPois(selected!.ars, a.key)
+      if (ticket !== layerRequest) return
+      counts.value[a.key] = data.features.length
+      for (const f of data.features) {
+        const xy = f.geometry.coordinates
+        if (Array.isArray(xy) && f.geometry.type === 'Point') marker(xy[1], xy[0], String(f.properties.name || a.label), a.color)
+      }
+    } catch { errors.push(a.label) }
   })
-
-  if (points.length > 0) {
-    const bounds = LLeaflet.latLngBounds(
-      points.map((item) => [item.centroid_lat as number, item.centroid_lon as number])
-    )
-    map.fitBounds(bounds.pad(0.2))
-  } else if (stateLayer) {
-    map.fitBounds(stateLayer.getBounds().pad(0.08))
-  }
+  if (showAirports.value) tasks.push((async () => {
+    try {
+      airports ??= await $fetch<Airport[]>('/scheduled-airports.json')
+      if (ticket === layerRequest) for (const a of airports) marker(a.lat, a.lon, `Linienflughafen · ${a.name} ${a.iata}`, '#0f172a')
+    } catch { errors.push('Linienflughäfen') }
+  })())
+  await Promise.all(tasks)
+  if (ticket === layerRequest && errors.length) layerMessage.value = 'Laden fehlgeschlagen: ' + errors.join(', ')
 }
 
-watch(
-  () => props.items,
-  () => renderMarkers(),
-  { deep: true }
-)
-
-watch(
-  () => props.stateBoundaries,
-  () => {
-    renderStateBoundaries()
-    renderMarkers()
-  },
-  { deep: true }
-)
-
+watch(() => props.preferences.state_code, code => { state.value = code || '' })
+watch([state, () => props.preferences], drawRegions)
+watch([town, enabled, showAirports], drawPoints, { deep: true })
+onMounted(async () => {
+  L = await import('leaflet')
+  if (!container.value) return
+  map = L.map(container.value).setView([51.2, 10.4], 6)
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; OpenStreetMap contributors' }).addTo(map)
+  points = L.layerGroup().addTo(map)
+  await Promise.all([drawRegions(), drawPoints()])
+})
 onBeforeUnmount(() => {
+  request++
+  layerRequest++
   map?.remove()
-  map = null
+  map = undefined
 })
 </script>
+
+<style scoped>
+.swatch { display: inline-block; width: 1em; height: 1em; vertical-align: middle; border: 1px solid #64748b; }
+.missing { background: repeating-linear-gradient(135deg,#fffbeb 0 3px,#92400e 3px 4px); }
+</style>

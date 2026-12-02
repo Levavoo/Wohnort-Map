@@ -43,18 +43,9 @@
       </div>
     </details>
 
-    <details class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm md:hidden">
-      <summary class="cursor-pointer text-sm font-semibold text-slate-900">
-        Karte einblenden
-      </summary>
-      <div class="mt-4">
-        <RegionMap :items="data?.response.items || []" :state-boundaries="data?.stateBoundaries || null" :loading="pending" />
-      </div>
-    </details>
-
-    <div class="hidden md:block">
-      <RegionMap :items="data?.response.items || []" :state-boundaries="data?.stateBoundaries || null" :loading="pending" />
-    </div>
+    <ClientOnly>
+      <RegionMap :preferences="currentPreferences" />
+    </ClientOnly>
 
     <div v-if="pending" class="rounded-xl border border-slate-200 bg-white p-6 text-slate-500 shadow-sm">Lade Empfehlungen...</div>
     <div v-else-if="error" class="rounded-xl border border-rose-200 bg-rose-50 p-6 text-rose-700 shadow-sm">{{ error.message }}</div>
@@ -91,14 +82,13 @@ import {
 } from '~/composables/usePreferenceQuery'
 import { getGermanStateName } from '~/composables/useGermanStates'
 import { usePreferencesStore } from '~/stores/preferences'
-import type { GeoJsonFeatureCollection, RecommendationResponse } from '~/types/api'
+import type { RecommendationResponse } from '~/types/api'
 
 const { siteName, absoluteUrl } = useSiteSeo()
 const store = usePreferencesStore()
 const route = useRoute()
 const router = useRouter()
 const { fetchRecommendations } = useRecommendations()
-const { fetchStateBoundaries } = useRegions()
 
 const title = 'Ranking'
 const description = 'Ergebnisse und Kartenansicht der berechneten Wohnort-Empfehlungen.'
@@ -132,22 +122,10 @@ watchEffect(() => {
   store.$patch(currentPreferences.value)
 })
 
-const { data, pending, error } = await useAsyncData<{
-  response: RecommendationResponse
-  stateBoundaries: GeoJsonFeatureCollection | null
-}>(
+const { data, pending, error } = await useAsyncData(
   'results',
-  async () => {
-    const preferences = currentPreferences.value
-    const [response, stateBoundaries] = await Promise.all([
-      fetchRecommendations(buildRecommendationPayload(preferences)),
-      fetchStateBoundaries(preferences.state_code)
-    ])
-    return { response, stateBoundaries }
-  },
-  {
-    watch: [() => route.fullPath]
-  }
+  async () => ({ response: await fetchRecommendations(buildRecommendationPayload(currentPreferences.value)) }),
+  { watch: [() => route.fullPath] }
 )
 
 async function onFiltersChange(value: typeof currentPreferences.value) {
