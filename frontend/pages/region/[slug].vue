@@ -26,7 +26,18 @@
       </div>
     </div>
 
-    <div class="grid gap-3 md:grid-cols-2">
+    <nav aria-label="Themen im Ortsprofil" class="flex flex-wrap gap-2">
+      <a href="#bevoelkerung" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Bevölkerung</a>
+      <a href="#klima" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Klima</a>
+      <a href="#flaechen" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Flächen</a>
+      <a href="#luft" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Luft</a>
+      <a href="#alltag" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Alltagsnähe</a>
+      <a href="#unfaelle" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Verkehrsunfälle</a>
+      <a href="#karte" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Karte</a>
+      <a href="#datenstand" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Datenstand</a>
+    </nav>
+
+    <div class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
       <ScoreBar label="Gesamt" :value="detail.scores.total || 0" card-class="border-slate-300 bg-slate-100"
         badge-class="bg-slate-800 text-white" bar-class="bg-slate-800" />
       <ScoreBar label="Klima" :value="detail.scores.climate || 0" card-class="border-amber-200 bg-amber-50/70"
@@ -45,7 +56,7 @@
         badge-class="bg-indigo-100 text-indigo-800" bar-class="bg-indigo-600" />
     </div>
 
-    <div class="rounded-xl border border-violet-200 bg-violet-50/60 p-6">
+    <div id="bevoelkerung" class="scroll-mt-24 rounded-xl border border-violet-200 bg-violet-50/60 p-6">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 class="text-lg font-semibold">Demografie gesamt</h2>
@@ -66,7 +77,7 @@
       </p>
     </div>
 
-    <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-6">
+    <div id="klima" class="scroll-mt-24 rounded-xl border border-amber-200 bg-amber-50/60 p-6">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 class="text-lg font-semibold">Klima gesamt</h2>
@@ -111,7 +122,7 @@
       </p>
     </div>
 
-    <div class="rounded-xl border border-orange-200 bg-orange-50/70 p-6">
+    <div id="flaechen" class="scroll-mt-24 rounded-xl border border-orange-200 bg-orange-50/70 p-6">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 class="text-lg font-semibold">Flächenstatistik</h2>
@@ -135,7 +146,7 @@
       </p>
     </div>
 
-    <div class="rounded-xl border border-sky-200 bg-sky-50/60 p-6">
+    <div id="luft" class="scroll-mt-24 rounded-xl border border-sky-200 bg-sky-50/60 p-6">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 class="text-lg font-semibold">Luftdaten-Stationen</h2>
@@ -209,7 +220,7 @@
       </p>
     </div>
 
-    <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-6">
+    <div id="alltag" class="scroll-mt-24 rounded-xl border border-emerald-200 bg-emerald-50/60 p-6">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 class="text-lg font-semibold">OSM-Alltagsnähe</h2>
@@ -242,7 +253,7 @@
       </p>
     </div>
 
-    <div class="rounded-xl border border-rose-200 bg-rose-50/60 p-6">
+    <div id="unfaelle" class="scroll-mt-24 rounded-xl border border-rose-200 bg-rose-50/60 p-6">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 class="text-lg font-semibold">Verkehrsunfälle</h2>
@@ -276,7 +287,7 @@
       </p>
     </div>
 
-    <div class="rounded-xl border border-sky-200 bg-white p-6">
+    <div id="karte" class="scroll-mt-24 rounded-xl border border-sky-200 bg-white p-6">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
         <div>
           <h2 class="text-lg font-semibold">Gemeindegrenze</h2>
@@ -359,7 +370,7 @@
       </ul>
     </div>
 
-    <div class="rounded-xl border border-slate-200 bg-white p-6">
+    <div id="datenstand" class="scroll-mt-24 rounded-xl border border-slate-200 bg-white p-6">
       <div class="flex flex-wrap items-end justify-between gap-3">
         <div>
           <h2 class="text-lg font-semibold">Datenbasis und Aktualität</h2>

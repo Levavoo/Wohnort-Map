@@ -1,23 +1,19 @@
 <template>
   <section class="mx-auto max-w-7xl space-y-6">
-    <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
-      <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Finder</p>
-      <h1 class="mt-2 text-2xl font-bold text-slate-950 sm:text-3xl">Suchprofil für deinen Wohnort einstellen</h1>
-      <p class="mt-2 max-w-3xl text-sm leading-6 text-slate-600">
-        Wähle ein Profil, passe Gewichte an und begrenze die Treffermenge mit harten Filtern.
-        Links siehst du sofort, welche Kriterien dein Ranking gerade prägen.
-      </p>
-    </div>
+    <header>
+      <h1 class="text-2xl font-bold text-slate-950">Wohnort-Finder</h1>
+      <p class="mt-1 text-sm text-slate-600">Gewichte bestimmen die Reihenfolge. Filter grenzen die Auswahl ein.</p>
+    </header>
 
-    <div class="grid gap-6 xl:grid-cols-[minmax(0,1.25fr)_minmax(22rem,0.85fr)] xl:items-start">
-      <div class="order-first space-y-4 xl:order-last xl:sticky xl:top-28">
+    <div class="grid gap-4 lg:grid-cols-2 lg:items-start">
+      <div class="space-y-4">
         <PreferenceForm v-model="form" @submit="submit" />
         <FinderFilterPanel v-model="form" title="Filter setzen" />
       </div>
 
-      <div class="space-y-6">
+      <div class="space-y-3">
         <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-          <div class="border-b border-slate-100 p-5 sm:p-6" :class="activePresetPanelClass">
+          <div class="border-b border-slate-100 p-4" :class="activePresetPanelClass">
             <div class="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Aktuelles Suchprofil</p>
@@ -30,7 +26,7 @@
             </div>
           </div>
 
-          <div class="p-5 sm:p-6">
+          <div class="p-4">
             <div class="space-y-4">
               <div>
                 <h3 class="text-sm font-semibold text-slate-900">Stärkste Treiber</h3>
@@ -64,8 +60,18 @@
           </div>
         </div>
 
-        <div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-          <h2 class="text-lg font-semibold">Worauf du beim Ranking achten solltest</h2>
+          <div class="rounded-xl border border-slate-200 bg-slate-50 p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Aktuell am stärksten gewichtet</p>
+            <p class="mt-2 text-sm text-slate-800">
+              {{ rankingFocusText }}
+            </p>
+            <p class="mt-3 text-xs text-slate-600">
+              Filter: {{ currentFilterText }}
+            </p>
+          </div>
+
+        <details class="rounded-xl border border-slate-200 bg-white p-4">
+          <summary class="cursor-pointer font-semibold">Wie lese ich das Ranking?</summary>
           <div class="mt-3 space-y-3 text-sm text-slate-700">
             <p>
               Der Finder berechnet keinen neutralen Amtsscore, sondern eine personalisierte
@@ -84,18 +90,9 @@
             </p>
           </div>
 
-          <div class="mt-5 rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Aktuell am stärksten gewichtet</p>
-            <p class="mt-2 text-sm text-slate-800">
-              {{ rankingFocusText }}
-            </p>
-            <p class="mt-3 text-xs text-slate-600">
-              Filter: {{ currentFilterText }}
-            </p>
-          </div>
-        </div>
+        </details>
 
-        <details open class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+        <details class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
           <summary class="cursor-pointer text-lg font-semibold text-slate-900">Berechnung und Datenbasis anzeigen</summary>
           <div class="mt-4 space-y-5">
             <div class="rounded bg-slate-50 p-3 text-xs text-slate-700">
