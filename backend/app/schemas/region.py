@@ -115,7 +115,36 @@ class ScoreQualitySummary(BaseModel):
     oepnv: CategoryQualitySummary = Field(default_factory=CategoryQualitySummary)
 
 
+class CrimeRow(BaseModel):
+    year: int
+    district: str
+    offense_code: str
+    offense: str
+    recorded_cases: int
+    rate_per_100k: float
+
+
+class IncomeRow(BaseModel):
+    year: int
+    district: str
+    disposable_income_eur_per_resident: int
+
+
+class LabourRow(BaseModel):
+    month: str
+    district: str
+    rate_pct: float
+
+
+class SettlementContext(BaseModel):
+    residents: int | None
+    crime: list[CrimeRow]
+    income: IncomeRow | None
+    unemployment: LabourRow | None
+
+
 class RegionDetailResponse(BaseModel):
+    settlement: SettlementContext | None = None
     region: RegionBase
     scores: dict[str, float]
     coverage: ScoreCoverage

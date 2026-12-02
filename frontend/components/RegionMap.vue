@@ -27,7 +27,7 @@
     <div v-if="town" class="space-y-2 border-t pt-2 text-sm" aria-live="polite">
       <strong>{{ town.name }}</strong> · {{ statusLabels[town.status] }}
       <span v-if="town.score != null"> · Passung {{ town.score.toLocaleString('de-DE') }}/100</span>
-      <span v-if="town.population != null"> · {{ town.population.toLocaleString('de-DE') }} Einwohner</span>
+      <span v-if="town.population != null"> · {{ town.population.toLocaleString('de-DE') }} Einwohner (31.12.2025)</span>
       <NuxtLink :to="'/region/' + town.slug" class="ml-2 text-sky-800 underline">Ortsprofil</NuxtLink>
       <p v-for="reason in town.reasons" :key="reason">{{ reason }}</p>
       <fieldset class="flex flex-wrap gap-3">

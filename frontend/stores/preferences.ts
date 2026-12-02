@@ -21,6 +21,8 @@ export const usePreferencesStore = defineStore('preferences', {
       | 'min_amenities_score'
       | 'min_landuse_score'
       | 'min_oepnv_score'
+      | 'population_min'
+      | 'population_max'
       | 'coverage_min'
     >>) {
       this.$patch(value)

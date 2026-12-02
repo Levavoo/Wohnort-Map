@@ -31,6 +31,18 @@
           />
         </div>
 
+        <fieldset class="rounded-xl border p-3">
+          <legend class="px-1 text-sm font-semibold">Einwohnerzahl · 31.12.2025</legend>
+          <div class="grid grid-cols-2 gap-3">
+            <label v-for="field in populationFields" :key="field.key" class="text-sm">{{ field.label }}
+              <input type="number" step="1" :min="field.key === 'population_max' ? modelValue.population_min ?? 0 : 0"
+                :max="field.key === 'population_min' ? modelValue.population_max ?? undefined : undefined"
+                :value="modelValue[field.key] ?? ''" placeholder="Offen" class="mt-1 w-full rounded border p-2"
+                @change="setPopulation(field.key, $event)">
+            </label>
+          </div>
+        </fieldset>
+
         <label class="block rounded-xl border border-slate-200 bg-white p-3">
           <span class="text-sm font-semibold text-slate-900">Datenabdeckung</span>
           <span class="mt-1 block text-xs leading-5 text-slate-500">
@@ -117,9 +129,25 @@ function updateNumber(key: MinScoreKey | 'coverage_min', event: Event) {
   })
 }
 
+const populationFields = [
+  { key: 'population_min', label: 'Mindestens' },
+  { key: 'population_max', label: 'Höchstens' }
+] as const
+
+function setPopulation(key: 'population_min' | 'population_max', event: Event) {
+  const input = event.target as HTMLInputElement
+  if (!input.reportValidity()) {
+    input.value = String(props.modelValue[key] ?? '')
+    return
+  }
+  update({ [key]: input.value === '' ? null : input.valueAsNumber })
+}
+
 function resetFilters() {
   update({
     state_code: null,
+    population_min: null,
+    population_max: null,
     min_climate_score: null,
     min_air_score: null,
     min_safety_score: null,

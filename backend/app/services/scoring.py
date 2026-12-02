@@ -14,6 +14,7 @@ from app.schemas.recommendation import (
     RecommendationResponse,
 )
 from app.services.explanations import build_reason
+from app.services.regional_context import eligible_municipalities
 
 CATEGORY_LABELS = {
     "climate": "Klima",
@@ -658,6 +659,8 @@ class ScoringService:
             rows = self.repository.list_ranked_snapshots_by_preferences(
                 weights=weights,
                 state_code=preferences.state_code,
+                eligible_ars=eligible_municipalities(preferences.population_min, preferences.population_max)
+                if preferences.population_min is not None or preferences.population_max is not None else None,
                 min_scores={
                     "climate": preferences.min_climate_score,
                     "air": preferences.min_air_score,

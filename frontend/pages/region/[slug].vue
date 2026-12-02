@@ -28,6 +28,7 @@
 
     <nav aria-label="Themen im Ortsprofil" class="flex flex-wrap gap-2">
       <a href="#bevoelkerung" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Bevölkerung</a>
+      <a v-if="detail.settlement" href="#kreisdaten" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Kriminalität &amp; Wirtschaft</a>
       <a href="#klima" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Klima</a>
       <a href="#flaechen" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Flächen</a>
       <a href="#luft" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Luft</a>
@@ -76,6 +77,8 @@
         Für diese Gemeinde sind aktuell keine zusammengefassten Demografie-Daten verfügbar.
       </p>
     </div>
+
+    <DistrictInsights v-if="detail.settlement" :data="detail.settlement" />
 
     <div id="klima" class="scroll-mt-24 rounded-xl border border-amber-200 bg-amber-50/60 p-6">
       <div class="mb-4 flex flex-wrap items-end justify-between gap-2">
@@ -868,7 +871,7 @@ const demographicStats = computed(() => {
   }
 
   const items: Array<{ label: string; value: string; note?: string }> = []
-  const population = detail.value.region.population ?? indicatorByKey('population_total_destatis')?.raw_value ?? null
+  const population = detail.value.settlement?.residents ?? detail.value.region.population ?? indicatorByKey('population_total_destatis')?.raw_value ?? null
   const areaKm2 = detail.value.region.area_km2
   const femaleShare = indicatorByKey('female_share_destatis')
   const youthShare = indicatorByKey('youth_share_destatis')
@@ -878,7 +881,7 @@ const demographicStats = computed(() => {
     items.push({
       label: 'Einwohner gesamt',
       value: formatCount(population),
-      note: detail.value.region.population !== null ? 'laut Gemeindedatensatz' : 'laut Destatis-Indikator'
+      note: detail.value.settlement?.residents != null ? 'GV-ISys · 31.12.2025' : detail.value.region.population !== null ? 'laut Gemeindedatensatz' : 'laut Destatis-Indikator'
     })
   }
   if (areaKm2 !== null) {

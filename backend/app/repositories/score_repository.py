@@ -94,6 +94,7 @@ class ScoreRepository:
         *,
         weights: dict[str, int],
         state_code: str | None = None,
+        eligible_ars: list[str] | None = None,
         min_scores: dict[str, float | None] | None = None,
         coverage_min: float | None = None,
         urbanity_boost: bool = False,
@@ -170,6 +171,8 @@ class ScoreRepository:
         )
         if state_code:
             statement = statement.where(Region.state_code == state_code)
+        if eligible_ars is not None:
+            statement = statement.where(Region.level == "gemeinde", Region.ars.in_(eligible_ars))
         if min_scores:
             for category, minimum in min_scores.items():
                 if minimum is None:

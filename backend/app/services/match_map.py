@@ -9,18 +9,25 @@ from app.models.region import Region
 from app.models.score import RegionScoreSnapshot
 from app.repositories.region_repository import RegionRepository
 from app.schemas.recommendation import RecommendationInput
+from app.services.regional_context import population_in_range, population_key, population_register
 from app.services.scoring import CATEGORY_LABELS, ScoringService
 
 
 def assess(
-    snapshot: RegionScoreSnapshot | None, preferences: RecommendationInput, population: int | None
+    snapshot: RegionScoreSnapshot | None, preferences: RecommendationInput, population: int | None,
+    registered_population: int | None = None,
 ) -> tuple[str, float | None, list[str]]:
-    if snapshot is None:
-        return "unknown", None, ["Kein Bewertungsdatensatz vorhanden."]
-    scores = {}
-    coverage = {}
     failed = []
     missing = []
+    if preferences.population_min is not None or preferences.population_max is not None:
+        if registered_population is None:
+            missing.append("Einwohnerzahl am 31.12.2025 fehlt.")
+        elif not population_in_range(registered_population, preferences.population_min, preferences.population_max):
+            failed.append(f"Einwohnerzahl {registered_population} außerhalb der gewählten Grenzen.")
+    if snapshot is None:
+        return "failed" if failed else "unknown", None, failed + missing + ["Kein Bewertungsdatensatz vorhanden."]
+    scores = {}
+    coverage = {}
     for key, label in CATEGORY_LABELS.items():
         scores[key] = getattr(snapshot, f"score_{key}")
         coverage[key] = getattr(snapshot, f"coverage_{key}")
@@ -62,7 +69,8 @@ def build_match_map(session: Session, preferences: RecommendationInput) -> dict:
     counts = defaultdict(Counter)
     features = []
     for region, snapshot in session.exec(statement):
-        status, score, reasons = assess(snapshot, preferences, region.population)
+        registered = population_register().get(population_key(region.ars))
+        status, score, reasons = assess(snapshot, preferences, region.population, registered)
         counts[region.state_code][status] += 1
         if state:
             geometry = geometries.get(region.ars)
@@ -70,7 +78,7 @@ def build_match_map(session: Session, preferences: RecommendationInput) -> dict:
                 geometry = {"type": "Point", "coordinates": [region.centroid_lon, region.centroid_lat]}
             features.append({"type": "Feature", "geometry": geometry, "properties": {
                 "name": region.name, "ars": region.ars, "slug": region.slug or region.ars,
-                "status": status, "score": score, "reasons": reasons, "population": region.population,
+                "status": status, "score": score, "reasons": reasons, "population": registered,
                 "period": snapshot.period if snapshot else None,
                 "criteria": [
                     {"label": label, "value": getattr(snapshot, f"score_{key}")

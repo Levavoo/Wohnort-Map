@@ -16,6 +16,7 @@ from app.schemas.region import (
     ScoreFreshness,
     ScoreQualitySummary,
 )
+from app.services.regional_context import settlement_context
 from app.services.scoring import ScoringService
 
 AIR_INDICATOR_LABELS = {
@@ -176,6 +177,7 @@ class RegionService:
 
         return RegionDetailResponse(
             region=RegionBase.model_validate(region),
+            settlement=settlement_context(region.ars) if region.level == "gemeinde" else None,
             scores=scores,
             coverage=ScoreCoverage(**coverage),
             freshness=ScoreFreshness(**freshness),

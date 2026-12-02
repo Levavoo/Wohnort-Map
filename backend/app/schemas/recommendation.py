@@ -1,6 +1,6 @@
 from typing import Literal
 
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 
 class RecommendationInput(BaseModel):
@@ -21,6 +21,15 @@ class RecommendationInput(BaseModel):
     min_landuse_score: float | None = Field(default=None, ge=0, le=100)
     min_oepnv_score: float | None = Field(default=None, ge=0, le=100)
     coverage_min: float | None = Field(default=None, ge=0, le=100)
+
+    population_min: int | None = Field(default=None, ge=0)
+    population_max: int | None = Field(default=None, ge=0)
+
+    @model_validator(mode="after")
+    def validate_population_range(self):
+        if self.population_min is not None and self.population_max is not None and self.population_min > self.population_max:
+            raise ValueError("Einwohner-Minimum liegt über dem Maximum.")
+        return self
 
     @field_validator("state_code", mode="before")
     @classmethod

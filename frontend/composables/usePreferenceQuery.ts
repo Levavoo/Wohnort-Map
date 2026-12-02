@@ -67,6 +67,8 @@ export const DEFAULT_PREFERENCES: RecommendationInput = {
   min_amenities_score: null,
   min_landuse_score: null,
   min_oepnv_score: null,
+  population_min: null,
+  population_max: null,
   coverage_min: null
 }
 
@@ -143,6 +145,11 @@ export function parsePreferenceQuery(
     parsed[key] = clampNullableScore(firstQueryValue(query[QUERY_KEY_BY_FILTER[key]]))
   }
 
+  for (const key of ['population_min', 'population_max'] as const) {
+    const raw = firstQueryValue(query[key])
+    const value = Number(raw)
+    parsed[key] = raw && /^\d+$/.test(raw) && Number.isSafeInteger(value) ? value : null
+  }
   parsed.coverage_min = clampNullableScore(firstQueryValue(query.coverage))
   const rawStateCode = firstQueryValue(query.state)
   parsed.state_code = rawStateCode && rawStateCode.trim() ? rawStateCode.trim() : null
@@ -166,6 +173,10 @@ export function buildPreferenceQuery(input: FinderPreferences | RecommendationIn
     if (value !== null) {
       query[QUERY_KEY_BY_FILTER[key]] = String(value)
     }
+  }
+
+  for (const key of ['population_min', 'population_max'] as const) {
+    if (input[key] != null) query[key] = String(input[key])
   }
 
   if (input.coverage_min !== null) {
@@ -197,12 +208,16 @@ export function buildRecommendationPayload(input: FinderPreferences | Recommenda
     min_amenities_score: input.min_amenities_score,
     min_landuse_score: input.min_landuse_score,
     min_oepnv_score: input.min_oepnv_score,
+    population_min: input.population_min,
+    population_max: input.population_max,
     coverage_min: input.coverage_min
   }
 }
 
 export function activeFilterTags(input: FinderPreferences | RecommendationInput, stateName: string): string[] {
   const tags: string[] = []
+  if (input.population_min != null) tags.push(`Ab ${input.population_min.toLocaleString('de-DE')} Einwohner`)
+  if (input.population_max != null) tags.push(`Bis ${input.population_max.toLocaleString('de-DE')} Einwohner`)
 
   if (input.state_code) {
     tags.push(`Bundesland: ${stateName}`)

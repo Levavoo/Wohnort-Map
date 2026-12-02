@@ -36,6 +36,8 @@ export interface RecommendationInput {
   min_amenities_score: number | null
   min_landuse_score: number | null
   min_oepnv_score: number | null
+  population_min: number | null
+  population_max: number | null
   coverage_min: number | null
 }
 
@@ -185,7 +187,15 @@ export interface GeoJsonFeatureCollection {
   }>
 }
 
+export interface SettlementContext {
+  residents: number | null
+  income: { year: number; district: string; disposable_income_eur_per_resident: number } | null
+  unemployment: { month: string; district: string; rate_pct: number } | null
+  crime: { year: number; district: string; offense_code: string; offense: string; recorded_cases: number; rate_per_100k: number }[]
+}
+
 export interface RegionDetailResponse {
+  settlement?: SettlementContext | null
   region: Region
   scores: Record<string, number>
   coverage: ScoreCoverage
