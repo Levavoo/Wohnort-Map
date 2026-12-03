@@ -7,6 +7,7 @@
           <option v-for="s in states" :key="s.code" :value="s.code">{{ s.name }}</option>
         </select>
       </label>
+      <label><input v-model="showUniversities" type="checkbox"> Hochschulen</label>
       <label><input v-model="showAirports" type="checkbox"> Linienflughäfen</label>
     </div>
     <p v-if="stateSummary && state" class="text-sm">{{ stateSummary }}</p>
@@ -16,6 +17,8 @@
       </pattern></defs>
     </svg>
     <div ref="container" class="isolate h-[55vh] min-h-80 w-full rounded-lg border" />
+    <p v-if="showUniversities" class="text-xs text-teal-800">Türkis · Hochschulorte (GeoNames, CC BY), nach Fach, Art und Rang gefiltert. Punkt für Details auswählen. Die Entfernung begrenzt die Wohnorte.</p>
+    <UniversityList v-if="showUniversities && selectedSites.length && directory" :sites="selectedSites" :ranks="directory.ranks" />
     <p role="status" class="text-sm">{{ message }}</p>
     <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
       <strong>{{ state ? 'Passung (Punkte)' : 'Gemeinden mit erfüllten Mindestwerten (%)' }}</strong>
@@ -45,6 +48,7 @@
 </template>
 
 <script setup lang="ts">
+import type { Directory, Site } from '~/utils/universities'
 import type * as Leaflet from 'leaflet'
 import type { FeatureCollection } from 'geojson'
 import { germanStates } from '~/composables/useGermanStates'
@@ -65,6 +69,9 @@ const town = ref<Town | null>(null)
 const message = ref('')
 const stateSummary = ref('')
 const layerMessage = ref('')
+const showUniversities = ref(false)
+const selectedSites = ref<Site[]>([])
+const directory = shallowRef<Directory>()
 const showAirports = ref(false)
 const enabled = ref<string[]>([])
 const counts = ref<Record<string, number>>({})
@@ -179,6 +186,29 @@ async function drawPoints() {
       errors.push(a.label)
     }
   }
+  selectedSites.value = []
+  if (showUniversities.value) {
+    try {
+      directory.value ??= await apiFetch<Directory>('/universities')
+      if (ticket !== layerRequest) return
+      const groups = new Map<string, Site[]>()
+      const p = props.preferences
+      for (const s of directory.value.sites) {
+        if (p.university_field && !s.fields.includes(p.university_field)) continue
+        if (p.university_kind && p.university_kind !== s.kind) continue
+        if (p.university_top && (!s.dfg || directory.value.ranks[s.dfg][0].rank > p.university_top)) continue
+        const key = s.lat + ',' + s.lon
+        if (!groups.has(key)) groups.set(key, [])
+        groups.get(key)!.push(s)
+      }
+      for (const group of groups.values()) {
+        const s = group[0]
+        L.circleMarker([s.lat, s.lon], { pane: 'markerPane', radius: 6, color: '#fff', weight: 1, fillColor: '#00796b', fillOpacity: 1, bubblingMouseEvents: false })
+          .bindTooltip(label(s.town + ' · ' + group.length + ' Hochschulmeldungen'))
+          .on('click', () => { selectedSites.value = group }).addTo(points!)
+      }
+    } catch { errors.push('Hochschulen') }
+  }
   if (showAirports.value) {
     try {
       airports ??= await $fetch<Airport[]>('/scheduled-airports.json')
@@ -190,7 +220,7 @@ async function drawPoints() {
 
 watch(() => props.preferences.state_code, code => { state.value = code || '' })
 watch([state, () => props.preferences], drawRegions)
-watch([town, enabled, showAirports], drawPoints, { deep: true })
+watch([town, enabled, showAirports, showUniversities, () => props.preferences], drawPoints, { deep: true })
 onMounted(async () => {
   L = await import('leaflet')
   if (!container.value) return

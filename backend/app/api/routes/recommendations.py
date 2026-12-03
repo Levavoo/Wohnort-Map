@@ -8,8 +8,14 @@ from app.schemas.recommendation import (
 )
 from app.services.match_map import build_match_map
 from app.services.scoring import ScoringService
+from app.services.universities import directory
 
 router = APIRouter(tags=["recommendations"])
+
+
+@router.get("/universities")
+def universities() -> dict:
+    return directory()
 
 
 @router.post("/recommendations", response_model=RecommendationResponse)

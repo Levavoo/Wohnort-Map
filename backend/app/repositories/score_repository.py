@@ -1,6 +1,7 @@
 from math import log
 
 from sqlalchemy import case, desc, func, literal, text
+from sqlalchemy.orm import defer
 from sqlmodel import Session, select
 
 from app.core.ars import lookup_candidates
@@ -98,7 +99,7 @@ class ScoreRepository:
         min_scores: dict[str, float | None] | None = None,
         coverage_min: float | None = None,
         urbanity_boost: bool = False,
-        limit: int = 10,
+        limit: int | None = 10,
     ) -> list[tuple[Region, RegionScoreSnapshot]]:
         score_columns = {
             "climate": RegionScoreSnapshot.score_climate,
@@ -190,6 +191,8 @@ class ScoreRepository:
                 + RegionScoreSnapshot.coverage_oepnv
             ) / 7
             statement = statement.where(coverage_expression >= normalized_coverage_min)
+        if limit is None:
+            statement = statement.where(Region.level == "gemeinde").options(defer(RegionScoreSnapshot.explanation_json))
         statement = statement.order_by(desc(profile_score), Region.id).limit(limit)
         return list(self.session.exec(statement).all())
 

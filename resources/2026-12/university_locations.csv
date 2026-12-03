@@ -1,0 +1,688 @@
+row,source_label,town,geonames,dfg,fields
+1,U Freiburg i.Br.,Freiburg,2925177,10055,Recht|Informatik|Humanmedizin
+3,U Heidelberg in Heidelberg,Heidelberg,2907911,10047,Recht|Informatik|Humanmedizin
+4,U Heidelberg in Mannheim,Mannheim,2873891,10047,Humanmedizin
+5,U Hohenheim,Stuttgart,2825297,10049,
+6,Karlsruher Institut für Technologie (KIT) - Bereich Hochschule (U),Karlsruhe,2892794,169579332,Ingenieurwesen|Informatik
+7,U Konstanz,Konstanz,2885679,10053,Recht|Informatik
+8,U Mannheim,Mannheim,2873891,10045,Recht|Wirtschaft
+9,U Stuttgart,Stuttgart,2825297,10059,Ingenieurwesen|Informatik
+10,U Tübingen,Tübingen,2820860,10051,Recht|Informatik|Humanmedizin
+11,U Ulm,Ulm,2820256,10057,Ingenieurwesen|Informatik|Humanmedizin
+12,TU München in Heilbronn,Heilbronn,2907669,10125,Informatik
+13,Zeppelin Universität Friedrichshafen (Priv. U),Friedrichshafen,2924585,981478,Wirtschaft
+14,"Freie Hochschule Stuttgart, Seminar für Waldorfpädagogik (Priv. U)",Stuttgart,2825297,,
+15,H für jüdische Studien Heidelberg (Kirchl. U),Heidelberg,2907911,10544,
+17,U Augsburg,Augsburg,2954172,10123,Recht
+18,U Bamberg,Bamberg,2952984,10119,
+20,U Bayreuth in Bayreuth,Bayreuth,2951825,10117,Recht
+21,U Bayreuth in Kulmbach,Kulmbach,2882588,10117,
+23,Kath. U Eichstätt-Ingolstadt in Eichstätt (Kirchl. U),Eichstätt,2932069,10110,
+24,Kath. U Eichstätt-Ingolstadt in Ingolstadt (Kirchl. U),Ingolstadt,2895992,10110,Wirtschaft
+26,U Erlangen-Nürnberg in Erlangen,Erlangen,2929567,10115,Recht|Ingenieurwesen|Informatik|Humanmedizin
+27,U Erlangen-Nürnberg in Nürnberg,Nürnberg,2861650,10115,
+28,Technische Universität Nürnberg,Nürnberg,2861650,,
+30,U München in München,München,2867714,10108,Tiermedizin|Recht|Informatik|Humanmedizin|Wirtschaft
+33,TU München in München,München,2867714,10125,Ingenieurwesen|Humanmedizin
+34,TU München in Weihenstephan,Freising,2925034,10125,
+35,TU München in Garching,Garching,2922582,10125,Ingenieurwesen|Informatik
+36,TU München in Straubing,Straubing,2826099,10125,
+38,U der Bundeswehr München (FB Universitätsstudiengänge),Neubiberg,2866174,10128,
+39,U der Bundeswehr München (FB Fachhochschulstudiengänge),Neubiberg,2866174,10128,
+40,H für Politik München (U),München,2867714,,
+41,U Passau,Passau,2855328,10111,Recht|Informatik
+42,U Regensburg,Regensburg,2849483,10113,Recht|Informatik
+43,U Würzburg,Würzburg,2805615,10121,Recht|Informatik|Humanmedizin
+44,Charlotte Fresenius Hochschule Wiesbaden in München (Priv. U),München,2867714,,
+46,FU Berlin,Berlin,2950159,10165,Tiermedizin|Recht|Informatik
+47,TU Berlin,Berlin,2950159,10167,Ingenieurwesen|Informatik
+48,Charite - Universitätsmedizin Berlin,Berlin,2950159,,Humanmedizin
+49,Humboldt-Universität Berlin,Berlin,2950159,10365,Recht|Informatik
+50,ESCP Europe Wirtschaftshochschule Berlin (Priv. U),Berlin,2950159,,Wirtschaft
+51,"Europ. School of Management and Technology, Berlin (Priv. U)",Berlin,2950159,,
+52,Hertie School of Governance Berlin (Priv. U),Berlin,2950159,20887065,Verwaltung
+53,International Psychoanalytic University Berlin (Priv. U),Berlin,2950159,,
+54,Psychologische Hochschule Berlin (Priv. U),Berlin,2950159,,
+55,"Bard College Berlin, A Liberal Arts University (Priv. U)",Berlin,2950159,,
+56,German International University Berlin (Priv. U),Berlin,2950159,,
+59,Brandenburgische TU Cottbus-Senftenberg in Cottbus,Cottbus,2939811,10344,Ingenieurwesen|Informatik
+60,Brandenburgische TU Cottbus-Senftenberg in Senftenberg,Senftenberg,2833073,10344,
+61,Europa-U Viadrina Frankfurt (Oder),Frankfurt (Oder),2925535,10514,Recht
+62,U Potsdam,Potsdam,2852458,10427,Recht|Informatik
+63,Medizinische Hochschule Brandenburg in Neuruppin (Priv. U),Neuruppin,2864276,316438779,
+64,Filmuniversität Babelsberg,Potsdam,2852458,10373,
+65,HMU Health and Medical University Potsdam in Potsdam (Priv. U),Potsdam,2852458,,
+66,"German University of Digital Science (GUDS), Potsdam (Priv. U)",Potsdam,2852458,,
+68,U Bremen,Bremen,2944388,10182,Recht|Ingenieurwesen|Informatik
+69,Constructor University Bremen gGmbH (Priv. U),Bremen,2944388,10795,
+71,U Hamburg,Hamburg,2911298,10192,Recht|Informatik|Wirtschaft
+72,Technische Universität Hamburg,Hamburg,2911298,10194,Ingenieurwesen|Informatik
+73,HafenCity Universität Hamburg,Hamburg,2911298,28402979,
+74,Helmut-Schmidt-Universität Hamburg,Hamburg,2911298,10196,
+75,Bucerius Law School Hamburg (Priv. U),Hamburg,2911298,,Recht
+76,KLU Kühne Logistics University (Priv. U),Hamburg,2911298,,Wirtschaft
+77,Charlotte Fresenius Hochschule Wiesbaden in Hamburg (Priv. U),Hamburg,2911298,,
+79,TU Darmstadt,Darmstadt,2938913,10210,Ingenieurwesen|Informatik
+80,U Frankfurt a.M.,Frankfurt am Main,2925533,10206,Recht|Informatik|Humanmedizin|Wirtschaft
+81,U Gießen,Gießen,2920512,10208,Tiermedizin|Recht|Informatik|Humanmedizin
+83,U Kassel in Kassel (ohne Kunsthochschule),Kassel,2892518,10202,Informatik
+84,U Kassel in Kassel (Kunsthochschule),Kassel,2892518,10202,
+85,U Kassel in Witzenhausen,Witzenhausen,2807184,10202,
+86,U Marburg,Marburg,2873759,10204,Recht|Informatik|Humanmedizin
+87,Frankfurt School of Finance & Management-HfB (Priv. U),Frankfurt am Main,2925533,,Wirtschaft
+88,EBS U für Wirtschaft und Recht (Priv. U),Oestrich-Winkel,2856211,,Wirtschaft
+89,Charlotte Fresenius Hochschule Wiesbaden in Wiesbaden (Priv. U),Wiesbaden,2809346,,
+91,U Greifswald,Greifswald,2917788,10382,Recht|Humanmedizin
+92,U Rostock,Rostock,2844588,10345,Recht|Informatik|Humanmedizin
+94,TU Braunschweig,Braunschweig,2945024,10240,Ingenieurwesen|Informatik
+95,TU Clausthal,Clausthal-Zellerfeld,2939995,10242,Ingenieurwesen|Informatik
+96,U Göttingen,Göttingen,2918632,10236,Recht|Informatik|Humanmedizin
+97,U Hannover,Hannover,2910831,10238,Recht|Ingenieurwesen|Informatik
+98,Medizinische H Hannover (U),Hannover,2910831,10247,Humanmedizin
+99,Tierärztliche H Hannover (U),Hannover,2910831,10249,Tiermedizin
+100,U Hildesheim,Hildesheim,2904789,10235,
+101,U Lüneburg,Lüneburg,2875115,10232,Recht
+102,U Oldenburg,Oldenburg,2857458,10233,Informatik
+103,U Osnabrück,Osnabrück,2856883,10244,Recht|Informatik
+104,Universität Vechta,Vechta,2817812,,
+106,TH Aachen (U),Aachen,3247449,10293,Ingenieurwesen|Informatik|Humanmedizin
+107,U Bielefeld,Bielefeld,2949186,10280,Recht|Informatik
+108,U Bochum,Bochum,2947416,10276,Recht|Ingenieurwesen|Informatik|Humanmedizin
+109,U Bonn,Bonn,2946447,10284,Recht|Informatik|Humanmedizin
+110,TU Dortmund,Dortmund,2935517,10274,Ingenieurwesen|Informatik
+111,U Düsseldorf,Düsseldorf,2934246,10266,Recht|Humanmedizin
+113,U Duisburg-Essen in Essen,Essen,2928810,972220,Humanmedizin
+114,U Duisburg-Essen in Duisburg,Duisburg,2934691,972220,Ingenieurwesen
+115,Fernuniversität Hagen,Hagen,2912621,10288,Informatik
+116,U Köln,Köln,2886242,10282,Recht|Humanmedizin|Wirtschaft
+117,Deutsche Sporthochschule Köln (U),Köln,2886242,10301,
+118,U Münster,Münster,2867543,10272,Recht|Informatik|Humanmedizin|Wirtschaft
+119,U Paderborn,Paderborn,2855745,10278,Ingenieurwesen|Informatik
+120,U Siegen,Siegen,2832495,10291,Ingenieurwesen
+121,U Wuppertal,Wuppertal,2805753,10286,Ingenieurwesen
+122,HMU Health and Medical University Potsdam in Düsseldof (Priv. U),Düsseldorf,2934246,,
+123,Universität Witten-Herdecke (Priv. U),Witten,2807363,10290,Humanmedizin
+124,Charlotte Fresenius Hochschule Wiesbaden in Köln (Priv. U),Köln,2886242,,
+125,"Deutsche Hochschule der Polizei, Münster (U) ",Münster,2867543,,
+128,Rheinland-Pfälzische Technische Universität in Kaiserslautern,Kaiserslautern,2894003,10325,Ingenieurwesen|Informatik
+129,Rheinland-Pfälzische Technische Universität in Landau,Landau in der Pfalz,2881646,10325,
+130,Universität Koblenz,Koblenz,2886946,10465,Informatik
+132,U Mainz in Germersheim,Germersheim,2921034,10323,
+133,U Mainz in Mainz,Mainz,2874225,10323,Recht|Informatik|Humanmedizin
+134,Deutsche Universität für Verwaltungswissenschaften Speyer,Speyer,2830582,,Verwaltung
+135,U Trier,Trier,2821164,10321,Recht|Informatik
+136,"Wissenschaftliche H für Unternehmensführung, Vallendar (Priv. U)",Vallendar,2817909,,
+137,Vinzenz Pallotti University gGmbH Vallendar (Kath. U),Vallendar,2817909,,
+139,U des Saarlandes Saarbrücken,Saarbrücken,2842647,10335,Recht|Ingenieurwesen|Informatik
+141,TU Chemnitz,Chemnitz,2940132,10355,Ingenieurwesen|Informatik
+143,TU Dresden in Dresden,Dresden,2935022,10353,Recht|Ingenieurwesen|Informatik|Humanmedizin
+144,TU Dresden in Tharandt,Tharandt,2822939,10353,
+145,TU Dresden in Zittau (IHI),Zittau,2804008,10353,
+146,TU Bergakademie Freiberg,Freiberg,2925192,10349,Ingenieurwesen
+147,U Leipzig,Leipzig,2879139,10351,Tiermedizin|Recht|Informatik|Humanmedizin
+148,DIU-Dresden International University (Priv. U),Dresden,2935022,,
+149,HHL Leipzig Graduate School of Management (Priv. U),Leipzig,2879139,,Wirtschaft
+151,U Halle,Halle (Saale),2911522,10357,Recht|Informatik|Humanmedizin
+152,U Magdeburg,Magdeburg,2874545,10359,Ingenieurwesen|Informatik|Humanmedizin
+154,EUF Europa-Universität Flensburg,Flensburg,2926271,,
+155,U Kiel,Kiel,2891122,10337,Recht|Informatik|Humanmedizin
+156,U Lübeck,Lübeck,2875601,10499,Informatik|Humanmedizin
+158,U Erfurt,Erfurt,2929670,10768,
+159,TU Ilmenau,Ilmenau,2896514,10361,Ingenieurwesen|Informatik
+160,U Jena,Jena,2895044,10363,Recht|Informatik|Humanmedizin
+161,Bauhaus-U Weimar,Weimar,2812482,10362,
+162,HMU Health and Medical University Erfurt in Erfurt (Priv. U),Erfurt,2929670,,
+165,PH Freiburg i.Br.,Freiburg,2925177,10068,Pädagogik
+166,PH Heidelberg,Heidelberg,2907911,,Pädagogik
+167,PH Karlsruhe,Karlsruhe,2892794,,Pädagogik
+168,PH Ludwigsburg,Ludwigsburg,2875392,,Pädagogik
+169,PH Schwäbisch Gmünd,Schwäbisch Gmünd,2835482,,Pädagogik
+170,PH Weingarten,Weingarten,2812204,,Pädagogik
+173,H für Philosophie München (Kirchl.-Theol. H),München,2867714,,Theologie
+174,Augustana-H Neuendettelsau (Kirchl.-Theol. H),Neuendettelsau,2865798,,Theologie
+176,Phil.-Theol. H Frankfurt a.M. (Kirchl.-Theol. H),Frankfurt am Main,2925533,,Theologie
+177,Theol. Fakultät Fulda (Kirchl.-Theol. H),Fulda,2923822,,Theologie
+178,Luth.-Theologische H Oberursel (Kirchl.-Theol. H) ,Oberursel,2858738,,Theologie
+179,Theologische H Ewersbach in Dietzhölztal (Priv.-Theol. H),Dietzhölztal,2928305,,Theologie
+180,Freie Theologische H (FTH) Gießen (Priv.-Theol. H) ,Gießen,2920512,,Theologie
+181,Evangelische Hochschule Tabor in Marburg (Priv.-Theol. H),Marburg,2873759,,Theologie
+183,H für Kirchenmusik Herford-Witten (Kirchl.-Theol. H),Herford,2906121,,Theologie
+184,Phil.-Theol. H Münster (Kirchl.-Theol. H),Münster,2867543,,Theologie
+185,Theol. Fakultät Paderborn (Kirchl.-Theol. H),Paderborn,2855745,,Theologie
+186,Kölner H für Katholische Theologie (Kirchl.-Theol. H),Köln,2886242,,Theologie
+187,Kirchliche Hochschule Wuppertal (Kirchl.-Theol. H),Wuppertal,2805753,10659,Theologie
+189,Theol. Fakultät Trier (Kirchl.-Theol. H),Trier,2821164,,Theologie
+191,Theol. H Friedensau (Kirchl.-Theol. H),Friedensau,2924761,,Theologie
+194,Staatl. H für Musik Freiburg i.Br. (Kunst-H),Freiburg,2925177,,Kunst und Musik
+195,Staatl. Akademie der Bildenden Künste Karlsruhe (Kunst-H),Karlsruhe,2892794,,Kunst und Musik
+196,Staatl. H für Gestaltung Karlsruhe (Kunst-H),Karlsruhe,2892794,10808,Kunst und Musik
+197,Staatl. H für Musik Karlsruhe (Kunst-H),Karlsruhe,2892794,,Kunst und Musik
+198,Staatl. H für Musik und Darstellende Kunst Mannheim (Kunst-H),Mannheim,2873891,,Kunst und Musik
+199,Staatl. Akademie der Bildenden Künste Stuttgart (Kunst-H),Stuttgart,2825297,,Kunst und Musik
+200,Staatl. H für Musik und Darstellende Kunst Stuttgart (Kunst-H),Stuttgart,2825297,,Kunst und Musik
+201,Staatl. H für Musik Trossingen (Kunst-H),Trossingen,2820973,,Kunst und Musik
+203,Akademie der Bildenden Künste München (Kunst-H),München,2867714,,Kunst und Musik
+204,H für Fernsehen und Film München (Kunst-H),München,2867714,,Kunst und Musik
+205,H für Musik und Theater München (Kunst-H),München,2867714,,Kunst und Musik
+206,Akademie der Bildenden Künste Nürnberg (Kunst-H),Nürnberg,2861650,,Kunst und Musik
+207,H für Musik Nürnberg (Kunst-H),Nürnberg,2861650,,Kunst und Musik
+208,H für Musik Würzburg (Kunst-H),Würzburg,2805615,,Kunst und Musik
+209,H für evang. Kirchenmusik Bayreuth (Kirchl. Kunst-H),Bayreuth,2951825,,Kunst und Musik
+210,"H für kath. Kirchenmusik und Musikpädagogik, Regensburg (Kirchl. Kunst-H)",Regensburg,2849483,,Kunst und Musik
+212,U der Künste Berlin (Kunst-H),Berlin,2950159,10169,Kunst und Musik
+213,Weißensee Kunsthochschule Berlin (Kunst-H),Berlin,2950159,12933,Kunst und Musik
+214,H für Musik Berlin (Kunst-H),Berlin,2950159,,Kunst und Musik
+215,H für Schauspielkunst Berlin (Kunst-H),Berlin,2950159,,Kunst und Musik
+216,Barenboim-Said Akademie Berlin (Priv. Kunst-H),Berlin,2950159,,Kunst und Musik
+218,H für Künste Bremen (Kunst-H),Bremen,2944388,,Kunst und Musik
+220,H für Bildende Künste Hamburg (Kunst-H),Hamburg,2911298,,Kunst und Musik
+221,H für Musik und Theater Hamburg (Kunst-H),Hamburg,2911298,,Kunst und Musik
+223,H für Bildende Künste - Städelschule Frankfurt a.M. (Kunst-H),Frankfurt am Main,2925533,,Kunst und Musik
+224,H für Musik und Darstellende Kunst Frankfurt a.M. (Kunst-H),Frankfurt am Main,2925533,,Kunst und Musik
+225,H für Gestaltung Offenbach (Kunst-H),Offenbach,2857807,,Kunst und Musik
+227,H für Musik und Theater Rostock (Kunst-H),Rostock,2844588,,Kunst und Musik
+229,H für Bildende Künste Braunschweig (Kunst-H),Braunschweig,2945024,,Kunst und Musik
+230,"Hochschule für Musik, Theater und Medien Hannover (Kunst-H)",Hannover,2910831,,Kunst und Musik
+232,H für Musik Detmold (Kunst-H),Detmold,2937936,,Kunst und Musik
+233,Kunstakademie Düsseldorf (Kunst-H),Düsseldorf,2934246,,Kunst und Musik
+234,Robert-Schumann-H Düsseldorf (Kunst-H),Düsseldorf,2934246,,Kunst und Musik
+236,Folkwang U der Künste Essen in Bochum (Kunst-H),Bochum,2947416,,Kunst und Musik
+237,Folkwang U der Künste Essen in Essen (Kunst-H),Essen,2928810,,Kunst und Musik
+238,KH für Medien Köln (Kunst-H),Köln,2886242,,Kunst und Musik
+240,H für Musik und Tanz Köln in Aachen (Kunst-H),Aachen,3247449,,Kunst und Musik
+241,H für Musik und Tanz Köln in Köln (Kunst-H),Köln,2886242,,Kunst und Musik
+242,H für Musik und Tanz Köln in Wuppertal (Kunst-H),Wuppertal,2805753,,Kunst und Musik
+243,Kunstakademie Münster (Kunst-H),Münster,2867543,,Kunst und Musik
+244,Alanus H Alfter (Priv. Kunst-H),Alfter,2958516,,Kunst und Musik
+245,Hochschule der bildenden Künste (HBK) Essen (Priv. Kunst-H),Essen,2928810,,Kunst und Musik
+247,H der Bildenden Künste Saarbrücken (Kunst-H),Saarbrücken,2842647,,Kunst und Musik
+248,Hochschule für Musik Saarbrücken (Kunst-H),Saarbrücken,2842647,,Kunst und Musik
+250,H für Bildende Künste Dresden (Kunst-H),Dresden,2935022,,Kunst und Musik
+251,"H für Kirchenmusik der Evang.-Luth. Landeskirche Sachsens, Dresden (Kirchl. Kunst-H)",Dresden,2935022,,Kunst und Musik
+252,H für Musik Dresden (Kunst-H),Dresden,2935022,,Kunst und Musik
+253,Palucca Hochschule für Tanz Dresden (Kunst-H),Dresden,2935022,,Kunst und Musik
+254,H für Graphik und Buchkunst Leipzig (Kunst-H),Leipzig,2879139,,Kunst und Musik
+255,H für Musik und Theater Leipzig (Kunst-H),Leipzig,2879139,,Kunst und Musik
+257,Burg Giebichenstein Kunsthochschule Halle (Kunst-H),Halle (Saale),2911522,,Kunst und Musik
+258,Evang. H für Kirchenmusik Halle (Kirchl. Kunst-H),Halle (Saale),2911522,,Kunst und Musik
+260,Muthesius Kunsthochschule Kiel (Kunst-H),Kiel,2891122,,Kunst und Musik
+261,Musikhochschule Lübeck (Kunst-H),Lübeck,2875601,,Kunst und Musik
+263,H für Musik Weimar (Kunst-H),Weimar,2812482,,Kunst und Musik
+267,Hochschule Aalen - Technik und Wirtschaft in Aalen (FH),Aalen,2959927,10072,Ingenieurwesen|Informatik
+268,Hochschule Aalen - Technik und Wirtschaft in Schwäbisch Gmünd (FH),Schwäbisch Gmünd,2835482,10072,
+270,H Albstadt-Sigmaringen in Albstadt (FH),Albstadt,2958595,,
+271,H Albstadt-Sigmaringen in Sigmaringen (FH),Sigmaringen,2832232,,
+272,H Biberach a. d. Riss (FH),Biberach an der Riß,2949423,,
+274,H Esslingen in Esslingen (FH),Esslingen,2928751,,Ingenieurwesen
+275,H Esslingen in Göppingen (FH),Göppingen,2919054,,
+277,H Furtwangen in Furtwangen (FH),Furtwangen,2923521,13074,
+278,H Furtwangen in Villingen-Schwenningen (FH),Villingen-Schwenningen,2817220,13074,
+279,H Furtwangen in Tuttlingen (FH),Tuttlingen,2820693,13074,
+281,H Heilbronn in Heilbronn (FH),Heilbronn,2907669,,
+282,H Heilbronn in Künzelsau (FH),Künzelsau,2882439,,
+283,H Heilbronn in Schwäbisch Hall (FH),Schwäbisch Hall,2835481,,
+284,H Karlsruhe (FH),Karlsruhe,2892794,10075,Ingenieurwesen|Informatik
+285,H Konstanz (FH),Konstanz,2885679,,
+286,Hochschule für angewandte Wissenschaften der Bundesagentur für Arbeit in Mannheim (FH),Mannheim,2873891,,
+287,H Mannheim (FH),Mannheim,2873891,13051,Ingenieurwesen
+289,H Nürtingen in Geislingen (FH),Geislingen an der Steige,2921653,,
+290,H Nürtingen in Nürtingen (FH),Nürtingen,2861632,,
+291,H Offenburg (FH),Offenburg,2857798,13075,Ingenieurwesen
+292,H Pforzheim (FH),Pforzheim,2853969,,
+294,"Duale Hochschule Baden-Württemberg Mosbach, Campus Bad Mergentheim",Bad Mergentheim,2953402,,
+295,"Duale Hochschule Baden-Württemberg Ravensburg, Campus Friedrichshafen",Friedrichshafen,2924585,,
+296,Duale Hochschule Baden-Württemberg Heidenheim,Heidenheim an der Brenz,2907851,,
+297,Duale Hochschule Baden-Württemberg Heilbronn,Heilbronn,2907669,,
+298,"Duale Hochschule Baden-Württemberg CAS, Heilbronn",Heilbronn,2907669,,
+299,"Duale Hochschule Baden-Württemberg Stuttgart, Campus Horb",Horb am Neckar,2899101,,
+300,Duale Hochschule Baden-Württemberg Karlsruhe,Karlsruhe,2892794,,
+301,Duale Hochschule Baden-Württemberg Lörrach,Lörrach,2875881,,
+302,Duale Hochschule Baden-Württemberg Mannheim,Mannheim,2873891,,
+303,Duale Hochschule Baden-Württemberg Mosbach,Mosbach,2869120,,
+304,Duale Hochschule Baden-Württemberg Ravensburg,Ravensburg,2849802,,
+305,Duale Hochschule Baden-Württemberg Stuttgart,Stuttgart,2825297,,
+306,Duale Hochschule Baden-Württemberg Villingen-Schwenningen,Villingen-Schwenningen,2817220,,
+307,H Ravensburg-Weingarten (FH),Weingarten,2812204,,
+308,H für Technik und Wirtschaft Reutlingen (FH),Reutlingen,2847736,,
+309,H für Forstwirtschaft Rottenburg (FH),Rottenburg,2843729,,
+310,"Europäische Hochschule für Innovation und Perspektive (EHIP), Backnang (Priv. FH)",Backnang,2953568,,
+311,H für Gestaltung Schwäbisch Gmünd (FH),Schwäbisch Gmünd,2835482,,
+312,"FH Stuttgart, H der Medien",Stuttgart,2825297,10070,
+313,Hochschule für Technik Stuttgart (FH),Stuttgart,2825297,,
+314,Technische Hochschule Ulm (FH),Ulm,2820256,,
+315,Internationale Hochschule Liebenzell (Kirchl. FH),Bad Liebenzell,2953407,,
+317,H für Ökonomie und Management Essen in Mannheim (Priv. FH),Mannheim,2873891,,
+318,H für Ökonomie und Management Essen in Stuttgart (Priv. FH),Stuttgart,2825297,,
+319,H für Ökonomie und Management Essen in Karlsruhe (Priv. FH)  ,Karlsruhe,2892794,,
+321,IU Internationale Hochschule Erfurt in Mannheim (Priv. FH) ,Mannheim,2873891,,
+322,IU Internationale Hochschule Erfurt in Stuttgart (Priv. FH),Stuttgart,2825297,,
+323,IU Internationale Hochschule Erfurt in Freiburg (Priv. FH),Freiburg,2925177,,
+325,"Hochschule Macromedia für angewandte Wissenschaften Potsdam, Campus Stuttgart (Priv. FH)",Stuttgart,2825297,,
+326,"Hochschule Macromedia für angewandte Wissenschaften Potsdam, Campus Freiburg i. Br. (Priv. FH)",Freiburg,2925177,,
+327,International School of Management Dortmund in Stuttgart (Priv. FH),Stuttgart,2825297,,
+329,SRH University of Applied Sciences Heidelberg in Heidelberg (Priv. FH),Heidelberg,2907911,,
+330,SRH University of Applied Sciences Heidelberg in Karlsruhe (Priv. FH),Karlsruhe,2892794,,
+331,SRH University of Applied Sciences Heidelberg in Stuttgart (Priv. FH),Stuttgart,2825297,,
+332,"Karlshochschule International University, Karlsruhe (Priv. FH)",Karlsruhe,2892794,,
+333,Hochschule der Wirtschaft für Management (HdWM) Mannheim (Priv. FH),Mannheim,2873891,,
+334,Hochschule Fresenius Heidelberg (Priv. FH),Heidelberg,2907911,,
+335,"SRH Fernhochschule, Riedlingen (Priv. FH)",Riedlingen,2847080,,
+336,Allensbach Hochschule Konstanz (Priv. FH),Allensbach,2958429,,
+337,AKAD Hochschule Stuttgart (Priv. Fern-FH),Stuttgart,2825297,,
+338,VICTORIA - Internationale Hochschule Berlin in Baden Baden (Priv. FH),Baden-Baden,2953504,,
+339,"Merz Akademie Hochschule für Gestaltung, Kunst und Medien, Stuttgart (Priv. FH)",Stuttgart,2825297,,
+340,IB Hochschule für Gesundheit und Soziales Berlin in Stuttgart (Priv. FH)   ,Stuttgart,2825297,,
+341,Evang. Hochschule Freiburg (Kirchl. FH),Freiburg,2925177,,
+342,Theologisches Seminar Reutlingen (Kirchl. FH),Reutlingen,2847736,,
+343,Evangelische Hochschule Ludwigsburg (Kirchl. FH),Ludwigsburg,2875392,,
+345,"Kath. Hochschule Freiburg i.Br., Campus Freiburg (Kirchl. FH)",Freiburg,2925177,,
+346,"Kath. Hochschule Freiburg i.Br., Campus Stuttgart (Kirchl. FH)",Stuttgart,2825297,,
+349,Ostbayerische Technische Hochschule Amberg-Weiden (FH) in Amberg,Amberg,2956656,,
+350,Ostbayerische Technische Hochschule Amberg-Weiden (FH) in Weiden,Weiden,2813040,,
+352,Hochschule für angewandte Wissenschaften Ansbach in Ansbach (FH),Ansbach,2955936,,
+353,Hochschule für angewandte Wissenschaften Ansbach in Rothenburg (FH),Rothenburg ob der Tauber,2844056,,
+354,Hochschule für angewandte Wissenschaften Ansbach in Weißenburg (FH),Weißenburg in Bayern,2811909,,
+355,Hochschule für angewandte Wissenschaften Ansbach in Feuchtwangen (FH),Feuchtwangen,2927048,,
+356,TH Aschaffenburg (FH),Aschaffenburg,2955272,,
+357,Technische Hochschule Augsburg (FH),Augsburg,2954172,,
+358,Hochschule für angewandte Wissenschaften Coburg (FH),Coburg,2939951,,
+360,Technische Hochschule Deggendorf in Deggendorf (FH),Deggendorf,2938540,,
+362,Technische Hochschule Deggendorf in Cham (FH),Cham,2940204,,
+364,Hochschule für angewandte Wissenschaften Hof in Hof (FH),Hof,2902768,,
+365,Hochschule für angewandte Wissenschaften Hof in Münchberg (FH),Münchberg,2867726,,
+367,Technische Hochschule Ingolstadt in Ingolstadt (FH),Ingolstadt,2895992,,
+368,Technische Hochschule Ingolstadt in Neuburg a. d. Donau (FH),Neuburg an der Donau,2866070,,
+369,Hochschule für angewandte Wissenschaften Kempten (FH),Kempten (Allgäu),2891621,,
+370,Hochschule für angewandte Wissenschaften Landshut (FH),Landshut,2881485,,
+371,Hochschule für angewandte Wissenschaften München (FH),München,2867714,10130,Ingenieurwesen|Informatik
+372,Hochschule für angewandte Wissenschaften Neu-Ulm (FH),Neu-Ulm,2863941,,
+373,Technische Hochschule Nürnberg Georg Simon Ohm (FH),Nürnberg,2861650,,Ingenieurwesen
+374,Ostbayerische Technische Hochschule Regensburg (FH),Regensburg,2849483,10133,Ingenieurwesen
+375,Mediadesign Hochschule Berlin in München (Priv. FH),München,2867714,,
+376,IB Hochschule für Gesundheit und Soziales Berlin in München (Priv. FH)  ,München,2867714,,
+378,TH Rosenheim in Rosenheim (FH),Rosenheim,2844988,,
+379,TH Rosenheim in Mühldorf a. Inn (FH),Mühldorf,2868506,,
+380,TH Rosenheim in Burghausen (FH),Burghausen,2941279,,
+382,H für angewandte Wissenschaften Weihenstephan-Triesdorf (FH) in Triesdorf,Triesdorf,2821151,,
+383,H für angewandte Wissenschaften Weihenstephan-Triesdorf (FH) in Weihenstephan,Freising,2925034,,
+384,H für angewandte Wissenschaften Weihenstephan-Triesdorf (FH) in Straubing,Straubing,2826099,,
+386,Technische Hochschule Würzburg-Schweinfurt (THWS) in Schweinfurt (FH),Schweinfurt,2834498,,
+387,Technische Hochschule Würzburg-Schweinfurt (THWS) in Würzburg (FH),Würzburg,2805615,,
+388,FH des Mittelstandes (FHM) in Bamberg (Priv. FH) ,Bamberg,2952984,,
+389,HDBW Hochschule der Bayerischen Wirtschaft für angewandte Wissenschaften (Priv. FH),München,2867714,,
+391,H für Ökonomie und Management Essen in Augsburg (Priv. FH),Augsburg,2954172,,
+392,H für Ökonomie und Management Essen in München (Priv. FH),München,2867714,,
+393,H für Ökonomie und Management Essen in Nürnberg (Priv. FH),Nürnberg,2861650,,
+394,Hochschule Fresenius Idstein in München (Priv. FH),München,2867714,,
+395,"Hochschule für angewandtes Management, Ismaning (Priv. FH)",Ismaning,2895643,,
+396,Internationale Hochschule SDI München-Hochschule für angewandte Wissenschaften (Priv. FH)  ,München,2867714,,
+397,"Hochschule Macromedia für angewandte Wissenschaften Potsdam, Campus München (Priv. FH)",München,2867714,,
+398,Munich Business School München (Priv. FH),München,2867714,,Wirtschaft
+400,SRH University of Applied Sciences Heidelberg in Fürth (Priv. FH),Fürth,2923544,,
+401,SRH University of Applied Sciences Heidelberg in München (Priv. FH),München,2867714,,
+402,Deutsche Hochschule für Gesundheit und Sport Berlin in Ismaning (Priv. FH),Ismaning,2895643,,
+403,HSD Hochschule Döpfer Potsdam in Regensburg (Priv. FH),Regensburg,2849483,,
+404,Evang. Hochschule Nürnberg (Kirchl. FH),Nürnberg,2861650,,
+406,Katholische Stiftungshochschule München in Benediktbeuern (Kirchl. FH),Benediktbeuern,2951104,,
+407,Katholische Stiftungshochschule München in München (Kirchl. FH),München,2867714,,
+409,IU Internationale Hochschule Erfurt in München (Priv. FH),München,2867714,,
+410,IU Internationale Hochschule Erfurt in Nürnberg (Priv. FH),Nürnberg,2861650,,
+411,IU Internationale Hochschule Erfurt in Augsburg (Priv. FH),Augsburg,2954172,,
+412,International School of Management Dortmund in München (Priv. FH),München,2867714,,
+414,Alice Salomon Hochschule Berlin (FH),Berlin,2950159,,
+415,Berliner Hochschule für Technik (FH),Berlin,2950159,10170,Ingenieurwesen|Informatik
+416,H für Technik und Wirtschaft Berlin (FH),Berlin,2950159,10421,Ingenieurwesen|Informatik
+418,"HWR Berlin, Fachbereich Wirtschaft (FH)",Berlin,2950159,,
+419,"HWR Berlin, Fachbereich  Duales Studium (FH)",Berlin,2950159,,
+420,"HWR Berlin, Fachbereich Verwaltung, Recht, Polizei (FH)",Berlin,2950159,,
+421,BSP Business and Law School - Hochschule für Management und Recht Berlin in Berlin (Priv. FH),Berlin,2950159,,
+422,bbw Hochschule Berlin (Priv. FH),Berlin,2950159,,
+423,Akkon Hochschule Berlin (Priv. FH),Berlin,2950159,,
+424,"Hochschule Macromedia für angewandte Wissenschaften Potsdam, Campus Berlin (Priv. FH)",Berlin,2950159,,
+425,"Medical School Berlin, H für Gesundheit und Medizin (Priv. FH)",Berlin,2950159,,
+426,Digital Business University Berlin (Priv. FH),Berlin,2950159,,
+427,IB Hochschule für Gesundheit und Soziales Berlin in Berlin (Priv. FH),Berlin,2950159,,
+428,"Media University of Applied Sciences Berlin, Campus Berlin (Priv. FH)",Berlin,2950159,,
+429,H für Ökonomie und Management Essen in Berlin (Priv. FH),Berlin,2950159,,
+430,Deutsche Hochschule für Gesundheit und Sport Berlin in Berlin (Priv. FH),Berlin,2950159,,
+431,Mediadesign Hochschule Berlin in Berlin (Priv. FH),Berlin,2950159,,
+432,FH des Mittelstandes (FHM) in Berlin (Priv. FH) ,Berlin,2950159,,
+433,Humanistische Hochschule Berlin (Priv. FH),Berlin,2950159,,
+434,SRH University of Applied Sciences Heidelberg in Berlin (Priv. FH),Berlin,2950159,,
+435,CODE University of Applied Sciences Berlin (Priv. FH),Berlin,2950159,,
+436,Europäische FH (EUFH) in Berlin (Priv. FH),Berlin,2950159,,
+437,International School of Management Dortmund in Berlin (Priv. FH),Berlin,2950159,,
+438,"Hochschule für Soziale Arbeit und Pädagogik (HSAP), Berlin (Priv. FH)",Berlin,2950159,,
+439,VICTORIA - Internationale Hochschule Berlin in Berlin (Priv. FH),Berlin,2950159,,
+440,Berlin International University of Applied Sciences (Priv. FH),Berlin,2950159,,
+441,Quadriga Hochschule Berlin (Priv. FH),Berlin,2950159,,
+442,Hochschule Fresenius Idstein in Berlin (Priv. FH),Berlin,2950159,,
+443,Evangelische Hochschule Berlin (Kirchl. FH),Berlin,2950159,,
+444,University of Europe for Applied Sciences Potsdam in Berlin (Priv. FH),Berlin,2950159,,
+445,IU Internationale Hochschule Erfurt in Berlin (Priv. FH) ,Berlin,2950159,,
+446,Katholische Hochschule für Sozialwesen Berlin (Kirchl. FH),Berlin,2950159,,
+448,Technische Hochschule Brandenburg (FH),Brandenburg an der Havel,2945358,,
+449,Hochschule für nachhaltige Entwicklung Eberswalde (FH),Eberswalde,2933882,,
+450,FH Potsdam,Potsdam,2852458,,
+451,Fachhochschule für Sport und Management Potsdam (Priv. FH),Potsdam,2852458,,
+452,HSD Hochschule Döpfer Potsdam in Potsdam (Priv. FH),Potsdam,2852458,,
+453,Technische Hochschule Wildau (FH),Wildau,2809033,,
+454,Theologische Hochschule Elstal (Kirchl. FH),Elstal,2930697,,
+455,University of Europe for Applied Sciences Potsdam in Potsdam (Priv. FH) ,Potsdam,2852458,,
+456,"Deutsche Hochschule für angewandte Wissenschaften (DHAW), Potsdam (Priv. FH)",Potsdam,2852458,,
+457,XU Exponential University Potsdam (Priv. FH),Potsdam,2852458,,
+458,Gisma University of Applied Sciences Potsdam (Priv. FH),Potsdam,2852458,,
+459,Hochschule für Gesundheitsberufe Eberswalde (HGE) - (Priv. FH)	,Eberswalde,2933882,,
+460,"Hochschule Macromedia für angewandte Wissenschaften Potsdam, Campus Potsdam (Priv. FH)",Potsdam,2852458,,
+462,H Bremen (FH),Bremen,2944388,,
+463,H Bremerhaven (FH),Bremerhaven,2944368,,
+464,APOLLON H der Gesundheitswirtschaft Bremen (Priv. FH),Bremen,2944388,,
+465,IU Internationale Hochschule Erfurt in Bremen (Priv. FH) ,Bremen,2944388,,
+466,H für Ökonomie und Management Essen in Bremen (Priv. FH),Bremen,2944388,,
+467,SRH University of Applied Sciences Heidelberg in Bremen (Priv. FH),Bremen,2944388,,
+469,H für Angewandte Wissenschaften Hamburg (FH),Hamburg,2911298,13047,Ingenieurwesen|Informatik
+470,Berufliche Hochschule Hamburg (FH),Hamburg,2911298,,
+471,Europ. Fern-H Hamburg GmbH Hamburg (Priv. FH),Hamburg,2911298,,
+472,HFH Hamburger Fern-H (Priv. FH),Hamburg,2911298,,
+473,HSBA Hamburg School of Business Admin. (Priv. FH),Hamburg,2911298,,
+474,"Evang. H für Soziale Arbeit und Diakonie, Hamburg (Kirchl. FH)",Hamburg,2911298,,
+475,Northern Business School Hamburg (Priv. FH),Hamburg,2911298,,
+476,Hochschule Fresenius Idstein in Hamburg (Priv. FH),Hamburg,2911298,,
+477,Brand University Hamburg (Priv. FH),Hamburg,2911298,,
+478,International School of Management Dortmund in Hamburg (Priv. FH)  ,Hamburg,2911298,,
+479,MSH Medical School Hamburg (Priv. FH),Hamburg,2911298,,
+480,SRH University of Applied Sciences Heidelberg in Hamburg (Priv. FH) ,Hamburg,2911298,,
+481,H für Ökonomie und Management Essen in Hamburg (Priv. FH),Hamburg,2911298,,
+482,BSP Business and Law School - Hochschule für Management und Recht Berlin in Hamburg (Priv. FH) ,Hamburg,2911298,,
+483,IB Hochschule für Gesundheit und Soziales Berlin in Hamburg (Priv. FH),Hamburg,2911298,,
+484,University of Europe for Applied Sciences Potsdam in Hamburg (Priv. FH),Hamburg,2911298,,
+485,"Hochschule Macromedia für angewandte Wissenschaften Potsdam, Campus Hamburg (Priv. FH)  ",Hamburg,2911298,,
+486,IU Internationale Hochschule Erfurt in Hamburg (Priv. FH),Hamburg,2911298,,
+489,h_da - H Darmstadt in Darmstadt (FH),Darmstadt,2938913,,
+490,h_da - H Darmstadt in Dieburg (FH),Dieburg,2937591,,
+491,Frankfurt University of Applied Sciences (FH),Frankfurt am Main,2925533,,
+492,Hochschule Fulda (FH),Fulda,2923822,10218,
+494,Technische Hochschule Mittelhessen (THM) in Friedberg (FH),Friedberg,2924802,10217,
+495,Technische Hochschule Mittelhessen (THM) in Gießen (FH),Gießen,2920512,10217,Ingenieurwesen
+496,Technische Hochschule Mittelhessen (THM) in Wetzlar (FH),Wetzlar,2809889,10217,
+498,Hochschule RheinMain (FH) in Rüsselsheim,Rüsselsheim,2842884,,
+499,Hochschule RheinMain (FH) in Wiesbaden,Wiesbaden,2809346,,
+500,Hochschule Geisenheim University (FH),Geisenheim,2921707,,
+501,"H der Deutschen Gesetzl. Unfallversicherung, Bad Hersfeld (Priv. FH)",Bad Hersfeld,2953439,,
+502,accadis Hochschule Bad Homburg (Priv. FH),Bad Homburg,2953436,,
+503,Wilhelm Büchner Hochschule Darmstadt (Priv. Fern-FH),Darmstadt,2938913,,
+504,"Provadis School of Intern. Management and Technology, Frankfurt a.M. (Priv. FH)",Frankfurt am Main,2925533,,
+505,"Tomorrow University of Applied Sciences, Frankfurt a. M. (Priv.Fern-FH)",Frankfurt am Main,2925533,,
+507,Hochschule Fresenius Idstein in Idstein (Priv. FH),Idstein,2896736,,
+508,Hochschule Fresenius Idstein in Frankfurt (Priv. FH),Frankfurt am Main,2925533,,
+509,Hochschule Fresenius Idstein in Wiesbaden (Priv. FH),Wiesbaden,2809346,,
+510,UoL-University of Labour Frankfurt (Priv. FH) ,Frankfurt am Main,2925533,,
+512,DIPLOMA - FH Nordhessen in Bad Sooden-Allendorf (Priv. FH),Bad Sooden-Allendorf,2953336,,
+513,DIPLOMA - FH Nordhessen in Kassel (Priv. FH),Kassel,2892518,,
+514,"Media University of Applied Sciences Berlin, Campus Frankfurt (Priv. FH)",Frankfurt am Main,2925533,,
+516,Evangelische Hochschule Darmstadt (EHD) in Darmstadt (Kirchl. FH),Darmstadt,2938913,,
+517,Evangelische Hochschule Darmstadt (EHD) in Schwalmstadt (Kirchl. FH),Schwalmstadt,2835345,,
+518,CVJM-Hochschule Kassel (Priv. FH),Kassel,2892518,,
+520,H für Ökonomie und Management Essen in Kassel (Priv. FH),Kassel,2892518,,
+521,H für Ökonomie und Management Essen in Frankfurt (Priv. FH),Frankfurt am Main,2925533,,
+522,"Hochschule Macromedia für angewandte Wissenschaften Potsdam, Campus Frankfurt a. M. (Priv. FH)",Frankfurt am Main,2925533,,
+523,International School of Management Dortmund in Frankfurt (Priv. FH),Frankfurt am Main,2925533,,
+524,IU Internationale Hochschule Erfurt in Frankfurt (Priv. FH),Frankfurt am Main,2925533,,
+526,Hochschule Neubrandenburg (FH),Neubrandenburg,2866135,,
+527,Hochschule Stralsund (FH),Stralsund,2826287,,
+528,Hochschule Wismar (FH),Wismar,2807465,,
+529,Hochschule für angewandte Wissenschaften der Bundesagentur für Arbeit in Schwerin (FH),Schwerin,2834282,,
+530,FH des Mittelstandes (FHM) in Rostock (Priv. FH),Rostock,2844588,,
+531,Europäische FH (EUFH) in Rostock (Priv. FH),Rostock,2844588,,
+534,Hochschule Braunschweig-Wolfenbüttel in Salzgitter (FH),Salzgitter,2842150,,
+535,Hochschule Braunschweig-Wolfenbüttel in Wolfenbüttel (FH),Wolfenbüttel,2806914,,
+536,Hochschule Braunschweig-Wolfenbüttel in Wolfsburg (FH),Wolfsburg,2806654,,
+537,Hochschule Braunschweig-Wolfenbüttel in Suderburg (FH),Suderburg,2825180,,
+539,Hochschule Emden/Leer in Emden (FH),Emden,2930596,,
+540,Hochschule Emden/Leer in Leer (FH),Leer,2879697,,
+541,Hochschule Hannover (FH),Hannover,2910831,,
+542,"Hochschule Weserbergland (HSW), Hameln (Priv. FH)",Hameln,2911271,,
+544,Hochschule Hildesheim/Holzminden/Göttingen in Göttingen (FH),Göttingen,2918632,10253,
+545,Hochschule Hildesheim/Holzminden/Göttingen in Hildesheim (FH),Hildesheim,2904789,10253,
+546,Hochschule Hildesheim/Holzminden/Göttingen in Holzminden (FH),Holzminden,2899601,10253,
+548,Hochschule Wilhelmshaven/Oldenburg/Elsfleth in Elsfleth (FH),Elsfleth,2930726,10533,
+549,Hochschule Wilhelmshaven/Oldenburg/Elsfleth in Oldenburg (FH),Oldenburg,2857458,10533,
+550,Hochschule Wilhelmshaven/Oldenburg/Elsfleth in Wilhelmshaven (FH),Wilhelmshaven,2808720,10533,
+552,Hochschule Osnabrück in Osnabrück (FH),Osnabrück,2856883,,
+553,Hochschule Osnabrück in Lingen (FH),Lingen,2877088,,
+554,"Hochschule21, Buxtehude (Priv. FH)",Buxtehude,2940451,,
+555,IU Internationale Hochschule Erfurt in Hannover (Priv. FH),Hannover,2910831,,
+556,Private Hochschule Göttingen (Priv. FH),Göttingen,2918632,,
+557,Fachhochschule für die Wirtschaft Hannover (FHDW) (Priv. FH),Hannover,2910831,,
+558,H für Ökonomie und Management Essen in Hannover (Priv. FH),Hannover,2910831,,
+559,FH des Mittelstandes (FHM) in Hannover (Priv. FH),Hannover,2910831,,
+560,FH Ottersberg (Priv. FH),Ottersberg,2856014,,
+562,H für Wirtschaft und Technik Vechta/Diepholz in Diepholz (Priv. FH),Diepholz,2937317,,
+563,H für Wirtschaft und Technik Vechta/Diepholz in Vechta (Priv. FH),Vechta,2817812,,
+564,Leibniz - Fachhochschule Hannover (Priv. FH),Hannover,2910831,,
+567,FH Aachen in Aachen,Aachen,3247449,,Ingenieurwesen|Informatik
+568,FH Aachen in Jülich,Jülich,2894553,,
+570,Hochschule Bielefeld in Bielefeld (FH),Bielefeld,2949186,,
+571,Hochschule Bielefeld in Minden (FH),Minden,2871039,,
+572,Hochschule Bielefeld in Gütersloh (FH),Gütersloh,2913366,,
+574,"Hochschule für Technik, Wirtschaft und Gesundheit Bochum (FH) in Bochum",Bochum,2947416,,
+575,"Hochschule für Technik, Wirtschaft und Gesundheit Bochum (FH) in Velbert/Heiligenhaus",Heiligenhaus,2907585,,
+577,H Bonn-Rhein-Sieg in Rheinbach (FH),Rheinbach,2847666,,
+578,H Bonn-Rhein-Sieg in Sankt Augustin (FH),Sankt Augustin,2841648,,
+579,H Bonn-Rhein-Sieg in Hennef (FH),Hennef (Sieg),2906376,,
+580,FH Dortmund,Dortmund,2935517,,
+581,H Düsseldorf (FH),Düsseldorf,2934246,,
+583,Westfälische H (FH) in Bocholt,Bocholt,2947421,,
+584,Westfälische H (FH) in Gelsenkirchen,Gelsenkirchen,2921466,,
+585,Westfälische H (FH) in Recklinghausen,Recklinghausen,2849647,,
+587,H Hamm-Lippstadt in Hamm (FH),Hamm,2911240,,
+588,H Hamm-Lippstadt in Lippstadt (FH),Lippstadt,2876865,,
+590,Technische Hochschule Köln (FH) in Gummersbach,Gummersbach,2913761,,
+591,Technische Hochschule Köln (FH) in Köln,Köln,2886242,,Ingenieurwesen
+592,Technische Hochschule Köln (FH) in Leverkusen,Leverkusen,2878234,,
+594,TH Ostwestfalen-Lippe in Detmold (FH),Detmold,2937936,,
+595,TH Ostwestfalen-Lippe in Höxter (FH),Höxter,2898321,,
+596,TH Ostwestfalen-Lippe in Lemgo (FH),Lemgo,2878943,,
+598,FH Münster in Münster,Münster,2867543,,
+599,FH Münster in Steinfurt,Steinfurt,2828105,,
+601,H Niederrhein in Krefeld (FH),Krefeld,2884509,,
+602,H Niederrhein in Mönchengladbach (FH),Mönchengladbach,2869894,,
+604,H Rhein-Waal in Kleve (FH),Kleve,2887835,,
+605,H Rhein-Waal in Kamp-Lintfort (FH),Kamp-Lintfort,2893264,,
+607,FH Südwestfalen in Hagen,Hagen,2912621,,
+608,FH Südwestfalen in Iserlohn,Iserlohn,2895669,,
+609,FH Südwestfalen in Meschede,Meschede,2871668,,
+610,FH Südwestfalen in Soest,Soest,2831708,,
+611,"Promotionskolleg NRW, Bochum (FH)",Bochum,2947416,,
+613,H Ruhr-West (FH) in Bottrop,Bottrop,2945756,,
+614,H Ruhr-West (FH) in Mülheim,Mülheim,2867838,,
+616,IU Internationale Hochschule Erfurt in Bad Honnef (Priv. FH),Bad Honnef,2953435,,
+617,IU Internationale Hochschule Erfurt in Dortmund (Priv. FH),Dortmund,2935517,,
+618,IU Internationale Hochschule Erfurt in Düsseldorf (Priv. FH),Düsseldorf,2934246,,
+619,IU Internationale Hochschule Erfurt in Essen (Priv. FH),Essen,2928810,,
+620,IU Internationale Hochschule Erfurt in Köln (Priv. FH),Köln,2886242,,
+621,IU Internationale Hochschule Erfurt in Münster (Priv. FH),Münster,2867543,,
+622,IB Hochschule für Gesundheit und Soziales Berlin in Köln (Priv. FH),Köln,2886242,,
+623,Mediadesign Hochschule Berlin in Düsseldorf (Priv. FH)  ,Düsseldorf,2934246,,
+625,FH des Mittelstandes (FHM) in Bielefeld (Priv. FH),Bielefeld,2949186,,
+626,FH des Mittelstandes (FHM) in Köln (Priv. FH),Köln,2886242,,
+627,FH des Mittelstandes (FHM) in Frechen (Priv. FH),Frechen,2925259,,
+628,Fliedner Fachhochschule Düsseldorf (Priv. FH),Düsseldorf,2934246,,
+629,"Kolping H, Köln (Priv. FH)",Köln,2886242,,
+630,TH Georg Agricola Bochum (Priv. FH),Bochum,2947416,,
+631,"INU - Innovative University of Applied Sciences, Köln (Priv. FH)",Köln,2886242,,
+632,EBZ Business School Bochum (Priv. FH),Bochum,2947416,,
+633,H für Finanzwirtschaft & Management Bonn (Priv. FH),Bonn,2946447,,
+635,Europäische FH (EUFH) in Brühl (Priv. FH),Brühl,2943320,,
+636,Europäische FH (EUFH) in Neuss (Priv. FH),Neuss,2864118,,
+637,Europäische FH (EUFH) in Köln (Priv. FH),Köln,2886242,,
+638,Europäische FH (EUFH) in Rheine (Priv. FH),Rheine,2847645,,
+640,International School of Management Dortmund in Dortmund (Priv. FH),Dortmund,2935517,,
+641,International School of Management Dortmund in Köln (Priv. FH),Köln,2886242,,
+643,H für Ökonomie und Management Essen in Arnsberg (Priv. FH),Arnsberg,2955471,,
+644,H für Ökonomie und Management Essen in Aachen (Priv. FH),Aachen,3247449,,
+645,H für Ökonomie und Management Essen in Bochum (Priv. FH),Bochum,2947416,,
+646,H für Ökonomie und Management Essen in Bonn (Priv. FH),Bonn,2946447,,
+647,H für Ökonomie und Management Essen in Dortmund (Priv. FH),Dortmund,2935517,,
+648,H für Ökonomie und Management Essen in Düsseldorf (Priv. FH),Düsseldorf,2934246,,
+649,H für Ökonomie und Management Essen in Duisburg (Priv. FH),Duisburg,2934691,,
+650,H für Ökonomie und Management Essen in Essen (Priv. FH),Essen,2928810,,
+651,H für Ökonomie und Management Essen in Gütersloh (Priv. FH),Gütersloh,2913366,,
+652,H für Ökonomie und Management Essen in Hagen (Priv. FH),Hagen,2912621,,
+653,H für Ökonomie und Management Essen in Köln (Priv. FH),Köln,2886242,,
+654,H für Ökonomie und Management Essen in Marl (Priv. FH),Marl,2873263,,
+655,H für Ökonomie und Management Essen in Münster (Priv. FH),Münster,2867543,,
+656,H für Ökonomie und Management Essen in Neuss (Priv. FH),Neuss,2864118,,
+657,H für Ökonomie und Management Essen in Siegen (Priv. FH),Siegen,2832495,,
+658,H für Ökonomie und Management Essen in Wesel (Priv. FH),Wesel,2810678,,
+659,H für Ökonomie und Management Essen in Wuppertal (Priv. FH),Wuppertal,2805753,,
+660,IST-Hochschule für Management Düsseldorf (Priv. FH),Düsseldorf,2934246,,
+662,SRH University of Applied Sciences Heidelberg in Hamm (Priv. FH),Hamm,2911240,,
+663,SRH University of Applied Sciences Heidelberg in Köln (Priv. FH) ,Köln,2886242,,
+664,"Macromedia University of Applied Sciences Potsdam, Campus Köln (Priv. FH)",Köln,2886242,,
+665,University of Europe for Applied Sciences Potsdam in Iserlohn (Priv. FH),Iserlohn,2895669,,
+667,"CBS International Business School, Campus Köln (Priv. FH)",Köln,2886242,,
+668,"CBS International Business School, Campus Neuss (Priv. FH)",Neuss,2864118,,
+670,Hochschule Fresenius Idstein in Köln (Priv. FH),Köln,2886242,,
+671,Hochschule Fresenius Idstein in Düsseldorf (Priv. FH)  ,Düsseldorf,2934246,,
+672,Deutsche Hochschule für Gesundheit und Sport Berlin in Unna (Priv. FH),Unna,2820087,,
+673,Rheinische Hochschule Köln (Priv. FH),Köln,2886242,,
+674,HSD Hochschule Döpfer Potsdam in Köln (Priv. FH),Köln,2886242,,
+676,FH der Wirtschaft Paderborn in Bergisch-Gladbach (Priv. FH),Bergisch Gladbach,2950349,,
+677,FH der Wirtschaft Paderborn in Bielefeld (Priv. FH),Bielefeld,2949186,,
+678,FH der Wirtschaft Paderborn in Paderborn (Priv. FH),Paderborn,2855745,,
+679,FH der Wirtschaft Paderborn in Mettmann (Priv. FH),Mettmann,2871535,,
+680,"Media University of Applied Sciences Berlin, Campus Köln (Priv. FH)",Köln,2886242,,
+681,FH der Diakonie Bielefeld-Bethel (Kirchl. FH),Bielefeld,2949186,,
+682,"Evang. Hochschule Rheinland-Westfalen-Lippe, Bochum (Kirchl. FH)",Bochum,2947416,,
+684,Kath. Hochschule Nordrhein-Westfalen in Aachen (Kirchl. FH),Aachen,3247449,,
+685,Kath. Hochschule Nordrhein-Westfalen in Köln (Kirchl. FH),Köln,2886242,,
+686,Kath. Hochschule Nordrhein-Westfalen in Münster (Kirchl. FH),Münster,2867543,,
+687,Kath. Hochschule Nordrhein-Westfalen in Paderborn (Kirchl. FH),Paderborn,2855745,,
+689,Technische Hochschule Bingen (FH),Bingen am Rhein,2948825,,
+691,Hochschule Kaiserslautern in Kaiserslautern (FH),Kaiserslautern,2894003,10330,
+692,Hochschule Kaiserslautern in Pirmasens (FH),Pirmasens,2853574,10330,
+693,Hochschule Kaiserslautern in Zweibrücken (FH),Zweibrücken,2803620,10330,
+695,Hochschule Koblenz (FH) in Höhr-Grenzhausen,Höhr-Grenzhausen,2900825,,
+696,Hochschule Koblenz (FH) in Koblenz,Koblenz,2886946,,
+697,Hochschule Koblenz (FH) in Remagen,Remagen,2848335,,
+698,Hochschule für Wirtschaft und Gesellschaft Ludwigshafen (FH),Ludwigshafen am Rhein,2875376,,
+699,Hochschule Mainz (FH),Mainz,2874225,,
+701,Hochschule Trier (FH) in Birkenfeld,Birkenfeld,2948595,10638,
+702,Hochschule Trier (FH) in Idar-Oberstein,Idar-Oberstein,2896753,10638,
+703,Hochschule Trier (FH) in Trier,Trier,2821164,10638,
+704,Hochschule Worms (FH),Worms,2806142,,
+705,Katholische Hochschule Mainz (Kirchl. FH),Mainz,2874225,,
+706,H für Gesellschaftsgestaltung Koblenz (Priv. FH),Koblenz,2886946,,
+707,"CBS International Business School, Campus Mainz (Priv. FH) ",Mainz,2874225,,
+708,IU Internationale Hochschule Erfurt in Mainz (Priv. FH),Mainz,2874225,,
+710,H für Technik und Wirtschaft des Saarlandes Saarbrücken (FH),Saarbrücken,2842647,,
+711,"Deutsche Hochschule für Prävention und Gesundheitsmanagement, Saarbrücken (Priv. FH)",Saarbrücken,2842647,,
+712,H für Ökonomie und Management Essen in Saarbrücken (Priv. FH)  ,Saarbrücken,2842647,,
+714,"H für Technik und Wirtschaft Dresden, Hochschule für angewandte Wissenschaften (FH)",Dresden,2935022,,
+715,"H für Technik, Wirtschaft und Kultur Leipzig, Hochschule für angewandte Wissenschaften (FH)",Leipzig,2879139,10548,Ingenieurwesen|Informatik
+716,"H Mittweida (University of Applied Sciences), Hochschule für angewandte Wissenschaften (FH)",Mittweida,2870318,10640,
+718,"H Zittau/Görlitz in Görlitz, Hochschule für angewandte Wissenschaften (FH)",Görlitz,2918987,10494,
+719,"H Zittau/Görlitz in Zittau, Hochschule für angewandte Wissenschaften (FH)",Zittau,2804008,10494,
+721,"Westsächsische H Zwickau in Reichenbach, Hochschule für angewandte Wissenschaften (FH)",Reichenbach/Vogtland,2849156,,
+722,"Westsächsische H Zwickau in Schneeberg, Hochschule für angewandte Wissenschaften (FH)",Schneeberg,2837470,,
+723,"Westsächsische H Zwickau in Zwickau, Hochschule für angewandte Wissenschaften (FH)",Zwickau,2803560,,
+725,Duale Hochschule Sachsen - Bautzen (FH),Bautzen,2951881,,
+726,Duale Hochschule Sachsen - Breitenbrunn (FH),Breitenbrunn,2944630,,
+727,Duale Hochschule Sachsen - Dresden (FH),Dresden,2935022,,
+728,Duale Hochschule Sachsen - Glauchau (FH),Glauchau,2920020,,
+729,Duale Hochschule Sachsen - Leipzig (FH),Leipzig,2879139,,
+730,Duale Hochschule Sachsen - Plauen (FH),Plauen,2853292,,
+731,Duale Hochschule Sachsen - Riesa (FH),Riesa,2846939,,
+732,"Hochschule Macromedia für angewandte Wissenschaften Potsdam, Campus Leipzig (Priv. FH)",Leipzig,2879139,,
+734,IU Internationale Hochschule Erfurt in Leipzig (Priv. FH),Leipzig,2879139,,
+735,IU Internationale Hochschule Erfurt in Dresden (Priv. FH),Dresden,2935022,,
+736,H für Ökonomie und Management Essen in Leipzig (Priv. FH),Leipzig,2879139,,
+738,SRH University of Applied Sciences Heidelberg in Dresden (Priv. FH),Dresden,2935022,,
+739,SRH University of Applied Sciences Heidelberg in Leipzig (Priv. FH),Leipzig,2879139,,
+741,Evangelische Hochschule Dresden in Dresden (Kirchl. FH),Dresden,2935022,,
+742,Evangelische Hochschule Dresden in Moritzburg (Kirchl. FH),Moritzburg,2869244,,
+743,Fachhochschule Dresden (Priv. FH),Dresden,2935022,,
+746,H Anhalt in Bernburg (FH) ,Bernburg,2950073,10572,
+747,H Anhalt in Dessau (FH) ,Dessau,2937959,10572,
+748,H Anhalt in Köthen (FH) ,Köthen,2885237,10572,
+750,H Harz in Halberstadt (FH),Halberstadt,2911665,,
+751,H Harz in Wernigerode (FH),Wernigerode,2810808,,
+753,H Magdeburg-Stendal in Magdeburg (FH),Magdeburg,2874545,,
+754,H Magdeburg-Stendal in Stendal (FH),Stendal,2827479,,
+755,Hochschule Merseburg (FH),Merseburg,2871736,,
+756,Steinbeis Hochschule in Magdeburg (Priv. FH),Magdeburg,2874545,,
+758,Hochschule Flensburg (FH),Flensburg,2926271,,
+759,"FH Westküste, Heide",Heide,2908032,,
+760,H für Angewandte Wissenschaften Kiel (FH),Kiel,2891122,,
+761,Technische Hochschule Lübeck (FH),Lübeck,2875601,,
+762,Hochschule der Wirtschaft (Nordakademie) Elmshorn (Priv. FH),Elmshorn,2930821,,
+763,FH Wedel (Priv. FH),Wedel,2813464,,
+764,"DHSH - Duale Hochschule Schleswig-Holstein, Kiel (Priv. FH)",Schleswig,2838634,,
+765,IU Internationale Hochschule Erfurt in Lübeck (Priv. FH),Lübeck,2875601,,
+767,FH Erfurt,Erfurt,2929670,,
+768,Ernst-Abbe-Hochschule Jena (FH),Jena,2895044,10413,
+769,Hochschule Nordhausen (FH),Nordhausen,2861982,,
+770,Hochschule Schmalkalden (FH),Schmalkalden,2838059,,
+771,SRH University of Applied Sciences Heidelberg in Gera (Priv. FH),Gera,2921232,,
+773,Duale Hochschule Gera-Eisenach in Eisenach (FH),Eisenach,2931574,,
+774,Duale Hochschule Gera-Eisenach in Gera (FH),Gera,2921232,,
+775,IU Internationale Hochschule Erfurt in Erfurt (Priv. FH) ,Erfurt,2929670,,
+778,FH für öffentliche Verwaltung Kehl (Verw-FH),Kehl,2891951,,Verwaltung
+779,Hochschule Ludwigsburg für öffentliche Verwaltung und Finanzen (Verw-FH)  ,Ludwigsburg,2875392,,Verwaltung
+780,FH für Rechtspflege Schwetzingen (Verw-FH)  ,Schwetzingen,2834240,,Verwaltung
+781,Staatl. H für Polizei Villingen-Schwenningen (Verw-FH)  ,Villingen-Schwenningen,2817220,,Verwaltung
+782,"Hochschule des Bundes für öffentliche Verwaltung, Mannheim",Mannheim,2873891,,Verwaltung
+785,Hochschule für den öffentlichen Dienst in Bayern Standort Fürstenfeldbruck (Polizei) (Verw-FH),Fürstenfeldbruck,2923625,,Verwaltung
+786,Hochschule für den öffentlichen Dienst in Bayern Standort Herrsching (Finanzwesen) (Verw-FH),Herrsching,2905604,,Verwaltung
+787,Hochschule für den öffentlichen Dienst in Bayern Standort Dorfen (Sozialverwaltung) (Verw-FH),Dorfen,2936103,,Verwaltung
+788,Hochschule für den öffentlichen Dienst in Bayern Standort Hof (Allg. Innere Verwaltung) (Verw-FH),Hof,2902768,,Verwaltung
+789,Hochschule für den öffentlichen Dienst in Bayern Standort Kaufbeuren (Finanzwesen) (Verw-FH) ,Kaufbeuren,2892080,,Verwaltung
+790,Hochschule für den öffentlichen Dienst in Bayern Standort München (Archiv- u. Biblioth.) (Verw-FH),München,2867714,,Verwaltung
+791,Hochschule für den öffentlichen Dienst in Bayern Standort Starnberg (Rechtspflege) (Verw-FH),Starnberg,2829457,,Verwaltung
+792,Hochschule für den öffentlichen Dienst in Bayern Standort Sulzbach-Rosenberg (Polizei) (Verw-FH) ,Sulzbach-Rosenberg,2824801,,Verwaltung
+793,Hochschule für den öffentlichen Dienst in Bayern Standort Wasserburg (Sozialverwaltung) (Verw-FH),Wasserburg am Inn,2813755,,Verwaltung
+796,"Hochschule des Bundes für öffentliche Verwaltung, FB Auswärtige Angelegenheiten in Berlin",Berlin,2950159,,Verwaltung
+797,"Hochschule des Bundes für öffentliche Verwaltung, FB Sozialversicherung in Berlin",Berlin,2950159,,Verwaltung
+799,Hochschule der Polizei Brandenburg in Oranienburg (Verw-FH),Oranienburg,2857129,,Verwaltung
+800,FH für Finanzen Brandenburg Königs Wusterhausen (Verw-FH),Königs Wusterhausen,2885732,,Verwaltung
+802,H für öffentliche Verwaltung Bremen (Verw-FH),Bremen,2944388,,Verwaltung
+804,Akademie der Polizei Hamburg (Verw-FH),Hamburg,2911298,,Verwaltung
+805,Norddeutsche Akademie für Finanzen und Steuerrecht Hamburg (Verw-FH),Hamburg,2911298,,Verwaltung
+807,FH für Archivwesen Marburg (Verw-FH),Marburg,2873759,,Verwaltung
+808,Hessische Hochschule für Finanzen und Rechtspflege Rotenburg (Verw-FH),Rotenburg an der Fulda,2844434,,Verwaltung
+810,Hessische Hochschule für öffentliches Management und Sicherheit Wiesbaden in Gießen (Verw-FH),Gießen,2920512,,Verwaltung
+811,Hessische Hochschule für öffentliches Management und Sicherheit Wiesbaden in Kassel (Verw-FH),Kassel,2892518,,Verwaltung
+812,Hessische Hochschule für öffentliches Management und Sicherheit Wiesbaden in Mühlheim (Verw-FH),Mühlheim am Main,2867985,,Verwaltung
+813,Hessische Hochschule für öffentliches Management und Sicherheit Wiesbaden in Wiesbaden (Verw-FH),Wiesbaden,2809346,,Verwaltung
+815,"Hochschule des Bundes für öffentliche Verwaltung, FB Wetterdienst in Langen",Langen,2881279,,Verwaltung
+816,"Hochschule des Bundes für öffentliche Verwaltung, FB Kriminalpolizei in Wiesbaden",Wiesbaden,2809346,,Verwaltung
+817,"Hochschule des Bundes für öffentl. Verwaltung, FB Landwirtschaftliche Sozialversicherung in Kassel",Kassel,2892518,,Verwaltung
+819,"FH für öffentliche Verwaltung, Polizei und Rechtspflege in Güstrow (Verw-FH)",Güstrow,2913433,,Verwaltung
+821,Norddeutsche Hochschule für Rechtspflege Hildesheim (Verw-FH),Hildesheim,2904789,,Verwaltung
+822,"Kommunale H für Verwaltung in Niedersachsen, Hannover (Priv. Verw-FH)",Hannover,2910831,,Verwaltung
+824,H der Justiz NW in Bad Münstereifel (Verw-FH),Bad Münstereifel,2953398,,Verwaltung
+825,Hochschule für Finanzen Nordrhein-Westfalen in Nordkirchen (Verw-FH),Nordkirchen,2861923,,Verwaltung
+827,Hochschule für Polizei und öffentliche Verwaltung NW in Aachen (Verw-FH),Aachen,3247449,,Verwaltung
+828,Hochschule für Polizei und öffentliche Verwaltung NW in Bielefeld (Verw-FH),Bielefeld,2949186,,Verwaltung
+829,Hochschule für Polizei und öffentliche Verwaltung NW in Duisburg (Verw-FH),Duisburg,2934691,,Verwaltung
+830,Hochschule für Polizei und öffentliche Verwaltung NW in Gelsenkirchen (Verw-FH),Gelsenkirchen,2921466,,Verwaltung
+831,Hochschule für Polizei und öffentliche Verwaltung NW in Hagen (Verw-FH),Hagen,2912621,,Verwaltung
+832,Hochschule für Polizei und öffentliche Verwaltung NW in Köln (Verw-FH),Köln,2886242,,Verwaltung
+833,Hochschule für Polizei und öffentliche Verwaltung NW in Münster (Verw-FH),Münster,2867543,,Verwaltung
+834,Hochschule für Polizei und öffentliche Verwaltung NW in Dortmund (Verw-FH),Dortmund,2935517,,Verwaltung
+836,"Hochschule des Bundes für öffentliche Verwaltung, FB Allgemeine innere Verwaltung in Brühl",Brühl,2943320,,Verwaltung
+837,"Hochschule des Bundes für öffentliche Verwaltung, FB Finanzen in Münster",Münster,2867543,,Verwaltung
+839,Hochschule für Finanzen Rheinland-Pfalz (HFin) in Edenkoben (Verw-FH),Edenkoben,2933410,,Verwaltung
+840,Hochschule der Deutschen Bundesbank Hachenburg (Verw-FH),Hachenburg,2912921,,Verwaltung
+841,"Hochschule für öffentliche Verwaltung Rheinland-Pfalz (HöV), Mayen",Mayen,2872649,,Verwaltung
+842,Hochschule der Polizei Rheinland-Pfalz in Büchenbeuren (Verw-FH),Büchenbeuren,2942559,,Verwaltung
+844,FH für Verwaltung Saarbrücken (Verw-FH),Saarbrücken,2842647,,Verwaltung
+846,Hochschule Meißen (FH) und Fortbildungszentrum (Verw-FH),Meißen,2872155,,Verwaltung
+848,H der Sächsischen Polizei (FH) in Rothenburg/OL. (Verw-FH),Rothenburg,2844062,,Verwaltung
+849,H der Sächsischen Polizei (FH) in Bautzen (Verw-FH) ,Bautzen,2951881,,Verwaltung
+851,"FH Polizei Sachsen-Anhalt, Aschersleben (Verw-FH)  ",Aschersleben,2955168,,Verwaltung
+854,FH für Verwaltung und Dienstleistung Altenholz in Altenholz (Verw-FH),Altenholz,2957588,,Verwaltung
+855,FH für Verwaltung und Dienstleistung Altenholz in Reinfeld (Verw-FH),Reinfeld,2848811,,Verwaltung
+856,"Hochschule des Bundes für öffentliche Verwaltung, Lübeck",Lübeck,2875601,,Verwaltung
+858,Thüringer FH für öffentliche Verwaltung Gotha (Verw-FH)  ,Gotha,2918752,,Verwaltung

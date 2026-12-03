@@ -142,5 +142,21 @@
       "GV_2025.xlsx": "5bfb8b7a5ce0dc65988ff30b28146ec2f08dd0b29756c9c8c427cbd7baa00e79"
     },
     "missing_cells": {}
+  },
+  {
+    "file": "tables/universities.json",
+    "rows": 687,
+    "provider": "Destatis / GeoNames / DFG Förderatlas",
+    "observation": "WS 2025/26; DFG 2020–2022",
+    "source": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410267005.xlsx?__blob=publicationFile&v=3",
+    "checked": "2026-12-03",
+    "sha256": "a55440167b38dc43e2039e1f9dead022a78145cf297209348178e3029d9b8b9e",
+    "input_sha256": {
+      "stud.xlsx": "fe9ba8847e855764e3c05307f214096d97f5d73fadc2f7c780e6ee93dd7f9877",
+      "DE.zip": "ba859308fbe6c5bf2037d29cae8afd50e3cf6262c98106fd64cbb50d41505826",
+      "dataset.csv": "b2466b39557ae222b7206e194da372704c8a9f5881a617959c91f22559aa7237",
+      "university_locations.csv": "400d2287ca1bb7d1051dc2f99ae84267a39d15e5ff56e6d3b6820fcd1c490986"
+    },
+    "missing_cells": {}
   }
 ]

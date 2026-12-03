@@ -31,6 +31,34 @@
           />
         </div>
 
+        <fieldset class="space-y-2 rounded-xl border p-3 text-sm">
+          <legend class="px-1 font-semibold">Hochschulen</legend>
+          <div class="grid gap-2 sm:grid-cols-2">
+            <label>Fachprofil
+              <select class="mt-1 w-full rounded border p-2" :value="modelValue.university_field || ''" @change="update({ university_field: ($event.target as HTMLSelectElement).value || null })">
+                <option value="">Alle</option><option v-for="f in fields" :key="f">{{ f }}</option>
+              </select>
+            </label>
+            <label>Hochschulart
+              <select class="mt-1 w-full rounded border p-2" :value="modelValue.university_kind || ''" @change="update({ university_kind: ($event.target as HTMLSelectElement).value || null })">
+                <option value="">Alle</option><option v-for="k in kinds" :key="k">{{ k }}</option>
+              </select>
+            </label>
+            <label>Max. Luftlinie (km)
+              <input type="number" min="1" max="500" class="mt-1 w-full rounded border p-2" :value="modelValue.university_km ?? ''"
+                :placeholder="modelValue.university_field || modelValue.university_kind || modelValue.university_top ? '30' : 'Offen'" @change="setInteger('university_km', $event)">
+            </label>
+            <label>DFG-Rang bis
+              <input type="number" min="1" max="113" placeholder="Offen" class="mt-1 w-full rounded border p-2" :value="modelValue.university_top ?? ''" @change="setInteger('university_top', $event)">
+            </label>
+          </div>
+          <p class="text-xs leading-5 text-slate-600">Fach, Art oder Rang setzen ohne eigene Angabe 30 km voraus. Nur erfasste Profile zählen. Die Fächer sind unvollständig. Der DFG-Gesamtrang misst Forschungsförderung 2020–22 unter 113 Einrichtungen.</p>
+          <label class="block">Nähe gewichten · {{ modelValue.university_weight }}/5
+            <input type="range" min="0" max="5" class="w-full" :value="modelValue.university_weight" @change="update({ university_weight: Number(($event.target as HTMLInputElement).value) })">
+          </label>
+          <p class="text-xs text-slate-600">Optional für die Sortierung. 100 Punkte am Hochschulort, je Kilometer Luftlinie ein Punkt weniger, ab 100 km null.</p>
+        </fieldset>
+
         <fieldset class="rounded-xl border p-3">
           <legend class="px-1 text-sm font-semibold">Einwohnerzahl · 31.12.2025</legend>
           <div class="grid grid-cols-2 gap-3">
@@ -38,7 +66,7 @@
               <input type="number" step="1" :min="field.key === 'population_max' ? modelValue.population_min ?? 0 : 0"
                 :max="field.key === 'population_min' ? modelValue.population_max ?? undefined : undefined"
                 :value="modelValue[field.key] ?? ''" placeholder="Offen" class="mt-1 w-full rounded border p-2"
-                @change="setPopulation(field.key, $event)">
+                @change="setInteger(field.key, $event)">
             </label>
           </div>
         </fieldset>
@@ -102,6 +130,7 @@
 </template>
 
 <script setup lang="ts">
+import { fields, kinds, universityDefaults } from '~/utils/universities'
 import StateSelect from '~/components/StateSelect.vue'
 import type { FinderPreferences } from '~/composables/usePreferenceQuery'
 import { recommendationCategories, type MinScoreKey } from '~/utils/recommendationConfig'
@@ -134,7 +163,7 @@ const populationFields = [
   { key: 'population_max', label: 'Höchstens' }
 ] as const
 
-function setPopulation(key: 'population_min' | 'population_max', event: Event) {
+function setInteger(key: 'population_min' | 'population_max' | 'university_km' | 'university_top', event: Event) {
   const input = event.target as HTMLInputElement
   if (!input.reportValidity()) {
     input.value = String(props.modelValue[key] ?? '')
@@ -146,6 +175,7 @@ function setPopulation(key: 'population_min' | 'population_max', event: Event) {
 function resetFilters() {
   update({
     state_code: null,
+    ...universityDefaults,
     population_min: null,
     population_max: null,
     min_climate_score: null,

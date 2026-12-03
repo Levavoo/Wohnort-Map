@@ -9,6 +9,7 @@ from app.models.region import Region
 from app.models.score import RegionScoreSnapshot
 from app.repositories.region_repository import RegionRepository
 from app.schemas.recommendation import RecommendationInput
+from app.services import universities
 from app.services.regional_context import population_in_range, population_key, population_register
 from app.services.scoring import CATEGORY_LABELS, ScoringService
 
@@ -71,6 +72,13 @@ def build_match_map(session: Session, preferences: RecommendationInput) -> dict:
     for region, snapshot in session.exec(statement):
         registered = population_register().get(population_key(region.ars))
         status, score, reasons = assess(snapshot, preferences, region.population, registered)
+        if universities.active(preferences):
+            result, km, note = universities.evaluate(region, preferences)
+            reasons.append(note)
+            if result == "failed" or (result == "unknown" and status == "matched"):
+                status = result
+            if snapshot is not None:
+                score = universities.blend(score, km, preferences)
         counts[region.state_code][status] += 1
         if state:
             geometry = geometries.get(region.ars)

@@ -310,6 +310,9 @@
         :climate-stations="detail.climate_stations" :selected-climate-station-id="selectedClimateStationId" />
     </div>
 
+    <NearbyUniversities v-if="detail.region.centroid_lat != null && detail.region.centroid_lon != null"
+      :lat="detail.region.centroid_lat" :lon="detail.region.centroid_lon" />
+
     <div class="rounded-xl border border-slate-200 bg-white p-6">
       <h2 class="text-lg font-semibold">Berechnung und Datenbasis</h2>
       <p class="mt-2 text-sm text-slate-600">

@@ -32,6 +32,8 @@ def build_reason(category_scores: dict[str, float], preferences: RecommendationI
         "oepnv": preferences.oepnv_weight,
     }
     positive_weights = {key: weight for key, weight in weight_map.items() if weight > 0}
+    if not positive_weights and preferences.university_weight:
+        return "Nur die Hochschulnähe ist gewichtet."
     if not positive_weights:
         return "Alle Gewichte waren 0, daher ergibt sich ein neutraler Gesamtscore von 0."
 

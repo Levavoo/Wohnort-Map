@@ -22,6 +22,12 @@ class RecommendationInput(BaseModel):
     min_oepnv_score: float | None = Field(default=None, ge=0, le=100)
     coverage_min: float | None = Field(default=None, ge=0, le=100)
 
+    university_km: int | None = Field(default=None, ge=1, le=500)
+    university_weight: int = Field(default=0, ge=0, le=5)
+    university_top: int | None = Field(default=None, ge=1, le=113)
+    university_field: Literal["Tiermedizin", "Verwaltung", "Recht", "Ingenieurwesen", "Informatik", "Humanmedizin", "Wirtschaft", "Kunst und Musik", "Pädagogik", "Theologie"] | None = None
+    university_kind: Literal["Universitäten", "Fachhochschulen", "Kunsthochschulen", "Pädagogische Hochschulen", "Theologische Hochschulen", "Verwaltungsfachhochschulen"] | None = None
+
     population_min: int | None = Field(default=None, ge=0)
     population_max: int | None = Field(default=None, ge=0)
 

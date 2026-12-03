@@ -1,3 +1,4 @@
+import { fields, kinds, universityDefaults } from '~/utils/universities'
 import type { RecommendationInput } from '~/types/api'
 import { finderPresetMap, type FinderPresetKey } from '~/utils/finderPresets'
 import { recommendationCategories, type MinScoreKey } from '~/utils/recommendationConfig'
@@ -67,6 +68,7 @@ export const DEFAULT_PREFERENCES: RecommendationInput = {
   min_amenities_score: null,
   min_landuse_score: null,
   min_oepnv_score: null,
+  ...universityDefaults,
   population_min: null,
   population_max: null,
   coverage_min: null
@@ -150,6 +152,15 @@ export function parsePreferenceQuery(
     const value = Number(raw)
     parsed[key] = raw && /^\d+$/.test(raw) && Number.isSafeInteger(value) ? value : null
   }
+  const field = firstQueryValue(query.university_field)
+  const kind = firstQueryValue(query.university_kind)
+  parsed.university_field = field && fields.includes(field) ? field : null
+  parsed.university_kind = kind && kinds.includes(kind) ? kind : null
+  for (const key of ['university_km', 'university_top'] as const) {
+    const value = Number(firstQueryValue(query[key]))
+    parsed[key] = Number.isInteger(value) && value >= 1 && value <= (key === 'university_km' ? 500 : 113) ? value : null
+  }
+  parsed.university_weight = clampWeight(firstQueryValue(query.university_weight), 0)
   parsed.coverage_min = clampNullableScore(firstQueryValue(query.coverage))
   const rawStateCode = firstQueryValue(query.state)
   parsed.state_code = rawStateCode && rawStateCode.trim() ? rawStateCode.trim() : null
@@ -179,6 +190,9 @@ export function buildPreferenceQuery(input: FinderPreferences | RecommendationIn
     if (input[key] != null) query[key] = String(input[key])
   }
 
+  for (const key of Object.keys(universityDefaults) as (keyof typeof universityDefaults)[]) {
+    if (input[key]) query[key] = String(input[key])
+  }
   if (input.coverage_min !== null) {
     query.coverage = String(input.coverage_min)
   }
@@ -208,6 +222,11 @@ export function buildRecommendationPayload(input: FinderPreferences | Recommenda
     min_amenities_score: input.min_amenities_score,
     min_landuse_score: input.min_landuse_score,
     min_oepnv_score: input.min_oepnv_score,
+    university_field: input.university_field,
+    university_kind: input.university_kind,
+    university_top: input.university_top,
+    university_km: input.university_km,
+    university_weight: input.university_weight,
     population_min: input.population_min,
     population_max: input.population_max,
     coverage_min: input.coverage_min
@@ -216,6 +235,10 @@ export function buildRecommendationPayload(input: FinderPreferences | Recommenda
 
 export function activeFilterTags(input: FinderPreferences | RecommendationInput, stateName: string): string[] {
   const tags: string[] = []
+  if (input.university_field || input.university_kind || input.university_top || input.university_km) {
+    tags.push([input.university_kind || 'Hochschulen', input.university_field, input.university_top && 'DFG Top ' + input.university_top, 'bis ' + (input.university_km ?? 30) + ' km'].filter(Boolean).join(' · '))
+  }
+  if (input.university_weight) tags.push('Hochschulnähe ' + input.university_weight + '/5')
   if (input.population_min != null) tags.push(`Ab ${input.population_min.toLocaleString('de-DE')} Einwohner`)
   if (input.population_max != null) tags.push(`Bis ${input.population_max.toLocaleString('de-DE')} Einwohner`)
 

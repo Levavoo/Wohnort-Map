@@ -60,3 +60,24 @@ Die Tabellen sind vorbereitete Quelldaten, die direkt gelesen werden können. Ih
 Die Konstanten stammen aus dem [Immobilienmarktbericht Deutschland 2025](https://redaktion-akoga.niedersachsen.de/download/224020), Abb. 4-56 und 4-196, und dem [Verbraucherpreisindex 61111-0001](https://genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0001). Gemeinsames Endjahr ist 2024. Beim Aktualisieren auch Zeitfenster und Beschriftungen anpassen.
 
 Marktgebiete werden über die ersten fünf Stellen der auf neun Ziffern ergänzten Subkreis-ID dem Kreis zugeordnet. Bei mehreren Teilgebieten wählt der Nutzer das Gebiet. Historische Teilgebiete werden nur bei gleicher ID und gleicher Bezeichnung übernommen. Auch dann können Grenzen und Marktsegmente variieren. Für Hanau gilt der frühere Main-Kinzig-Kreis. Preisgrenzen sind offen nach oben oder schließen die Obergrenze aus. Länderwerte begrenzen den ungewichteten Median der jeweiligen Marktgebiete. Die Spannen für Veränderungen folgen aus dem Verhältnis der jeweils entgegengesetzten Preisgrenzen. Sie beschreiben mögliche Werte und sind keine statistischen Konfidenzintervalle.
+
+## Hochschulen · Ergänzung vom 3. Dezember 2026
+
+Der Finder, die Ergebniskarte und die Ortsprofile verwenden `tables/universities.json` über `GET /api/v1/universities`. Nach einem Update das Backend neu starten. Ein Datenbankimport entfällt.
+
+- [Statistisches Bundesamt, Studierende an Hochschulen, WS 2025/26](https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bildung-Forschung-Kultur/Hochschulen/Publikationen/Downloads-Hochschulen/statistischer-bericht-studierende-hochschulen-endg-2110410267005.xlsx?__blob=publicationFile&v=3), Tabelle csv-21311-12, bearbeitet. 687 Standortmeldungen in allen 16 Ländern. Teilmeldungen ersetzen die jeweilige Summe. Eine Meldung kann eine ganze Hochschule, einen Teilstandort oder Fernstudierende umfassen. Die zwei nur auf Kreisebene gemeldeten Einträge der LMU (4.070) und TH Deggendorf (1.547) fehlen auf der Karte. Zusammen mit den 2.858.543 erfassten Studierenden ergibt sich die Bundessumme.
+- Ortsreferenzen nach [GeoNames DE](https://download.geonames.org/export/dump/DE.zip), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), ausgewählt und mit Meldungen verknüpft. 289 Punkte. Die Luftlinie vom Gemeindemittelpunkt berücksichtigt auch Hochschulorte in anderen Bundesländern. Abweichungen zur Campusadresse und Pendelzeit sind möglich.
+- Fachprofile in `university_locations.csv` sind redaktionelle Orientierungshilfen aus Hochschulart und ausgewählten bekannten Fachangeboten. 235 der 687 Meldungen haben mindestens ein Fachprofil. Fehlende Tags und Ränge schließen Einrichtungen bei entsprechendem Filter aus. Aktuelle Studiengänge und ihren konkreten Standort bitte im [Hochschulkompass](https://www.hochschulkompass.de/) prüfen.
+- [DFG-Förderatlas 2024, Web-7](https://foerderatlas.dfg.de/daten/dfg-bewilligungen-fuer-2020-bis-2022-nach-hochschulen-und-fachgebieten-2/), [Datentabelle](https://datawrapper.dwcdn.net/SkWL7/1/dataset.csv). Eigene Rangberechnung nach absoluten Bewilligungen 2020–2022 unter 113 einzeln ausgewiesenen Einrichtungen. Gleiche veröffentlichte Beträge teilen den Rang. Fachränge beziehen sich je Gebiet auf positive Beträge. Sammelzeilen entfallen. Der Gesamtrang umfasst auch weitere Förderbereiche. Verbundzuordnungen der DFG bleiben erhalten. Alle zugeordneten Standorte teilen den Hochschulrang. Größe und Forschungsintensität beeinflussen die Position. Lehrqualität und einzelne Studiengänge lassen sich daraus nicht ableiten.
+
+Ohne Hochschulwünsche bleibt die Sortierung unverändert. Art, Fach und DFG-Gesamtrang müssen auf dieselbe Meldung zutreffen. Ohne expliziten Radius gilt für diese Filter 30 km. Reine Gewichtung setzt keine Entfernungsgrenze. Nähe ergibt max(0, 100 − Luftlinie in km). Der Finder mittelt diesen Wert mit dem bisherigen Profilwert, gewichtet mit dem Nähegewicht und der Summe der bisherigen Gewichte. Die Karte nutzt dieselbe Berechnung. Fehlende Wohnortkoordinaten verhindern eine Distanzprüfung.
+
+### Daten neu erzeugen
+
+Mit Python und openpyxl im Ressourcenordner ausführen.
+
+```sh
+python build_universities.py stud.xlsx DE.zip dataset.csv
+```
+
+Die Eingabedateien entsprechen den drei oben verlinkten Downloads. Die Zuordnungstabelle ist an diese Destatis-Ausgabe gebunden. Bei einer neuen Ausgabe Zeilen, Standorte, Fächer und DFG-IDs erneut prüfen, die Summen abgleichen und Manifest sowie Tests aktualisieren. GeoNames aktualisiert seinen Download laufend. Die Prüfsummen dokumentieren den verwendeten Stand.

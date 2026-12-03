@@ -13,6 +13,7 @@ from app.schemas.recommendation import (
     RecommendationItem,
     RecommendationResponse,
 )
+from app.services import universities
 from app.services.explanations import build_reason
 from app.services.regional_context import eligible_municipalities
 
@@ -672,10 +673,25 @@ class ScoringService:
                 },
                 coverage_min=preferences.coverage_min,
                 urbanity_boost=preferences.preset == URBAN_PRESET_KEY,
-                limit=repository_limit,
+                limit=None if universities.active(preferences) else repository_limit,
             )
-            if preferences.state_code is None:
-                rows = self._select_nationwide_rows(rows, limit)
+        university_matches = {}
+        if universities.active(preferences):
+            for region, _snapshot in rows:
+                status, km, note = universities.evaluate(region, preferences)
+                if status == "matched":
+                    university_matches[region.ars] = (km, note)
+            rows = [row for row in rows if row[0].ars in university_matches]
+            if preferences.university_weight:
+                def adjusted(row):
+                    region, snapshot = row
+                    scores = {k: getattr(snapshot, "score_" + k) for k in weights}
+                    coverage = {k: getattr(snapshot, "coverage_" + k) for k in weights}
+                    base = self.weighted_total(scores, preferences, coverage, region.population)
+                    return universities.blend(base, university_matches[region.ars][0], preferences)
+                rows.sort(key=adjusted, reverse=True)
+        if not include_ars:
+            rows = self._select_nationwide_rows(rows, limit) if preferences.state_code is None else rows[:limit]
 
         items: list[RecommendationItem] = []
         for region, snapshot in rows:
@@ -714,7 +730,7 @@ class ScoringService:
                     centroid_lat=region.centroid_lat,
                     centroid_lon=region.centroid_lon,
                     score_total=self.coverage_adjusted_total(category_scores, coverage),
-                    score_profile=total,
+                    score_profile=universities.blend(total, university_matches.get(region.ars, (None, ""))[0], preferences),
                     score_climate=snapshot.score_climate,
                     score_air=snapshot.score_air,
                     score_safety=snapshot.score_safety,
@@ -729,7 +745,7 @@ class ScoringService:
                     coverage_amenities=snapshot.coverage_amenities,
                     coverage_landuse=snapshot.coverage_landuse,
                     coverage_oepnv=snapshot.coverage_oepnv,
-                    reason=build_reason(category_scores, preferences),
+                    reason=(build_reason(category_scores, preferences) + " " + university_matches.get(region.ars, (None, ""))[1]).strip(),
                 )
             )
 
@@ -778,6 +794,17 @@ class ScoringService:
                 indicators=indicators,
                 coverage=coverage,
             )
+            if preferences.university_weight:
+                km, note = university_matches[item.ars]
+                proximity = max(0, 100 - km)
+                base = self.weighted_total(category_scores, preferences, coverage, row.population)
+                weight = preferences.university_weight
+                calculation_details.append(note)
+                calculation_details.append(f"Hochschulnähe: {proximity:.2f} Punkte mit Gewicht {weight}.")
+                score_formula = (
+                    f"Profilscore = ({base:.2f} × {sum(weights.values())} + "
+                    f"{proximity:.2f} × {weight}) / {sum(weights.values()) + weight}"
+                )
             item.score_formula = score_formula
             item.calculation_details = calculation_details
             item.indicators = indicators

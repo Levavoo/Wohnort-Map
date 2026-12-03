@@ -36,6 +36,11 @@ export interface RecommendationInput {
   min_amenities_score: number | null
   min_landuse_score: number | null
   min_oepnv_score: number | null
+  university_field: string | null
+  university_kind: string | null
+  university_top: number | null
+  university_km: number | null
+  university_weight: number
   population_min: number | null
   population_max: number | null
   coverage_min: number | null
