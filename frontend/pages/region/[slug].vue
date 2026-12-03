@@ -28,6 +28,7 @@
 
     <nav aria-label="Themen im Ortsprofil" class="flex flex-wrap gap-2">
       <a href="#bevoelkerung" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Bevölkerung</a>
+      <a v-if="detail.settlement" href="#markt" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Preise &amp; Trends</a>
       <a v-if="detail.settlement" href="#kreisdaten" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Kriminalität &amp; Wirtschaft</a>
       <a href="#klima" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Klima</a>
       <a href="#flaechen" class="rounded-md border bg-white px-3 py-1.5 text-sm text-sky-800 hover:underline">Flächen</a>
@@ -77,6 +78,8 @@
         Für diese Gemeinde sind aktuell keine zusammengefassten Demografie-Daten verfügbar.
       </p>
     </div>
+
+    <MarketHistory v-if="detail.settlement" :ars="detail.region.ars" />
 
     <DistrictInsights v-if="detail.settlement" :data="detail.settlement" />
 

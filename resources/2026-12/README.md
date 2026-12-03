@@ -47,3 +47,16 @@ Quellenangabe für Flächenerhebung und Gemeindeverzeichnis: Statistische Ämter
 | municipal_land_use_2024.csv | 10.754 Gemeinde-Referenzzeilen; Wald, Landwirtschaft und Verkehr bei 6.525 Gemeinden belegt, beide zusätzlichen SuV-Maße bei 396. Kein flächendeckender Ersatz für alle fünf Gemeindewerte. |
 
 Die Tabellen sind vorbereitete Quelldaten, die direkt gelesen werden können. Ihre Anzeige in der Web-App fällt in die späteren Karten- und UI-Schritte. manifest.json enthält Dateiprüfsummen, Rohdaten-Prüfsummen, Beobachtungsstände und fehlende Werte. Der Eintrag für die Gemeindedaten führt die erfolgreich abgerufenen regionalen Teilbestände einzeln auf. Fehlende Abrufe wurden durch Zugriffs- und Größenbeschränkungen des amtlichen Dienstes beziehungsweise der Arbeitsumgebung begrenzt. Es wurden keine Kreisdurchschnitte auf Gemeindeebene kopiert.
+
+## Zeitreihen im Ortsprofil
+
+`build_trends.py` erzeugt `frontend/public/market-history.json`. Eingaben in dieser Reihenfolge:
+
+- [AK OGA 2021](https://redaktion-akoga.niedersachsen.de/download/202358), Karten 4-58 und 4-229, Berichtsjahr 2020.
+- [AK OGA 2023](https://redaktion-akoga.niedersachsen.de/download/224078), Karten 4-55 und 4-210, Berichtsjahre 2021–2022.
+- [AK OGA 2025](https://redaktion-akoga.niedersachsen.de/download/224079), Karten 4-55 und 4-199, Berichtsjahre 2023–2024.
+- [VGR der Länder](https://www.statistikportal.de/sites/default/files/2026-11/vgrdl_r2b3_bs2025_1.xlsx), Tabellen 2.4 und 3 für Deutschland, Länder und Kreise.
+
+Die Konstanten stammen aus dem [Immobilienmarktbericht Deutschland 2025](https://redaktion-akoga.niedersachsen.de/download/224020), Abb. 4-56 und 4-196, und dem [Verbraucherpreisindex 61111-0001](https://genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0001). Gemeinsames Endjahr ist 2024. Beim Aktualisieren auch Zeitfenster und Beschriftungen anpassen.
+
+Marktgebiete werden über die ersten fünf Stellen der auf neun Ziffern ergänzten Subkreis-ID dem Kreis zugeordnet. Bei mehreren Teilgebieten wählt der Nutzer das Gebiet. Historische Teilgebiete werden nur bei gleicher ID und gleicher Bezeichnung übernommen. Auch dann können Grenzen und Marktsegmente variieren. Für Hanau gilt der frühere Main-Kinzig-Kreis. Preisgrenzen sind offen nach oben oder schließen die Obergrenze aus. Länderwerte begrenzen den ungewichteten Median der jeweiligen Marktgebiete. Die Spannen für Veränderungen folgen aus dem Verhältnis der jeweils entgegengesetzten Preisgrenzen. Sie beschreiben mögliche Werte und sind keine statistischen Konfidenzintervalle.
