@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from sqlalchemy import JSON, Column, UniqueConstraint
+from sqlalchemy import JSON, Column, DateTime, UniqueConstraint
 from sqlmodel import Field, SQLModel
 
 
@@ -33,4 +33,4 @@ class RegionScoreSnapshot(SQLModel, table=True):
     coverage_landuse: float = Field(default=0.0)
     coverage_oepnv: float = Field(default=0.0)
     explanation_json: dict = Field(default_factory=dict, sa_column=Column(JSON))
-    updated_at: datetime = Field(default_factory=datetime.utcnow)
+    updated_at: datetime = Field(sa_type=DateTime, default_factory=datetime.utcnow)

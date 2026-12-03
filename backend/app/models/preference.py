@@ -1,5 +1,6 @@
 from datetime import datetime
 
+from sqlalchemy import DateTime
 from sqlmodel import Field, SQLModel
 
 
@@ -15,4 +16,4 @@ class UserPreferenceSession(SQLModel, table=True):
     landuse_weight: int = 0
     oepnv_weight: int = 0
     urban_preference: int | None = None
-    created_at: datetime = Field(default_factory=datetime.utcnow)
+    created_at: datetime = Field(sa_type=DateTime, default_factory=datetime.utcnow)

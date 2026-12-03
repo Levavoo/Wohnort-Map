@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from sqlalchemy import UniqueConstraint
+from sqlalchemy import DateTime, UniqueConstraint
 from sqlmodel import Field, SQLModel
 
 
@@ -30,4 +30,4 @@ class RegionIndicatorValue(SQLModel, table=True):
     raw_value: float
     normalized_value: float
     quality_flag: str = Field(default="ok")
-    updated_at: datetime = Field(default_factory=datetime.utcnow)
+    updated_at: datetime = Field(sa_type=DateTime, default_factory=datetime.utcnow)

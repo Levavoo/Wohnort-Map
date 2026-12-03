@@ -85,6 +85,8 @@ let points: Leaflet.LayerGroup | undefined
 let airports: Airport[] | undefined
 let request = 0
 let layerRequest = 0
+const amenityRequests = new Map<string, ReturnType<typeof fetchAmenityPois>>()
+watch(town, () => amenityRequests.clear())
 
 function fill(p: Town | State) {
   if (p.status === 'failed') return '#94a3b8'
@@ -156,24 +158,33 @@ async function drawPoints() {
     L.circleMarker([lat, lon], { pane: 'markerPane', radius: 5, color: '#fff', weight: 1, fillColor: color, fillOpacity: 1 })
       .bindTooltip(label(title)).addTo(points!)
   }
-  const tasks = amenities.filter(a => selected && enabled.value.includes(a.key)).map(async a => {
+  for (const a of amenities) {
+    if (!selected || !enabled.value.includes(a.key)) continue
     try {
-      const data = await fetchAmenityPois(selected!.ars, a.key)
+      let request = amenityRequests.get(a.key)
+      if (!request) {
+        request = fetchAmenityPois(selected.ars, a.key)
+        amenityRequests.set(a.key, request)
+      }
+      const data = await request
       if (ticket !== layerRequest) return
       counts.value[a.key] = data.features.length
       for (const f of data.features) {
         const xy = f.geometry.coordinates
         if (Array.isArray(xy) && f.geometry.type === 'Point') marker(xy[1], xy[0], String(f.properties.name || a.label), a.color)
       }
-    } catch { errors.push(a.label) }
-  })
-  if (showAirports.value) tasks.push((async () => {
+    } catch {
+      if (ticket !== layerRequest) return
+      amenityRequests.delete(a.key)
+      errors.push(a.label)
+    }
+  }
+  if (showAirports.value) {
     try {
       airports ??= await $fetch<Airport[]>('/scheduled-airports.json')
       if (ticket === layerRequest) for (const a of airports) marker(a.lat, a.lon, `Linienflughafen · ${a.name} ${a.iata}`, '#0f172a')
     } catch { errors.push('Linienflughäfen') }
-  })())
-  await Promise.all(tasks)
+  }
   if (ticket === layerRequest && errors.length) layerMessage.value = 'Laden fehlgeschlagen: ' + errors.join(', ')
 }
 

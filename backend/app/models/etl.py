@@ -1,5 +1,6 @@
 from datetime import datetime
 
+from sqlalchemy import DateTime
 from sqlmodel import Field, SQLModel
 
 
@@ -11,8 +12,8 @@ class EtlRun(SQLModel, table=True):
     status: str = Field(index=True, default="running")
     rows_written: int | None = None
     error_message: str | None = None
-    started_at: datetime = Field(default_factory=datetime.utcnow, index=True)
-    finished_at: datetime | None = None
+    started_at: datetime = Field(sa_type=DateTime, default_factory=datetime.utcnow, index=True)
+    finished_at: datetime | None = Field(default=None, sa_type=DateTime)
 
 
 class EtlRunSource(SQLModel, table=True):
