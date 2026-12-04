@@ -1,5 +1,6 @@
 """Run from an empty build folder after preparing the review snapshot and SPA."""
 
+import hashlib
 import os
 import shutil
 import subprocess
@@ -72,6 +73,36 @@ subprocess.run(
         "Wohnort-Map.exe",
         "launcher.go",
     ],
+    env=dict(os.environ, GOOS="windows", GOARCH="amd64", CGO_ENABLED="0"),
+    check=True,
+)
+
+# Also produce a repository layout. Keep the standalone executable above intact.
+bundle = Path("repository")
+parts = bundle / "desktop" / "runtime"
+parts.mkdir(parents=True, exist_ok=True)
+for old in parts.glob("part-[0-9][0-9]"):
+    old.unlink()
+data = Path("payload.zip").read_bytes()
+size = 3_000_000
+if len(data) > size * 100:
+    raise ValueError("Runtime exceeds the two-digit part format")
+for index, start in enumerate(range(0, len(data), size)):
+    (parts / f"part-{index:02}").write_bytes(data[start : start + size])
+(parts / ".gitattributes").write_text("part-* binary\n", encoding="ascii")
+shutil.copyfile(HERE / "launcher.go", bundle / "launcher.go")
+(bundle / "payload.zip").write_bytes(b"")
+subprocess.run(
+    [
+        "go",
+        "build",
+        "-trimpath",
+        "-ldflags=-s -w -X main.runtimeSHA=" + hashlib.sha256(data).hexdigest(),
+        "-o",
+        "Wohnort-Map.exe",
+        "launcher.go",
+    ],
+    cwd=bundle,
     env=dict(os.environ, GOOS="windows", GOARCH="amd64", CGO_ENABLED="0"),
     check=True,
 )

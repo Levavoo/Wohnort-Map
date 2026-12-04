@@ -1,6 +1,8 @@
 # Wohnort-Kompass
 
-[Windows-Start per Doppelklick, Datenumfang und Paketbau](desktop/README.md)
+**Windows 10/11 (x64)** · Nach `git pull --ff-only` die Datei [Wohnort-Map.exe](Wohnort-Map.exe) im Projektordner doppelklicken. Die EXE zusammen mit dem Ordner `desktop/runtime` im Repository lassen. Der Finder öffnet sich im Standardbrowser. Das Konsolenfenster offen lassen und zum Beenden dort Strg+C drücken.
+
+Die unsignierte Vorschau enthält lokale Bewertungen für 4.955 von 10.981 Gemeinden. Karten und zusätzliche Ortsdetails benötigen Internet. Die EXE ist ein separater Build und muss bei Änderungen neu erstellt werden. [Datenumfang und Paketbau](desktop/README.md)
 
 [Aktualisierte Datenquellen, neun CSV-Tabellen und Gebietsstände (Dezember 2026)](resources/2026-12/README.md)
 

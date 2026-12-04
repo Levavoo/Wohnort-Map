@@ -4,6 +4,7 @@ package main
 import (
 	"archive/zip"
 	"bytes"
+	"crypto/sha256"
 	_ "embed"
 	"fmt"
 	"io"
@@ -15,6 +16,34 @@ import (
 
 //go:embed payload.zip
 var payload []byte
+
+// Set at build time only for the repository version.
+var runtimeSHA string
+
+func loadRuntime(exe string) ([]byte, error) {
+	if runtimeSHA == "" {
+		return payload, nil
+	}
+	dir := filepath.Join(filepath.Dir(exe), "desktop", "runtime")
+	entries, err := os.ReadDir(dir)
+	if err != nil {
+		return nil, fmt.Errorf("desktop/runtime fehlt. EXE im Projektordner starten: %w", err)
+	}
+	var data bytes.Buffer
+	for _, entry := range entries {
+		if !entry.IsDir() && len(entry.Name()) == 7 && entry.Name()[:5] == "part-" {
+			part, err := os.ReadFile(filepath.Join(dir, entry.Name()))
+			if err != nil {
+				return nil, err
+			}
+			data.Write(part)
+		}
+	}
+	if fmt.Sprintf("%x", sha256.Sum256(data.Bytes())) != runtimeSHA {
+		return nil, fmt.Errorf("desktop/runtime ist unvollstaendig oder passt nicht zur EXE. Bitte das gesamte Projekt aktualisieren")
+	}
+	return data.Bytes(), nil
+}
 
 func extract(dir string, f *zip.File) error {
 	name := filepath.FromSlash(f.Name)
@@ -48,7 +77,15 @@ func run() error {
 		return err
 	}
 	defer os.RemoveAll(dir)
-	z, err := zip.NewReader(bytes.NewReader(payload), int64(len(payload)))
+	exe, err := os.Executable()
+	if err != nil {
+		return err
+	}
+	data, err := loadRuntime(exe)
+	if err != nil {
+		return err
+	}
+	z, err := zip.NewReader(bytes.NewReader(data), int64(len(data)))
 	if err != nil {
 		return err
 	}
