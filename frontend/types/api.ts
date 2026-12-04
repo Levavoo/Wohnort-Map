@@ -200,6 +200,7 @@ export interface SettlementContext {
 }
 
 export interface RegionDetailResponse {
+  offline_notice?: string
   settlement?: SettlementContext | null
   region: Region
   scores: Record<string, number>

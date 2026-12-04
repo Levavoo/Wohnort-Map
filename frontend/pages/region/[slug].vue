@@ -1,5 +1,6 @@
 <template>
   <section v-if="detail" class="space-y-6">
+    <p v-if="detail.offline_notice" role="status" class="rounded border border-amber-300 bg-amber-50 p-3">{{ detail.offline_notice }}</p>
     <div>
       <h1 class="text-2xl font-bold">{{ detail.region.name }}</h1>
       <p class="text-sm text-slate-500">

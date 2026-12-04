@@ -48,7 +48,7 @@ def assess(
     return status, score, failed + missing
 
 
-def build_match_map(session: Session, preferences: RecommendationInput) -> dict:
+def build_match_map(session: Session, preferences: RecommendationInput, *, boundaries=None) -> dict:
     preferences = ScoringService.apply_preset_weights(preferences)
     state = preferences.state_code
     statement = select(Region, RegionScoreSnapshot).outerjoin(
@@ -61,7 +61,9 @@ def build_match_map(session: Session, preferences: RecommendationInput) -> dict:
     geometries = {}
     if state:
         statement = statement.where(Region.state_code == state)
-        if session.execute(text("SELECT to_regclass('geo.municipality_boundary')")).scalar():
+        if boundaries is not None:
+            geometries = boundaries
+        elif session.execute(text("SELECT to_regclass('geo.municipality_boundary')")).scalar():
             geometries = dict(session.execute(text("""
                 SELECT ags, ST_AsGeoJSON(ST_SimplifyPreserveTopology(geom, 0.0007), 5)::json
                 FROM geo.municipality_boundary WHERE ags LIKE :prefix
@@ -97,7 +99,7 @@ def build_match_map(session: Session, preferences: RecommendationInput) -> dict:
                 ],
             }})
     if not state:
-        features = RegionRepository(session).get_state_boundaries_geojson()["features"]
+        features = (boundaries if boundaries is not None else RegionRepository(session).get_state_boundaries_geojson())["features"]
         for feature in features:
             props = feature["properties"]
             tally = counts[props["state_code"]]

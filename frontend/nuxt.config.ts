@@ -1,6 +1,7 @@
 import process from 'node:process'
 
 export default defineNuxtConfig({
+  ssr: process.env.WOHNORT_DESKTOP !== '1',
   compatibilityDate: '2026-04-13',
   devtools: { enabled: process.env.NODE_ENV !== 'production' },
   modules: ['@pinia/nuxt', '@nuxtjs/tailwindcss'],
@@ -21,6 +22,7 @@ export default defineNuxtConfig({
   },
   runtimeConfig: {
     public: {
+      desktop: process.env.WOHNORT_DESKTOP === '1',
       apiBase: process.env.NUXT_PUBLIC_API_BASE || 'http://localhost:8000/api/v1',
       siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://wohnortkompass.oklabflensburg.de',
       repoUrl: process.env.NUXT_PUBLIC_REPO_URL || 'https://github.com/oklabflensburg/wohnortkompass',

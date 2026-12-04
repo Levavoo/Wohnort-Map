@@ -1,5 +1,7 @@
 # Wohnort-Kompass
 
+[Windows-Start per Doppelklick, Datenumfang und Paketbau](desktop/README.md)
+
 [Aktualisierte Datenquellen, neun CSV-Tabellen und Gebietsstände (Dezember 2026)](resources/2026-12/README.md)
 
 
