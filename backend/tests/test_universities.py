@@ -5,6 +5,7 @@ from sqlmodel import Session, SQLModel, create_engine
 from app.core.config import settings
 from app.models import Region, RegionScoreSnapshot
 from app.schemas.recommendation import RecommendationInput
+from app.services.explore import explore
 from app.services.match_map import build_match_map
 from app.services.scoring import ScoringService
 from app.services.universities import blend, directory, evaluate
@@ -108,6 +109,12 @@ def test_map_and_finder_filter_before_limit_and_agree_on_score():
         assert features["Potsdam"]["status"] == "failed"
         assert features[result.name]["status"] == "matched"
         assert features[result.name]["score"] == result.score_profile
+        workspace = {row["name"]: row for row in explore(session, p)}
+        for name, feature in features.items():
+            assert workspace[name]["status"] == feature["status"]
+            assert workspace[name]["score"] == feature["score"]
+        assert workspace[result.name]["uni"] < 20
+        assert workspace["Potsdam"]["uni"] > 20
         # Both towns qualify here. Weighting must reorder them before the limit.
         broader = p.model_copy(update={"university_km": 60})
         ranked = service.get_recommendations(broader, limit=1).items[0]

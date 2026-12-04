@@ -51,13 +51,7 @@ def assess(
 def build_match_map(session: Session, preferences: RecommendationInput, *, boundaries=None) -> dict:
     preferences = ScoringService.apply_preset_weights(preferences)
     state = preferences.state_code
-    statement = select(Region, RegionScoreSnapshot).outerjoin(
-        RegionScoreSnapshot, and_(
-            RegionScoreSnapshot.region_id == Region.id,
-            RegionScoreSnapshot.profile_key == "base",
-            RegionScoreSnapshot.period == settings.default_score_period,
-        ),
-    ).where(Region.level == "gemeinde").options(defer(RegionScoreSnapshot.explanation_json))
+    statement = municipality_scores()
     geometries = {}
     if state:
         statement = statement.where(Region.state_code == state)
@@ -73,14 +67,7 @@ def build_match_map(session: Session, preferences: RecommendationInput, *, bound
     features = []
     for region, snapshot in session.exec(statement):
         registered = population_register().get(population_key(region.ars))
-        status, score, reasons = assess(snapshot, preferences, region.population, registered)
-        if universities.active(preferences):
-            result, km, note = universities.evaluate(region, preferences)
-            reasons.append(note)
-            if result == "failed" or (result == "unknown" and status == "matched"):
-                status = result
-            if snapshot is not None:
-                score = universities.blend(score, km, preferences)
+        status, score, reasons = assess_region(region, snapshot, preferences, registered)
         counts[region.state_code][status] += 1
         if state:
             geometry = geometries.get(region.ars)
@@ -109,3 +96,26 @@ def build_match_map(session: Session, preferences: RecommendationInput, *, bound
                          score=100 * tally["matched"] / total if total else None,
                          status="matched" if total > tally["unknown"] else "unknown")
     return {"type": "FeatureCollection", "features": features}
+
+
+def municipality_scores():
+    statement = select(Region, RegionScoreSnapshot).outerjoin(
+        RegionScoreSnapshot, and_(
+            RegionScoreSnapshot.region_id == Region.id,
+            RegionScoreSnapshot.profile_key == "base",
+            RegionScoreSnapshot.period == settings.default_score_period,
+        ),
+    ).where(Region.level == "gemeinde").options(defer(RegionScoreSnapshot.explanation_json))
+    return statement
+
+
+def assess_region(region, snapshot, preferences, registered):
+    status, score, reasons = assess(snapshot, preferences, region.population, registered)
+    if universities.active(preferences):
+        result, km, note = universities.evaluate(region, preferences)
+        reasons.append(note)
+        if result == "failed" or (result == "unknown" and status == "matched"):
+            status = result
+        if snapshot is not None:
+            score = universities.blend(score, km, preferences)
+    return status, score, reasons

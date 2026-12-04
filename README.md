@@ -13,6 +13,15 @@ Wohnort-Kompass ist ein Monorepo fuer einen datenbasierten Wohnortvergleich fuer
 - eine `Nuxt 3`-Web-App mit Finder, Ranking, Vergleich und Regionsdetailseiten
 - mehrere ETL-Jobs fuer BKG, Destatis, DWD, UBA, OSM, OSM-Postleitzahlen, OePNV und Unfallatlas
 
+## Kartenansicht
+
+Der Finder öffnet die Karte. Links stehen Grenzen und Gewichte, rechts die besten Treffer oder das ausgewählte Ortsprofil. Ein Klick auf ein Land lädt seine Gemeinden. Über „Färbung“ lässt sich die Kennzahl wechseln. „Ebenen“ blendet Einrichtungen ein. Rangliste, Vergleich und Merkliste nutzen dieselben Ortsdaten. Die klassische Suche bleibt unter /classic erreichbar.
+
+- Ohne Mindestwerte zeigt die Deutschlandkarte den Median der verfügbaren persönlichen Punktwerte je Bundesland. Mit Grenzen zeigt sie den Anteil passender Orte unter den eindeutig bewertbaren Gemeinden. Offene Fälle stehen separat in der Trefferübersicht. Auf Gemeindeebene gilt der individuelle Wert.
+- Themenkarten zeigen auch Orte ohne Profilscore, sofern die jeweilige Kennzahl vorliegt. Auf Landesebene hat jede Gemeinde mit einem Wert dasselbe Gewicht. Kreisdaten wiederholen sich entsprechend. Die Rangliste enthält nur bestätigte Treffer.
+- Kaufpreise sind regionale Bänder für 2024. Die Farbe zeigt die Untergrenze. Bei mehreren Marktgebieten gilt die gemeinsame Spanne. Ein Budget innerhalb eines Bandes bleibt offen. Der nominale Trend 2020–2024 zeigt eine Richtung nur bei eindeutiger Veränderung. Die Ortsansicht bietet die Einzelgebiete und Zeitreihen.
+- Merkliste, Notizen und Vergleichsauswahl liegen im lokalen Browserspeicher. Die Windows-App bevorzugt dafür Port 48271. Bei belegtem Port verwendet sie einen anderen Port mit separatem Browserspeicher.
+
 ## Inhalt
 
 - [Wohnort-Kompass](#wohnort-kompass)

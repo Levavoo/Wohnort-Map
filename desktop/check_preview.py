@@ -27,6 +27,10 @@ with TestClient(app, base_url="http://127.0.0.1") as client:
     assert client.post("/api/v1/recommendations", json=payload).json()["items"]
     states = client.post("/api/v1/recommendations/map", json=payload).json()["features"]
     assert len(states) == 16
+    workspace = client.post("/api/v1/explore", json=payload).json()
+    assert len(workspace) == info["total"]
+    berlin = next(row for row in workspace if row["ars"] == "11000000")
+    assert berlin["crime"] and berlin["income"] and berlin["uni"] < 40
     online.cache_clear()
     with patch("review.urlopen", side_effect=OSError("offline")):
         profile = client.get("/api/v1/regions/berlin").json()

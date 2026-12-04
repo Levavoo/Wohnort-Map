@@ -1,426 +1,696 @@
 <template>
-  <section class="mx-auto max-w-7xl space-y-6">
-    <header>
-      <h1 class="text-2xl font-bold text-slate-950">Wohnort-Finder</h1>
-      <p class="mt-1 text-sm text-slate-600">Gewichte bestimmen die Reihenfolge. Filter grenzen die Auswahl ein.</p>
-    </header>
-
-    <div class="grid gap-4 lg:grid-cols-2 lg:items-start">
-      <div class="space-y-4">
-        <PreferenceForm v-model="form" @submit="submit" />
-        <FinderFilterPanel v-model="form" title="Filter setzen" />
-      </div>
-
-      <div class="space-y-3">
-        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-          <div class="border-b border-slate-100 p-4" :class="activePresetPanelClass">
-            <div class="flex flex-wrap items-start justify-between gap-3">
-              <div>
-                <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Aktuelles Suchprofil</p>
-                <h2 class="mt-2 text-xl font-bold text-slate-950">{{ activePresetTitle }}</h2>
-                <p class="mt-1 max-w-2xl text-sm leading-6 text-slate-600">{{ activePresetDescription }}</p>
-              </div>
-              <span class="rounded-full px-3 py-1 text-xs font-semibold" :class="activePresetBadgeClass">
-                {{ selectedStateText }}
-              </span>
-            </div>
-          </div>
-
-          <div class="p-4">
-            <div class="space-y-4">
-              <div>
-                <h3 class="text-sm font-semibold text-slate-900">Stärkste Treiber</h3>
-                <div class="mt-3 grid gap-3 sm:grid-cols-3">
-                  <article
-                    v-for="entry in topWeightedCategories"
-                    :key="entry.label"
-                    class="rounded-xl border border-slate-200 bg-slate-50 p-3"
-                  >
-                    <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">{{ entry.label }}</p>
-                    <p class="mt-2 text-2xl font-bold text-slate-950">{{ entry.weight }}/5</p>
-                    <p class="mt-1 text-xs text-slate-500">{{ entry.share }} % Anteil</p>
-                  </article>
-                </div>
-              </div>
-
-              <div class="space-y-2">
-                <div
-                  v-for="entry in allWeightBars"
-                  :key="entry.key"
-                  class="grid grid-cols-[8rem_minmax(0,1fr)_3rem] items-center gap-3 text-sm"
-                >
-                  <span class="truncate font-medium text-slate-700">{{ entry.label }}</span>
-                  <span class="h-2 rounded-full bg-slate-100">
-                    <span class="block h-2 rounded-full" :class="entry.barClass" :style="{ width: `${entry.share}%` }" />
-                  </span>
-                  <span class="text-right text-xs font-semibold text-slate-500">{{ entry.share }}%</span>
-                </div>
-              </div>
-            </div>
-          </div>
+  <div
+    class="desk"
+    @keydown.esc="layers = false; search = ''; mobile = ''"
+  >
+    <header class="mast">
+      <button
+        class="brand"
+        @click="tab = 'map'; scope('')"
+      >
+        <DeskIcon name="map" />Wohnort<span>kompass</span>
+      </button>
+      <nav aria-label="Arbeitsbereich">
+        <button
+          v-for="item in tabs"
+          :key="item.id"
+          :class="{ active: tab === item.id }"
+          :aria-pressed="tab === item.id"
+          @click="tab = item.id; mobile = ''"
+        >
+          <DeskIcon :name="item.icon" />{{ item.name
+          }}<sup v-if="item.id === 'saved' && saved.length">{{ saved.length }}</sup>
+        </button>
+      </nav>
+      <details class="about">
+        <summary>{{ desktop ? 'Daten · Vorschau' : 'Daten & Hilfe' }}</summary>
+        <div class="floating">
+          <DesktopNotice v-if="desktop" /><NuxtLink to="/methodik">Methodik & Quellen</NuxtLink
+          ><NuxtLink to="/classic">Klassischer Finder</NuxtLink
+          ><NuxtLink to="/start">Projektübersicht</NuxtLink><NuxtLink to="/datenschutz">Datenschutz</NuxtLink
+          ><NuxtLink to="/impressum">Impressum</NuxtLink>
         </div>
-
-          <div class="rounded-xl border border-slate-200 bg-slate-50 p-4">
-            <p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Aktuell am stärksten gewichtet</p>
-            <p class="mt-2 text-sm text-slate-800">
-              {{ rankingFocusText }}
-            </p>
-            <p class="mt-3 text-xs text-slate-600">
-              Filter: {{ currentFilterText }}
-            </p>
-          </div>
-
-        <details class="rounded-xl border border-slate-200 bg-white p-4">
-          <summary class="cursor-pointer font-semibold">Wie lese ich das Ranking?</summary>
-          <div class="mt-3 space-y-3 text-sm text-slate-700">
-            <p>
-              Der Finder berechnet keinen neutralen Amtsscore, sondern eine personalisierte
-              <span class="font-semibold text-slate-900">Passung zu deinem Suchprofil</span>.
-              Hohe Gewichte verschieben das Ranking bewusst in Richtung der von dir priorisierten Kategorien.
-            </p>
-            <p>
-              Kategorien mit unvollständiger Datenabdeckung fließen später nicht blind als `0` ein. Stattdessen werden
-              nur Kategorien mit vorhandener Datenbasis für den Profilscore berücksichtigt.
-            </p>
-            <p>
-              Einige Daten beruhen auf
-              <span class="font-semibold text-slate-900">Proxy- oder Stationszuordnungen</span>,
-              zum Beispiel Klima- oder Luftwerte aus der nächstgelegenen Messstation. Diese Hinweise siehst du später
-              in den Ergebnis- und Detailansichten transparent ausgewiesen.
-            </p>
-          </div>
-
-        </details>
-
-        <details class="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
-          <summary class="cursor-pointer text-lg font-semibold text-slate-900">Berechnung und Datenbasis anzeigen</summary>
-          <div class="mt-4 space-y-5">
-            <div class="rounded bg-slate-50 p-3 text-xs text-slate-700">
-              <p class="font-semibold">Formel</p>
-              <p>
-                Gesamt = (Klima×{{ form.climate_weight }} + Luft×{{ form.air_weight }} + Sicherheit×{{ form.safety_weight
-                }} + Demografie×{{ form.demographics_weight }} + Alltagsnähe×{{ form.amenities_weight }} + Flächennutzung×{{ form.landuse_weight }} + ÖPNV×{{
-                  form.oepnv_weight
-                }}) / {{ weightSum }}
-              </p>
-              <p v-if="form.preset === 'urban'" class="mt-2">
-                Urban-Profilscore = gewichteter Score × 0,80 + Urbanitätsfaktor × 0,20.
-              </p>
-            </div>
-
-            <h2 class="text-base font-semibold">Welche Werte dahinterstehen</h2>
-          <div class="grid gap-4 md:grid-cols-2">
-            <article
-              v-for="item in categoryDetails"
-              :key="item.key"
-              class="rounded-xl border p-4 shadow-sm"
-              :class="item.cardClass"
-            >
-              <p class="text-xs font-semibold uppercase tracking-wide" :class="item.kickerClass">{{ item.kicker }}</p>
-              <h3 class="mt-2 font-semibold text-slate-900">{{ item.title }}</h3>
-              <p class="mt-1 text-sm text-slate-700">{{ item.description }}</p>
-              <p class="mt-3 text-xs font-medium text-slate-500">Enthaltene Kennzahlen</p>
-              <p class="mt-1 text-sm text-slate-700">{{ item.indicators.join(', ') }}</p>
-              <p class="mt-3 text-xs font-medium text-slate-500">Bewertungslogik</p>
-              <p class="mt-1 text-sm text-slate-700">{{ item.direction }}</p>
-            </article>
-          </div>
-
-          <p class="mt-4 text-xs text-slate-500">
-            Hinweis: Alle Indikatoren werden auf 0 bis 100 normiert. Danach wird pro Kategorie gemittelt und anschließend
-            mit deinen Gewichten verrechnet.
-          </p>
-          </div>
-        </details>
+      </details>
+    </header>
+    <div class="tools">
+      <button class="control" :aria-pressed="left" @click="toggle('left')">
+        <DeskIcon name="filter" />Filter<span v-if="filterCount"> · {{ filterCount }}</span>
+      </button>
+      <div class="search">
+        <DeskIcon name="search" /><input
+          v-model="search"
+          type="search"
+          placeholder="Ort, PLZ oder Gemeindeschlüssel"
+          aria-label="Ort suchen"
+          @keydown.enter.prevent="suggestions[0] && pick(suggestions[0].ars)"
+          @blur="hideSearch"
+        />
+        <div v-if="search.trim().length >= 2" class="floating">
+          <button v-for="t in suggestions" :key="t.ars" @mousedown.prevent @click="pick(t.ars)">
+            <b>{{ t.name }}</b
+            ><small>{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ t.ars }}</small></button
+          ><small v-if="!suggestions.length">Keine lokalen Treffer</small>
+        </div>
       </div>
+      <button v-if="state" class="crumb" @click="scope('')">
+        {{ stateName(state) }} <DeskIcon name="close" />
+      </button>
+      <span class="spacer" />
+      <label v-if="tab === 'map'" class="theme"
+        ><span>Färbung</span
+        ><select v-model="metric" aria-label="Kartenfarbe">
+          <option v-for="k in keys" :key="k" :value="k">{{ metrics[k][0] }}</option>
+        </select></label
+      >
+      <div v-if="tab === 'map'" class="layerbox">
+        <button class="control" :aria-expanded="layers" @click="layers = !layers">
+          <DeskIcon name="layers" />Ebenen
+        </button>
+        <div class="floating" v-if="layers">
+          <b>Standorte</b> <label><input v-model="universities" type="checkbox" /> Hochschulen</label
+          ><label><input v-model="airports" type="checkbox" /> Linienflughäfen</label>
+          <small>Hochschulorte nach Fach, Art und Rang · GeoNames CC BY. Flughäfen · OurAirports.</small>
+          <b>In der Gemeinde</b><small v-if="!selected">Zuerst eine Gemeinde wählen.</small>
+          <label v-for="a in amenities" :key="a[0]"
+            ><input v-model="enabled" type="checkbox" :disabled="!selected" :value="a[0]" />{{ a[1] }}
+            {{ counts[a[0]] ?? '' }}</label
+          >
+          <button class="control" @click="layers = false">Schließen</button>
+        </div>
+      </div>
+      <button v-if="tab === 'map'" class="control" :aria-pressed="right" @click="toggle('right')">
+        <DeskIcon name="list" />Details
+      </button>
     </div>
-  </section>
+    <div v-if="error" role="alert" class="warning">
+      {{ error }} <button @click="reload">Erneut laden</button>
+    </div>
+    <div class="work" @click="layers = false">
+      <aside class="left pane" :class="{ hiddenDesk: !left, mobileOpen: mobile === 'left' }">
+        <ExploreFilters :prefs="prefs" :limits="caps" @apply="apply" />
+      </aside>
+      <section v-show="tab === 'map'" class="map-wrap">
+        <ExploreMap
+          ref="map"
+          :state="state"
+          :metric="metric"
+          :town="selected"
+          :rows="byId"
+          :summary="summary"
+          :share="hasThreshold"
+          :preferences="prefs"
+          :enabled="enabled"
+          :show-universities="universities"
+          :show-airports="airports"
+          @state="scope"
+          @pick="pick"
+          @sites="showSites"
+          @counts="counts = $event"
+        />
+        <button class="mobile-count primary" @click="mobile = 'right'">
+          {{ fmt(matches.length) }} Treffer anzeigen
+        </button>
+      </section>
+      <aside
+        v-if="tab === 'map'"
+        class="right pane"
+        :class="{ hiddenDesk: !right, mobileOpen: mobile === 'right' }"
+      >
+        <template v-if="sites.length && universityData">
+          <div class="panel-head">
+            <h2>{{ sites[0].town }}</h2>
+            <button
+              aria-label="Schließen"
+              @click="sites = []; mobile = ''"
+            >
+              <DeskIcon name="close" />
+            </button>
+          </div>
+          <div class="scroll block-pad"><UniversityList :sites="sites" :ranks="universityData.ranks" /></div>
+        </template>
+        <template v-else-if="selected">
+          <div class="panel-head">
+            <button
+              @click="selection = ''; map?.fit()"
+            >
+              <DeskIcon name="back" />Treffer</button
+            ><button
+              aria-label="Details schließen"
+              @click="right = false; mobile = ''"
+            >
+              <DeskIcon name="close" />
+            </button>
+          </div>
+          <div class="scroll profile" :key="selected.ars">
+            <div class="block-pad">
+              <small>{{ stateName(state) }} · {{ selected.district || selected.ars }}</small>
+              <div class="line">
+                <h1>{{ selected.name }}</h1>
+                <button
+                  class="bookmark"
+                  :aria-pressed="saved.includes(selected.ars)"
+                  aria-label="Ort merken"
+                  @click="save(selected.ars)"
+                >
+                  <DeskIcon name="save" />
+                </button>
+              </div>
+              <div class="line">
+                <span :class="'status ' + selected.status">{{ statusText[selected.status] }}</span
+                ><b>{{ fmt(selected.score) }} / 100</b>
+              </div>
+              <small v-for="r in selected.reasons" :key="r">{{ r }}</small>
+              <div class="pair">
+                <button class="control" @click="compare(selected.ars)">
+                  {{ compared.includes(selected.ars) ? 'Entfernen' : 'Vergleichen +' }}</button
+                ><NuxtLink class="primary" :to="'/region/' + selected.slug"
+                  >Ortsprofil <DeskIcon name="arrow"
+                /></NuxtLink>
+              </div>
+            </div>
+            <div class="block-pad">
+              <h3>Kaufmarkt · 2024</h3>
+              <div v-for="k in priceKeys" :key="k" class="stat">
+                <span>{{ metrics[k][0] }}</span
+                ><b>{{ display(selected[k], metrics[k][1]) }}</b>
+              </div>
+              <small
+                >Trend seit 2020.
+                {{
+                  selected.areas > 1
+                    ? 'Spanne über ' + selected.areas + ' Marktgebiete.'
+                    : 'Regionale Preisbänder.'
+                }}</small
+              >
+            </div>
+            <div class="block-pad">
+              <h3>Ort & Umfeld</h3>
+              <div v-for="k in localKeys" :key="k" class="stat" :title="metrics[k][2]">
+                <span>{{ metrics[k][0] }}</span
+                ><b>{{ display(selected[k], metrics[k][1]) }}</b>
+              </div>
+              <small
+                >Kriminalität, Einkommen und Arbeit auf Kreisebene. Hochschulen nach gewähltem Profil,
+                Entfernungen als Luftlinie.</small
+              >
+            </div>
+            <details>
+              <summary>Passung nach Kategorie</summary>
+              <div class="block-pad">
+                <div class="stat" v-for="c in recommendationCategories" :key="c.key">
+                  <span>{{ c.label }}</span
+                  ><b>{{ fmt(selected.categories[c.key]) }}</b>
+                </div>
+              </div>
+            </details>
+            <details @toggle="marketOpen = ($event.target as HTMLDetailsElement).open">
+              <summary>Preisentwicklung im Detail</summary>
+              <MarketHistory v-if="marketOpen" :ars="selected.ars" />
+            </details>
+            <details
+              v-if="selected.lat != null && selected.lon != null"
+              @toggle="uniOpen = ($event.target as HTMLDetailsElement).open"
+            >
+              <summary>Hochschulen im Umkreis</summary>
+              <NearbyUniversities v-if="uniOpen" :lat="selected.lat" :lon="selected.lon" />
+            </details>
+            <NuxtLink class="sub-link" :to="'/region/' + selected.slug + '#kreisdaten'"
+              >Straftaten nach Art und Wirtschaft ↗</NuxtLink
+            >
+          </div>
+        </template>
+        <template v-else>
+          <div class="panel-head">
+            <h2>{{ state ? stateName(state) : 'Deutschland' }}</h2>
+            <button
+              aria-label="Treffer ausblenden"
+              @click="right = false; mobile = ''"
+            >
+              <DeskIcon name="close" />
+            </button>
+          </div>
+          <div class="block-pad totals">
+            <div>
+              <strong>{{ fmt(matches.length) }}</strong> passende Gemeinden
+            </div>
+            <small
+              >{{ fmt(failed) }} verfehlt · {{ fmt(scoped.length - matches.length - failed) }} offen ·
+              {{ fmt(scoped.length) }} gesamt</small
+            >
+            <div class="meter">
+              <i :style="{ width: percent(matches.length) }" /><i :style="{ width: percent(failed) }" />
+            </div>
+            <small v-if="desktop">Vorschau mit unvollständigen Scores. Details unter „Daten“.</small>
+          </div>
+          <div class="panel-head">
+            <h3>Beste Treffer</h3>
+            <button class="link" @click="tab = 'rank'">Alle anzeigen <DeskIcon name="arrow" /></button>
+          </div>
+          <div class="scroll">
+            <button v-for="(t, i) in matches.slice(0, 40)" :key="t.ars" class="hit" @click="pick(t.ars)">
+              <span>{{ i + 1 }}</span><span
+                ><b>{{ t.name }}</b
+                ><small
+                  >{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ fmt(t.pop) }} Einw.</small
+                ></span
+              ><b>{{ fmt(t.score) }}</b>
+            </button>
+            <p v-if="!busy && !matches.length" class="block-pad">
+              Keine bestätigten Treffer. Grenzen oder Datenabdeckung prüfen.
+            </p>
+          </div>
+        </template>
+      </aside>
+      <section v-if="tab !== 'map'" class="sheet scroll">
+        <div class="line">
+          <h1>{{ tab === 'rank' ? 'Rangliste' : tab === 'saved' ? 'Merkliste' : 'Ortsvergleich' }}</h1>
+          <button v-if="tab !== 'compare'" class="control" @click="tab = 'compare'">
+            Vergleich ({{ compared.length }}/3)
+          </button>
+          <NuxtLink v-else-if="compared.length" class="control" :to="'/compare?ars=' + compared.join(',')"
+            >Ausführlicher Vergleich ↗</NuxtLink
+          >
+        </div>
+        <p class="hint">
+          {{
+            tab === 'rank'
+              ? fmt(matches.length) + ' passende Gemeinden · Spaltenüberschrift zum Sortieren wählen.'
+              : tab === 'saved'
+                ? 'Orte und Notizen bleiben in diesem Browser gespeichert.'
+                : 'Bis zu drei Orte in der Rangliste, Merkliste oder Karte auswählen.'
+          }}
+        </p>
+        <div class="table-scroll" v-if="tab === 'compare' && comparison.length">
+          <table>
+            <thead>
+              <tr>
+                <th>Kennzahl</th>
+                <th v-for="t in comparison" :key="t.ars">
+                  <button @click="pick(t.ars)">{{ t.name }}</button
+                  ><button :aria-label="t.name + ' entfernen'" @click="compare(t.ars)">×</button>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="k in keys" :key="k">
+                <td>
+                  {{ metrics[k][0] }}<small>{{ metrics[k][2] }}</small>
+                </td>
+                <td v-for="t in comparison" :key="t.ars">{{ display(t[k], metrics[k][1]) }}</td>
+              </tr>
+              <tr v-for="c in recommendationCategories" :key="c.key">
+                <td>{{ c.label }}</td>
+                <td v-for="t in comparison" :key="t.ars">{{ fmt(t.categories[c.key]) }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <template v-if="tab !== 'compare'">
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Ort</th>
+                  <th v-if="tab === 'saved'">Notiz</th>
+                  <th v-for="k in keys" :key="k">
+                    <button @click="sortBy(k)">
+                      {{ metrics[k][0] }} {{ sort === k ? (descending ? '↓' : '↑') : '' }}</button
+                    ><small>{{ metrics[k][1] }}</small>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="t in ordered.slice(0, limit)" :key="t.ars">
+                  <td>
+                    <div class="actions">
+                      <button
+                        class="bookmark"
+                        :aria-label="t.name + ' merken'"
+                        :aria-pressed="saved.includes(t.ars)"
+                        @click="save(t.ars)"
+                      >
+                        <DeskIcon name="save" />
+                      </button>
+                      <input
+                        type="checkbox"
+                        :aria-label="t.name + ' vergleichen'"
+                        :checked="compared.includes(t.ars)"
+                        :disabled="compared.length >= 3 && !compared.includes(t.ars)"
+                        @change="compare(t.ars)"
+                      />
+                      <button @click="pick(t.ars)">{{ t.name }}</button>
+                    </div>
+                    <small
+                      >{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ statusText[t.status] }}</small
+                    >
+                  </td>
+                  <td v-if="tab === 'saved'">
+                    <input
+                      v-model="notes[t.ars]"
+                      :aria-label="'Notiz ' + t.name"
+                      placeholder="Notiz hinzufügen"
+                    />
+                  </td>
+                  <td v-for="k in keys" :key="k">{{ display(t[k]) }}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <button v-if="ordered.length > limit" class="control" @click="limit += 75">Weitere anzeigen</button>
+          <p class="hint">
+            Lesezeichen zum Merken · Kästchen für den Vergleich · Preisbänder sortiert nach Untergrenze ·
+            Trends 2020–2024
+          </p>
+        </template>
+      </section>
+    </div>
+    <footer>
+      <span role="status">{{
+        busy
+          ? 'Daten werden geladen …'
+          : fmt(scoped.length) + ' Gemeinden · ' + (state ? stateName(state) : 'Deutschland')
+      }}</span
+      ><span>{{ notice }}</span
+      ><NuxtLink to="/methodik">Methodik & Quellen</NuxtLink>
+    </footer>
+  </div>
 </template>
-
 <script setup lang="ts">
-import FinderFilterPanel from '~/components/FinderFilterPanel.vue'
-import PreferenceForm from '~/components/PreferenceForm.vue'
-import { activeFilterTags, buildPreferenceQuery, parsePreferenceQuery, preferenceQueryEquals } from '~/composables/usePreferenceQuery'
-import { getGermanStateName } from '~/composables/useGermanStates'
-import { usePreferencesStore } from '~/stores/preferences'
-import { finderPresetMap } from '~/utils/finderPresets'
-
-const { siteName, absoluteUrl } = useSiteSeo()
-const store = usePreferencesStore()
-const route = useRoute()
-const router = useRouter()
-const initialPreferences = parsePreferenceQuery(route.query, { ...store.$state })
-store.$patch(initialPreferences)
-const form = ref({ ...initialPreferences })
-
-const title = 'Finder'
-const description =
-  'Lege Gewichtungen für Klima, Luftqualität, Verkehrssicherheit, Demografie, Alltagsnähe, Flächennutzung und ÖPNV fest und berechne daraus passende Regionen.'
-
-useSeoMeta({
-  title,
-  description,
-  ogUrl: absoluteUrl('/finder'),
-  ogTitle: `${title} | ${siteName}`,
-  ogDescription: description,
-  ogType: 'website',
-  twitterTitle: `${title} | ${siteName}`,
-  twitterDescription: description,
-  twitterCard: 'summary'
-})
-
-useHead(() => ({
-  link: [{ rel: 'canonical', href: absoluteUrl('/finder') }],
-  script: [
-    {
-      key: 'ld-finder',
-      type: 'application/ld+json',
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'WebPage',
-        name: `${title} | ${siteName}`,
-        url: absoluteUrl('/finder'),
-        description,
-        breadcrumb: {
-          '@type': 'BreadcrumbList',
-          itemListElement: [
-            {
-              '@type': 'ListItem',
-              position: 1,
-              name: 'Startseite',
-              item: absoluteUrl('/')
-            },
-            {
-              '@type': 'ListItem',
-              position: 2,
-              name: title,
-              item: absoluteUrl('/finder')
-            }
-          ]
-        }
-      })
-    }
-  ]
-}))
-
-const weightSum = computed(() => {
-  const sum =
-    form.value.climate_weight +
-    form.value.air_weight +
-    form.value.safety_weight +
-    form.value.demographics_weight +
-    form.value.amenities_weight +
-    form.value.landuse_weight +
-    form.value.oepnv_weight
-  return sum === 0 ? 1 : sum
-})
-
-const effectiveWeights = computed(() => {
-  const sum =
-    form.value.climate_weight +
-    form.value.air_weight +
-    form.value.safety_weight +
-    form.value.demographics_weight +
-    form.value.amenities_weight +
-    form.value.landuse_weight +
-    form.value.oepnv_weight
-  if (sum === 0) {
-    return { climate: 0, air: 0, safety: 0, demographics: 0, amenities: 0, landuse: 0, oepnv: 0 }
-  }
-  return {
-    climate: Math.round((form.value.climate_weight / sum) * 100),
-    air: Math.round((form.value.air_weight / sum) * 100),
-    safety: Math.round((form.value.safety_weight / sum) * 100),
-    demographics: Math.round((form.value.demographics_weight / sum) * 100),
-    amenities: Math.round((form.value.amenities_weight / sum) * 100),
-    landuse: Math.round((form.value.landuse_weight / sum) * 100),
-    oepnv: Math.round((form.value.oepnv_weight / sum) * 100)
-  }
-})
-
-const categoryWeightRows = computed(() => [
-  { key: 'climate', label: 'Klima', weight: form.value.climate_weight, share: effectiveWeights.value.climate, barClass: 'bg-amber-500' },
-  { key: 'air', label: 'Luftqualität', weight: form.value.air_weight, share: effectiveWeights.value.air, barClass: 'bg-sky-500' },
-  { key: 'safety', label: 'Sicherheit', weight: form.value.safety_weight, share: effectiveWeights.value.safety, barClass: 'bg-rose-500' },
-  { key: 'demographics', label: 'Demografie', weight: form.value.demographics_weight, share: effectiveWeights.value.demographics, barClass: 'bg-violet-500' },
-  { key: 'amenities', label: 'Alltagsnähe', weight: form.value.amenities_weight, share: effectiveWeights.value.amenities, barClass: 'bg-emerald-500' },
-  { key: 'landuse', label: 'Fläche', weight: form.value.landuse_weight, share: effectiveWeights.value.landuse, barClass: 'bg-orange-500' },
-  { key: 'oepnv', label: 'ÖPNV', weight: form.value.oepnv_weight, share: effectiveWeights.value.oepnv, barClass: 'bg-indigo-500' }
-])
-
-const allWeightBars = computed(() => categoryWeightRows.value)
-
-const topWeightedCategories = computed(() => {
-  const weighted = categoryWeightRows.value
-    .filter((entry) => entry.weight > 0)
-    .sort((left, right) => {
-      if (right.weight !== left.weight) {
-        return right.weight - left.weight
-      }
-      return right.share - left.share
-    })
-    .slice(0, 3)
-
-  return weighted.length ? weighted : categoryWeightRows.value.slice(0, 3)
-})
-
-const activePreset = computed(() => (form.value.preset ? finderPresetMap[form.value.preset] : null))
-const activePresetTitle = computed(() => activePreset.value?.label || 'Individuelles Profil')
-const activePresetDescription = computed(() => {
-  if (activePreset.value) {
-    return form.value.preset === 'urban'
-      ? `${activePreset.value.description} Zusätzlich fließt ein begrenzter Urbanitätsfaktor aus der Einwohnerzahl ein.`
-      : activePreset.value.description
-  }
-
-  return 'Du hast die Gewichte selbst angepasst. Das Ranking folgt genau dieser individuellen Mischung.'
-})
-const activePresetPanelClass = computed(() => activePreset.value ? activePreset.value.theme.cardClass : 'bg-slate-50')
-const activePresetBadgeClass = computed(() => activePreset.value ? activePreset.value.theme.badgeClass : 'bg-slate-100 text-slate-700')
-
-const rankingFocusText = computed(() => {
-  const weighted = [
-    { label: 'Klima', weight: form.value.climate_weight },
-    { label: 'Luftqualität', weight: form.value.air_weight },
-    { label: 'Verkehrssicherheit', weight: form.value.safety_weight },
-    { label: 'Demografie/Familie', weight: form.value.demographics_weight },
-    { label: 'Alltagsnähe', weight: form.value.amenities_weight },
-    { label: 'Flächennutzung', weight: form.value.landuse_weight },
-    { label: 'ÖPNV', weight: form.value.oepnv_weight }
-  ].filter((entry) => entry.weight > 0)
-
-  if (!weighted.length) {
-    return 'Noch keine Kategorie gewichtet. Mit allen Gewichten auf 0 ergibt sich konsequent kein Profilscore.'
-  }
-
-  const maxWeight = Math.max(...weighted.map((entry) => entry.weight))
-  const leaders = weighted
-    .filter((entry) => entry.weight === maxWeight)
-    .map((entry) => entry.label)
-
-  if (leaders.length === 1) {
-    return `${leaders[0]} dominiert aktuell dein Suchprofil. Regionen mit hoher Ausprägung in dieser Kategorie steigen im Ranking deutlich.`
-  }
-
-  if (leaders.length === 2) {
-    return `${leaders[0]} und ${leaders[1]} dominieren aktuell dein Suchprofil. Das Ranking sucht deshalb nach Regionen, die beide Schwerpunkte zugleich gut abdecken.`
-  }
-
-  return 'Mehrere Kategorien sind aktuell gleich stark gewichtet. Das Ranking bleibt dadurch breiter und weniger auf einen einzelnen Schwerpunkt zugespitzt.'
-})
-
-const currentFilterText = computed(() => {
-  const tags = activeFilterTags(form.value, selectedStateText.value)
-  return tags.length ? tags.join(' · ') : 'Keine Filter aktiv.'
-})
-
-const selectedStateText = computed(() => {
-  if (!form.value.state_code) {
-    return 'Deutschland'
-  }
-  return getGermanStateName(form.value.state_code)
-})
-
-const categoryDetails = [
-  {
-    key: 'climate',
-    kicker: 'Kategorie',
-    kickerClass: 'text-amber-700',
-    cardClass: 'border-amber-200 bg-amber-50/70',
-    title: 'Klima',
-    description: 'Klimatische Belastung und Niederschlag auf Basis von DWD-Daten.',
-    indicators: ['Hitzetage', 'Sommertage', 'Niederschlag'],
-    direction: 'Weniger Hitzetage sind besser. Die übrigen Klimaindikatoren werden je nach fachlicher Richtung bewertet.'
-  },
-  {
-    key: 'air',
-    kicker: 'Kategorie',
-    kickerClass: 'text-sky-700',
-    cardClass: 'border-sky-200 bg-sky-50/70',
-    title: 'Luftqualität',
-    description: 'Luftschadstoffe aus UBA-Stationen, auf Kreise aggregiert.',
-    indicators: ['Stickstoffdioxid (NO₂)', 'Feinstaub PM10', 'Feinstaub PM2.5'],
-    direction: 'Niedriger ist besser.'
-  },
-  {
-    key: 'safety',
-    kicker: 'Kategorie',
-    kickerClass: 'text-rose-700',
-    cardClass: 'border-rose-200 bg-rose-50/70',
-    title: 'Verkehrssicherheit',
-    description: 'Unfallatlas-Unfallorte pro Kreis (Destatis).',
-    indicators: ['Verkehrsunfälle gesamt'],
-    direction: 'Niedriger ist besser.'
-  },
-  {
-    key: 'demographics',
-    kicker: 'Kategorie',
-    kickerClass: 'text-violet-700',
-    cardClass: 'border-violet-200 bg-violet-50/70',
-    title: 'Demografie/Familie',
-    description: 'Kreisindikatoren aus GENESIS (Bevölkerung, Altersstruktur, Geschlechteranteil).',
-    indicators: ['Einwohner gesamt', 'Frauenanteil', 'Anteil unter 18 Jahren', 'Anteil ab 65 Jahren'],
-    direction: 'Die Richtung hängt von der jeweiligen Kennzahl ab; nicht alle demografischen Werte werden gleich interpretiert.'
-  },
-  {
-    key: 'amenities',
-    kicker: 'Kategorie',
-    kickerClass: 'text-emerald-700',
-    cardClass: 'border-emerald-200 bg-emerald-50/70',
-    title: 'Alltagsnähe',
-    description: 'POI-Dichte aus OSM je Kreis.',
-    indicators: ['Dichte alltagsrelevanter Einrichtungen'],
-    direction: 'Höher ist besser.'
-  },
-  {
-    key: 'landuse',
-    kicker: 'Kategorie',
-    kickerClass: 'text-orange-700',
-    cardClass: 'border-orange-200 bg-orange-50/70',
-    title: 'Flächennutzung',
-    description: 'Amtliche Flächenstatistik aus dem Flächenatlas auf Gemeindeebene.',
-    indicators: [
-      'Waldanteil',
-      'Landwirtschaftsanteil',
-      'Siedlungs- und Verkehrsflächenanteil',
-      'Verkehrsflächenanteil',
-      'Siedlungs- und Verkehrsfläche je Einwohner'
-    ],
-    direction: 'Mehr Wald- und Landwirtschaftsfläche wirkt positiv. Hohe Verkehrs- und Siedlungsflächenanteile wirken negativ.'
-  },
-  {
-    key: 'oepnv',
-    kicker: 'Kategorie',
-    kickerClass: 'text-indigo-700',
-    cardClass: 'border-indigo-200 bg-indigo-50/70',
-    title: 'ÖPNV',
-    description: 'ÖPNV-Haltestellen, Abfahrtsdichte und Regelmäßigkeit aus GTFS.',
-    indicators: ['Haltestellendichte', 'Abfahrten je 10.000 Einwohner', 'Regelmäßigkeit des Angebots'],
-    direction: 'Höher ist besser.'
-  }
+import { germanStates } from '~/composables/useGermanStates'
+import {
+  buildPreferenceQuery,
+  parsePreferenceQuery,
+  activeFilterTags,
+  type FinderPreferences,
+} from '~/composables/usePreferenceQuery'
+import { recommendationCategories } from '~/utils/recommendationConfig'
+import {
+  metrics,
+  keys,
+  fmt,
+  display,
+  value,
+  markets,
+  limits,
+  filtered,
+  statusText,
+  type MapMetric,
+  type Row,
+  type Town,
+} from '~/utils/explore'
+import type { HistoryData } from '~/utils/marketTrend'
+import type { Site, Directory } from '~/utils/universities'
+import '~/assets/css/explore.css'
+useHead({ title: 'Wohnortkompass · Deutschland' })
+const desktop = useRuntimeConfig().public.desktop
+const route = useRoute(),
+  router = useRouter(),
+  { apiFetch } = useApi()
+const tabs = [
+  { id: 'map', name: 'Karte', icon: 'map' },
+  { id: 'rank', name: 'Rangliste', icon: 'list' },
+  { id: 'compare', name: 'Vergleich', icon: 'compare' },
+  { id: 'saved', name: 'Merkliste', icon: 'save' },
+] as const
+const tab = ref<string>('map'),
+  left = ref(true),
+  right = ref(true),
+  mobile = ref(''),
+  layers = ref(false)
+const metric = ref<MapMetric>('score'),
+  search = ref(''),
+  selection = ref(''),
+  notice = ref(''),
+  error = ref(''),
+  busy = ref(true)
+const priceKeys = ['house', 'land', 'trend', 'landTrend'] as const,
+  localKeys = ['pop', 'density', 'forest', 'crime', 'income', 'jobs', 'uni'] as const
+const amenities = [
+  ['childcare', 'Kitas'],
+  ['school', 'Schulen'],
+  ['hospital', 'Krankenhäuser'],
 ]
-
-function submit() {
-  store.$patch(form.value)
-  router.push({
-    path: '/results',
-    query: buildPreferenceQuery(form.value)
-  })
-}
-
-watch(
-  form,
-  async (value) => {
-    store.$patch(value)
-
-    if (preferenceQueryEquals(route.query, value)) {
-      return
+const enabled = ref<string[]>([]),
+  counts = ref<Record<string, number>>({}),
+  universities = ref(false),
+  airports = ref(false)
+const sites = ref<Site[]>([]),
+  universityData = shallowRef<Directory>(),
+  marketOpen = ref(false),
+  uniOpen = ref(false)
+const map = ref<{ fit: () => void; focus: () => void }>()
+const prefs = ref(parsePreferenceQuery(route.query)),
+  caps = ref({ ...limits })
+const state = computed(() => prefs.value.state_code || '')
+const stateName = (code: string) => germanStates.find((s) => s.code === code)?.name || code
+const filterCount = computed(
+  () =>
+    activeFilterTags(prefs.value, stateName(state.value)).length +
+    Object.values(caps.value).filter((v) => v != null).length,
+)
+const raw = shallowRef<Town[]>([])
+let ticket = 0
+async function reload() {
+  const id = ++ticket
+  busy.value = true
+  error.value = ''
+  try {
+    const [rows, h] = await Promise.all([
+      apiFetch<Row[]>('/explore', { method: 'POST', body: { ...prefs.value, state_code: null } }),
+      $fetch<HistoryData>('/market-history.json'),
+    ])
+    if (id !== ticket) return
+    const areas = markets(h)
+    raw.value = rows.map((t) => ({
+      ...t,
+      ...(areas.get(t.ars === '06415000' ? '06435' : t.ars.slice(0, 5)) || {
+        house: null,
+        land: null,
+        trend: null,
+        landTrend: null,
+        areas: 0,
+      }),
+    }))
+  } catch {
+    if (id === ticket) {
+      raw.value = []
+      error.value = 'Daten konnten nicht geladen werden.'
     }
-
-    await router.replace({
-      query: buildPreferenceQuery(value)
-    })
+  } finally {
+    if (id === ticket) busy.value = false
+  }
+}
+const rows = computed(() => raw.value.map((t) => filtered(t, caps.value)))
+const byId = computed(() => new Map(rows.value.map((t) => [t.ars, t])))
+const selected = computed(() => byId.value.get(selection.value) || null)
+const scoped = computed(() => rows.value.filter((t) => t.ars.startsWith(state.value)))
+const matches = computed(() =>
+  scoped.value
+    .filter((t) => t.status === 'matched')
+    .sort((a, b) => (b.score ?? -1) - (a.score ?? -1) || a.name.localeCompare(b.name, 'de')),
+)
+const failed = computed(() => scoped.value.filter((t) => t.status === 'failed').length)
+const percent = (n: number) => (100 * n) / (scoped.value.length || 1) + '%'
+const hasThreshold = computed(
+  () =>
+    Object.values(caps.value).some((x) => x != null) ||
+    Object.entries(prefs.value).some(
+      ([k, v]) => v != null && k !== 'state_code' && k !== 'preset' && !k.endsWith('_weight'),
+    ),
+)
+const summary = computed(() => {
+  const groups = new Map<string, { total: number; count: number; known: number; values: number[] }>()
+  for (const t of rows.value) {
+    const code = t.ars.slice(0, 2)
+    if (!groups.has(code)) groups.set(code, { total: 0, count: 0, known: 0, values: [] })
+    const g = groups.get(code)!
+    g.total++
+    if (t.status !== 'unknown') g.known++
+    if (t.status === 'matched') g.count++
+    const v = value(t, metric.value)
+    if (v != null) g.values.push(v)
+  }
+  return new Map(
+    [...groups].map(([code, g]) => {
+      const v = g.values.sort((a, b) => a - b),
+        n = v.length
+      const amount =
+        metric.value === 'score' && hasThreshold.value
+          ? g.known
+            ? (100 * g.count) / g.known
+            : null
+          : n
+            ? (v[Math.floor(n / 2)] + v[Math.floor((n - 1) / 2)]) / 2
+            : null
+      return [code, { amount, count: g.count, total: g.total, known: g.known }]
+    }),
+  )
+})
+const postal = ref<string[]>([])
+watch(search, async (q) => {
+  postal.value = []
+  if (!/^\d{5}$/.test(q)) return
+  try {
+    const r = await searchPostal(q)
+    if (q === search.value) postal.value = r.items.map((t) => t.ars)
+  } catch {
+    if (q === search.value) notice.value = 'PLZ-Suche nicht verfügbar.'
+  }
+})
+const { searchRegionsAutocomplete: searchPostal } = useRegions()
+const suggestions = computed(() => {
+  const q = search.value.trim().toLocaleLowerCase('de')
+  if (q.length < 2) return []
+  return rows.value
+    .filter((t) => postal.value.includes(t.ars) || t.ars.startsWith(q) || t.name.toLowerCase().includes(q))
+    .sort(
+      (a, b) =>
+        Number(postal.value.includes(b.ars)) - Number(postal.value.includes(a.ars)) ||
+        Number(b.name.toLowerCase() === q) - Number(a.name.toLowerCase() === q) ||
+        (b.pop || 0) - (a.pop || 0),
+    )
+    .slice(0, 8)
+})
+function hideSearch() {
+  setTimeout(() => {
+    search.value = ''
+  }, 160)
+}
+function narrow() {
+  return window.matchMedia('(max-width: 900px)').matches
+}
+function toggle(side: string) {
+  if (narrow()) mobile.value = mobile.value === side ? '' : side
+  else if (side === 'left') left.value = !left.value
+  else right.value = !right.value
+}
+function scope(code: string) {
+  selection.value = ''
+  sites.value = []
+  prefs.value.state_code = code || null
+  mobile.value = ''
+}
+function apply(p: FinderPreferences, l: typeof limits) {
+  if (p.state_code !== state.value) selection.value = ''
+  prefs.value = p
+  caps.value = l
+  sites.value = []
+  mobile.value = ''
+  limit.value = 75
+  reload()
+}
+watch(tab, async (v) => {
+  if (v === 'map') {
+    await nextTick()
+    if (selected.value) map.value?.focus()
+    else map.value?.fit()
+  }
+})
+function pick(id: string) {
+  search.value = ''
+  sites.value = []
+  layers.value = false
+  tab.value = 'map'
+  right.value = true
+  prefs.value.state_code = id.slice(0, 2)
+  selection.value = id
+  mobile.value = narrow() ? 'right' : ''
+  nextTick(() => map.value?.focus())
+}
+async function showSites(group: Site[]) {
+  universityData.value ??= await apiFetch<Directory>('/universities')
+  sites.value = group
+  right.value = true
+  mobile.value = narrow() ? 'right' : ''
+}
+watch(universities, (on) => {
+  if (!on) sites.value = []
+})
+const saved = ref<string[]>([]),
+  compared = ref<string[]>([]),
+  notes = ref<Record<string, string>>({})
+const comparison = computed(() =>
+  compared.value.map((id) => byId.value.get(id)).filter((t): t is Town => !!t),
+)
+function save(id: string) {
+  saved.value = saved.value.includes(id) ? saved.value.filter((x) => x !== id) : [...saved.value, id]
+  notice.value = saved.value.includes(id) ? 'Ort gemerkt' : 'Aus Merkliste entfernt'
+}
+function compare(id: string) {
+  if (compared.value.includes(id)) compared.value = compared.value.filter((x) => x !== id)
+  else if (compared.value.length < 3) compared.value.push(id)
+  else {
+    notice.value = 'Maximal drei Orte. Im Vergleich einen entfernen.'
+    return
+  }
+  notice.value = compared.value.length + ' von 3 Orten im Vergleich'
+}
+const sort = ref<MapMetric>('score'),
+  descending = ref(true),
+  limit = ref(75)
+function sortBy(k: MapMetric) {
+  descending.value =
+    sort.value === k ? !descending.value : !['house', 'land', 'crime', 'jobs', 'uni'].includes(k)
+  sort.value = k
+  limit.value = 75
+}
+const ordered = computed(() => {
+  const list =
+    tab.value === 'saved' ? rows.value.filter((t) => saved.value.includes(t.ars)) : [...matches.value]
+  return list.sort((a, b) => {
+    const x = value(a, sort.value),
+      y = value(b, sort.value)
+    return x == null ? Number(y != null) : y == null ? -1 : (x - y) * (descending.value ? -1 : 1)
+  })
+})
+let hydrated = false
+const storage = 'wohnort.workspace.v1'
+onMounted(() => {
+  try {
+    const data = JSON.parse(localStorage.getItem(storage) || '{}')
+    saved.value = data.saved || []
+    notes.value = data.notes || {}
+    compared.value = data.compared || []
+  } catch {
+    notice.value = 'Merkliste konnte nicht geladen werden.'
+  }
+  for (const k of Object.keys(limits) as (keyof typeof limits)[]) {
+    const v = route.query['limit_' + k]
+    if (typeof v === 'string' && Number.isFinite(+v) && +v >= 0) caps.value[k] = +v
+  }
+  if (keys.includes(route.query.layer as MapMetric)) metric.value = route.query.layer as MapMetric
+  if (tabs.some((t) => t.id === route.query.view)) tab.value = String(route.query.view)
+  if (typeof route.query.place === 'string' && route.query.place.startsWith(state.value))
+    selection.value = route.query.place
+  hydrated = true
+  reload()
+})
+watch(
+  [saved, notes, compared],
+  () => {
+    if (!hydrated) return
+    try {
+      localStorage.setItem(
+        storage,
+        JSON.stringify({ saved: saved.value, notes: notes.value, compared: compared.value }),
+      )
+    } catch {
+      notice.value = 'Speichern im Browser fehlgeschlagen.'
+    }
   },
-  { deep: true }
+  { deep: true, flush: 'sync' },
+)
+watch(
+  [prefs, caps, metric, tab, selection],
+  () => {
+    if (route.path !== '/finder') return
+    const query = buildPreferenceQuery(prefs.value)
+    for (const [k, v] of Object.entries(caps.value)) if (v != null) query['limit_' + k] = String(v)
+    if (metric.value !== 'score') query.layer = metric.value
+    if (tab.value !== 'map') query.view = tab.value
+    if (selection.value) query.place = selection.value
+    router.replace({ query })
+  },
+  { deep: true },
 )
 </script>

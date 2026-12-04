@@ -6,6 +6,7 @@ from app.schemas.recommendation import (
     RecommendationInput,
     RecommendationResponse,
 )
+from app.services.explore import explore
 from app.services.match_map import build_match_map
 from app.services.scoring import ScoringService
 from app.services.universities import directory
@@ -69,3 +70,7 @@ def top_rankings(
         category=category,
         limit=limit,
     )
+
+@router.post("/explore")
+def explore_municipalities(payload: RecommendationInput, session: Session = Depends(get_session)) -> list:
+    return explore(session, payload)

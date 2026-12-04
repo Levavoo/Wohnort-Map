@@ -58,7 +58,12 @@ def frontend(path: str):
 
 if __name__ == "__main__":
     with socket.socket() as listener:
-        listener.bind(("127.0.0.1", 0))
+        # A stable local origin keeps the browser shortlist across restarts.
+        try:
+            listener.bind(("127.0.0.1", 48271))
+        except OSError:
+            listener.bind(("127.0.0.1", 0))
+            print("Ersatzport aktiv. Gespeicherte Orte sind an den Browser und Port gebunden.")
         url = f"http://127.0.0.1:{listener.getsockname()[1]}/finder"
         server = uvicorn.Server(
             uvicorn.Config(app, log_level="warning", access_log=False)

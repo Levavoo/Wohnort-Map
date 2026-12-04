@@ -1,5 +1,6 @@
 <template>
-  <div class="flex min-h-screen flex-col bg-gradient-to-b from-slate-50 to-blue-50 text-slate-900">
+  <NuxtPage v-if="route.path === '/finder'" />
+  <div v-else class="flex min-h-screen flex-col bg-gradient-to-b from-slate-50 to-blue-50 text-slate-900">
     <AppLoadingOverlay />
     <DesktopNotice v-if="useRuntimeConfig().public.desktop" />
 
