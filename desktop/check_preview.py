@@ -31,6 +31,13 @@ with TestClient(app, base_url="http://127.0.0.1") as client:
     assert len(workspace) == info["total"]
     berlin = next(row for row in workspace if row["ars"] == "11000000")
     assert berlin["crime"] and berlin["income"] and berlin["uni"] < 40
+    inhabited = [r for r in workspace if r["pop"]]
+    assert len(inhabited) == 10752
+    for key in ("primary", "secondary", "upper"):
+        assert sum(r.get(key) is not None for r in inhabited) == 10749
+    for key in ("u3", "kita", "staff", "airport", "violent", "gigabit"):
+        assert all(r.get(key) is not None and r[key] >= 0 for r in inhabited)
+    assert 0 < berlin["primary"] < 20 and 0 < berlin["staff"] < 15
     online.cache_clear()
     with patch("review.urlopen", side_effect=OSError("offline")):
         profile = client.get("/api/v1/regions/berlin").json()

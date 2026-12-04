@@ -718,3 +718,45 @@
 .desk .state-label {
   z-index: 1 !important;
 }
+.desk .modes button {
+  justify-content: center;
+}
+.desk .modes button[aria-pressed='true'] {
+  background: #194e73;
+  color: white;
+}
+.desk .indicator-group summary span {
+  float: right;
+  font-size: 11px;
+  font-weight: 400;
+  color: #536473;
+}
+.desk .indicator {
+  padding: 11px 0;
+  border-top: 1px solid #dce3e8;
+  display: grid;
+  gap: 6px;
+}
+.desk .indicator .slider {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.desk .indicator .slider input {
+  flex: 1;
+  min-width: 0;
+}
+.desk .saved-profiles .line {
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+.desk .saved-profiles summary {
+  padding: 7px 0;
+}
+.desk .explain {
+  border-top: 1px solid #dce3e8;
+  padding: 8px 0;
+}
+.desk .explain small {
+  white-space: normal;
+}

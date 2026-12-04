@@ -158,5 +158,21 @@
       "university_locations.csv": "400d2287ca1bb7d1051dc2f99ae84267a39d15e5ff56e6d3b6820fcd1c490986"
     },
     "missing_cells": {}
+  },
+  {
+    "file": "tables/atlas.csv",
+    "rows": 11398,
+    "provider": "Deutschlandatlas HA26, see INDICATORS.md",
+    "observation": "2019–2025 by indicator",
+    "source": "https://deutschlandatlas.bund.de/fileadmin/Downloaddateien/HA26/",
+    "checked": "2026-12-04",
+    "sha256": "ac5c91cfa273adabf7131b37637759e6f7b227530620ae60422051a597eed4c2",
+    "input_sha256": {
+      "Deutschlandatlas_GEM1221_HA26.csv": "c37d8c4890c5433998ab0532afce1fce9675088b552cd2c8c522f997d548f493",
+      "Deutschlandatlas_GEM1222_HA26.csv": "ea76110f4eac0d3b781ba2de352d93aa3f270c561e21cb97e49418d76217d8af",
+      "Deutschlandatlas_GEM1224_HA26.csv": "28c8eb2423288222c3b1a757c42833a812833b124a09b33680b56ad90e465c99",
+      "Deutschlandatlas_GEM1225_HA26.csv": "da74b6b95b59226967cf19c9d4f91ae4f99f7dc01ec5c44ddd9fd7de3ed07fdf",
+      "Deutschlandatlas_KRS1224_HA26.csv": "f2852842a08d41d9f5f47440aff1a60e9fa562aba5a10f2c75f949415c52717c"
+    }
   }
 ]

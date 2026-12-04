@@ -2,6 +2,8 @@
 
 Datenstand für Levavoo/Wohnort-Map, Basiscommit c8bd9e5a1114f4015a6721432ffca1fac4594437. Alle CSV-Dateien sind UTF-8. Gebietsschlüssel als Text lesen, einschließlich führender Nullen. Die Tabellen lassen sich direkt mit pandas, DuckDB oder einem Tabellenkalkulationsprogramm untersuchen. Leere numerische Felder bedeuten fehlende Angaben. Die Datenbank auf dem eigenen Rechner wurde nicht abgefragt.
 
+[Ergänzung vom 4. Dezember · Datenprüfung, Deutschlandatlas und detaillierte Gewichtung](INDICATORS.md)
+
 ## Verwendung im Fork
 
 In einer bereits vorhandenen backend/.env den bisherigen, datierten DELFI-Eintrag durch `OEPNV_GTFS_URLS=https://mobi.nrw/gtfs-deutschland-gesamt.zip` ersetzen, sofern es sich um den Standardfeed handelt. Eigene Feeds bleiben konfigurierbar. Der Import folgt der Herausgeber-Weiterleitung und verwendet den Cache der konkreten Edition. Bei OSM lädt ein bewusst ausgelöster Neuimport mit OSM_FORCE_IMPORT=1 auch den Extrakt neu und prüft beim Geofabrik-Server dessen Prüfsumme vor dem Dateiaustausch. Für den normalen Betrieb gelten die bestehenden PostGIS- und Importvoraussetzungen des Forks. Der Testlauf umfasste 19 Backendtests; kein Vollimport der deutschen PBF oder Fahrpläne in eine produktive Datenbank.

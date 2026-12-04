@@ -1,5 +1,6 @@
+import { extra } from './indicators'
 import { bounds, change, type Interval, type HistoryData, type Series } from './marketTrend'
-export type Row = {
+export type Row = Record<keyof typeof extra, number | null> & {
   ars: string
   slug: string
   name: string
@@ -23,9 +24,14 @@ export type Town = Row & {
   land: Interval | null
   trend: Interval | null
   landTrend: Interval | null
+  groupScores?: (number | null)[]
+  coverage?: number | null
+  passed?: number
+  required?: number
   areas: number
 }
 export const metrics = {
+  ...extra,
   score: ['Passung', 'Punkte', 'Persönliche Gewichtung', [40, 45, 50, 60]],
   house: ['Hauspreis', '€/m²', 'Marktgebiet · Untergrenze 2024', [1500, 2500, 3500, 5000]],
   land: ['Bauland', '€/m²', 'Marktgebiet · Untergrenze 2024', [75, 150, 300, 600]],

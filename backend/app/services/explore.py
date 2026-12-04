@@ -9,6 +9,30 @@ from app.services.scoring import CATEGORY_LABELS, ScoringService
 
 
 @cache
+def atlas():
+    result = {}
+    for row in rows("atlas"):
+        key = row.pop("key")
+        result[key] = {k: float(v) for k, v in row.items() if v}
+    return result
+
+
+@cache
+def airports():
+    return [
+        {"lat": float(r["latitude"]), "lon": float(r["longitude"])}
+        for r in rows("scheduled_airports")
+    ]
+
+
+@lru_cache(maxsize=20000)
+def airport_distance(lat, lon):
+    if lat is None or lon is None:
+        return None
+    return min((universities.distance(lat, lon, s) for s in airports()), default=None)
+
+
+@cache
 def forest():
     return {
         r["region_ars"]: float(r["forest_share_pct"])
@@ -38,10 +62,21 @@ def explore(session, preferences):
         pop = population_register().get(key)
         status, score, reasons = assess_region(r, s, p, pop)
         offenses = next((x for x in crime.get(district, []) if x["offense_code"] == "------"), {})
+        rates = {
+            x["offense_code"]: float(x["rate_per_100k"])
+            for x in crime.get(district, [])
+            if x["rate_per_100k"]
+        }
         wage = income.get(district, {})
         jobs = labour.get("06415" if key == "06435014" else district, {})
         output.append(
             {
+                **atlas().get(district, {}),
+                **atlas().get(key, {}),
+                "airport": airport_distance(r.centroid_lat, r.centroid_lon),
+                "violent": rates.get("892000"),
+                "burglary": rates.get("435*00"),
+                "theft": rates.get("****00"),
                 "ars": r.ars,
                 "slug": r.slug or r.ars,
                 "name": r.name,

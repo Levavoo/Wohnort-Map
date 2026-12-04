@@ -2,9 +2,9 @@
 
 **Windows 10/11 (x64)** · Nach `git pull --ff-only` die Datei [Wohnort-Map.exe](Wohnort-Map.exe) im Projektordner doppelklicken. Die EXE zusammen mit dem Ordner `desktop/runtime` im Repository lassen. Der Finder öffnet sich im Standardbrowser. Das Konsolenfenster offen lassen und zum Beenden dort Strg+C drücken.
 
-Die unsignierte Vorschau enthält lokale Bewertungen für 4.955 von 10.981 Gemeinden. Karten und zusätzliche Ortsdetails benötigen Internet. Die EXE ist ein separater Build und muss bei Änderungen neu erstellt werden. [Datenumfang und Paketbau](desktop/README.md)
+Die unsignierte Vorschau startet im detaillierten Profil mit 29 Einzelwerten in zehn Gruppen. Unter „Einzelwerte bearbeiten“ eine Gruppe wählen, Grenzen und Idealwerte setzen und „Filter anwenden“ drücken. „Meine Profile“ speichert mehrere Varianten lokal. Das Standardprofil berücksichtigt 10.392 Orte bei mindestens 80 % gewichteter Abdeckung. Das einfache Profil nutzt weiter die 4.955 klassischen Bewertungen. [Datenprüfung und Berechnung](resources/2026-12/INDICATORS.md). Karten und zusätzliche Ortsdetails benötigen Internet. Die EXE ist ein separater Build und muss bei Änderungen neu erstellt werden. [Datenumfang und Paketbau](desktop/README.md)
 
-[Aktualisierte Datenquellen, neun CSV-Tabellen und Gebietsstände (Dezember 2026)](resources/2026-12/README.md)
+[Aktualisierte Datenquellen, zehn CSV-Tabellen und Gebietsstände (Dezember 2026)](resources/2026-12/README.md)
 
 
 Wohnort-Kompass ist ein Monorepo fuer einen datenbasierten Wohnortvergleich fuer Gemeinden in Deutschland. Das Projekt kombiniert:

@@ -47,8 +47,9 @@
         />
         <div v-if="search.trim().length >= 2" class="floating">
           <button v-for="t in suggestions" :key="t.ars" @mousedown.prevent @click="pick(t.ars)">
-            <b>{{ t.name }}</b
-            ><small>{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ t.ars }}</small></button
+            <b>{{ t.name }}</b><small
+              >{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ t.ars }}</small
+            ></button
           ><small v-if="!suggestions.length">Keine lokalen Treffer</small>
         </div>
       </div>
@@ -59,7 +60,7 @@
       <label v-if="tab === 'map'" class="theme"
         ><span>Färbung</span
         ><select v-model="metric" aria-label="Kartenfarbe">
-          <option v-for="k in keys" :key="k" :value="k">{{ metrics[k][0] }}</option>
+          <option v-for="k in mapKeys" :key="k" :value="k">{{ metrics[k][0] }}</option>
         </select></label
       >
       <div v-if="tab === 'map'" class="layerbox">
@@ -87,7 +88,7 @@
     </div>
     <div class="work" @click="layers = false">
       <aside class="left pane" :class="{ hiddenDesk: !left, mobileOpen: mobile === 'left' }">
-        <ExploreFilters :prefs="prefs" :limits="caps" @apply="apply" />
+        <ExploreFilters :profile="profile" :prefs="prefs" :limits="caps" @apply="apply" />
       </aside>
       <section v-show="tab === 'map'" class="map-wrap">
         <ExploreMap
@@ -156,23 +157,65 @@
                 </button>
               </div>
               <div class="line">
-                <span :class="'status ' + selected.status">{{ statusText[selected.status] }}</span
-                ><b>{{ fmt(selected.score) }} / 100</b>
+                <span :class="'status ' + selected.status">{{ statusText[selected.status] }}</span><b
+                  >{{ fmt(selected.score) }} / 100</b
+                >
               </div>
+              <small v-if="profile.advanced"
+                >{{ selected.passed }} von {{ selected.required }} Grenzen erfüllt ·
+                {{ fmt(selected.coverage) }} % gewichtete Daten</small
+              >
               <small v-for="r in selected.reasons" :key="r">{{ r }}</small>
               <div class="pair">
                 <button class="control" @click="compare(selected.ars)">
-                  {{ compared.includes(selected.ars) ? 'Entfernen' : 'Vergleichen +' }}</button
-                ><NuxtLink class="primary" :to="'/region/' + selected.slug"
+                  {{ compared.includes(selected.ars) ? 'Entfernen' : 'Vergleichen +' }}</button><NuxtLink
+                  class="primary"
+                  :to="'/region/' + selected.slug"
                   >Ortsprofil <DeskIcon name="arrow"
                 /></NuxtLink>
               </div>
             </div>
+            <div class="block-pad" v-if="profile.advanced && (highlights.best || highlights.missing)">
+              <small v-if="highlights.best"><b>Höchste Einzelwerte</b> · {{ highlights.best }}</small>
+              <small v-if="highlights.weak"><b>Unter 80 Punkten</b> · {{ highlights.weak }}</small>
+              <small v-if="highlights.missing"><b>Ohne Punkteangabe</b> · {{ highlights.missing }}</small>
+            </div>
+            <details v-if="profile.advanced">
+              <summary>Wie entsteht die Passung?</summary>
+              <div class="block-pad">
+                <small
+                  >100 Punkte am Ideal oder besser. Fehlende Werte bleiben offen. Gewichte verteilen sich
+                  innerhalb jeder Gruppe. Der Gesamtwert nutzt nur verfügbare Anteile.</small
+                >
+                <div v-for="g in breakdown" :key="g.name" class="explain">
+                  <div class="line">
+                    <b>{{ g.name }} · {{ g.weight }}/5</b><b>{{ fmt(g.score) }}</b>
+                  </div>
+                  <div v-for="x in g.entries" :key="x.key" class="explain">
+                    <div class="line">
+                      <span>{{ metrics[x.key][0] }}</span><b>{{
+                        x.weight ? fmt(x.points) + ' P.' : 'Nur Grenze'
+                      }}</b>
+                    </div>
+                    <small
+                      >{{ display(selected[x.key], metrics[x.key][1]) }} · Ideal
+                      {{ lower(x.key) ? '≤' : '≥' }} {{ fmt(profile.rules[x.key].ideal) }} · Gewicht
+                      {{ profile.rules[x.key].weight }}/5</small
+                    >
+                    <small v-if="profile.rules[x.key].limit != null"
+                      >Pflicht {{ lower(x.key) ? '≤' : '≥' }} {{ fmt(profile.rules[x.key].limit) }}</small
+                    ><small>{{ metrics[x.key][2] }}{{ x.points == null ? ' · Bewertung offen' : '' }}</small>
+                  </div>
+                </div>
+                <small v-if="!breakdown.length"
+                  >Keine Einzelwerte gewichtet. Nur Grenzen werden geprüft.</small
+                >
+              </div>
+            </details>
             <div class="block-pad">
               <h3>Kaufmarkt · 2024</h3>
               <div v-for="k in priceKeys" :key="k" class="stat">
-                <span>{{ metrics[k][0] }}</span
-                ><b>{{ display(selected[k], metrics[k][1]) }}</b>
+                <span>{{ metrics[k][0] }}</span><b>{{ display(selected[k], metrics[k][1]) }}</b>
               </div>
               <small
                 >Trend seit 2020.
@@ -186,8 +229,7 @@
             <div class="block-pad">
               <h3>Ort & Umfeld</h3>
               <div v-for="k in localKeys" :key="k" class="stat" :title="metrics[k][2]">
-                <span>{{ metrics[k][0] }}</span
-                ><b>{{ display(selected[k], metrics[k][1]) }}</b>
+                <span>{{ metrics[k][0] }}</span><b>{{ display(selected[k], metrics[k][1]) }}</b>
               </div>
               <small
                 >Kriminalität, Einkommen und Arbeit auf Kreisebene. Hochschulen nach gewähltem Profil,
@@ -195,11 +237,12 @@
               >
             </div>
             <details>
-              <summary>Passung nach Kategorie</summary>
+              <summary>
+                {{ profile.advanced ? 'Frühere Kategorien · separat' : 'Passung nach Kategorie' }}
+              </summary>
               <div class="block-pad">
                 <div class="stat" v-for="c in recommendationCategories" :key="c.key">
-                  <span>{{ c.label }}</span
-                  ><b>{{ fmt(selected.categories[c.key]) }}</b>
+                  <span>{{ c.label }}</span><b>{{ fmt(selected.categories[c.key]) }}</b>
                 </div>
               </div>
             </details>
@@ -240,7 +283,10 @@
             <div class="meter">
               <i :style="{ width: percent(matches.length) }" /><i :style="{ width: percent(failed) }" />
             </div>
-            <small v-if="desktop">Vorschau mit unvollständigen Scores. Details unter „Daten“.</small>
+            <small v-if="profile.advanced"
+              >Detailliertes Profil · {{ profile.coverage }} % Mindestabdeckung der Gewichte. Fehlende
+              Pflichtwerte bleiben offen. Bei teilweiser Abdeckung können auch Preise fehlen.</small
+            ><small v-else-if="desktop">Vorschau mit unvollständigen Scores. Details unter „Daten“.</small>
           </div>
           <div class="panel-head">
             <h3>Beste Treffer</h3>
@@ -251,7 +297,8 @@
               <span>{{ i + 1 }}</span><span
                 ><b>{{ t.name }}</b
                 ><small
-                  >{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ fmt(t.pop) }} Einw.</small
+                  >{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ fmt(t.pop) }} Einw.
+                  <template v-if="profile.advanced">· {{ fmt(t.coverage) }} % Daten</template></small
                 ></span
               ><b>{{ fmt(t.score) }}</b>
             </button>
@@ -268,7 +315,7 @@
             Vergleich ({{ compared.length }}/3)
           </button>
           <NuxtLink v-else-if="compared.length" class="control" :to="'/compare?ars=' + compared.join(',')"
-            >Ausführlicher Vergleich ↗</NuxtLink
+            >Klassischer Vergleich ↗</NuxtLink
           >
         </div>
         <p class="hint">
@@ -286,13 +333,29 @@
               <tr>
                 <th>Kennzahl</th>
                 <th v-for="t in comparison" :key="t.ars">
-                  <button @click="pick(t.ars)">{{ t.name }}</button
-                  ><button :aria-label="t.name + ' entfernen'" @click="compare(t.ars)">×</button>
+                  <button @click="pick(t.ars)">{{ t.name }}</button><button
+                    :aria-label="t.name + ' entfernen'"
+                    @click="compare(t.ars)"
+                  >
+                    ×
+                  </button>
                 </th>
               </tr>
             </thead>
             <tbody>
-              <tr v-for="k in keys" :key="k">
+              <tr v-if="profile.advanced">
+                <td>Profil · Datenabdeckung</td>
+                <td v-for="t in comparison" :key="t.ars">
+                  {{ statusText[t.status] }} · {{ fmt(t.coverage) }} %
+                </td>
+              </tr>
+              <template v-if="profile.advanced"
+                ><tr v-for="(g, i) in groups" :key="g.name">
+                  <td>{{ g.name }} · Punkte</td>
+                  <td v-for="t in comparison" :key="t.ars">{{ fmt(t.groupScores?.[i]) }}</td>
+                </tr></template
+              >
+              <tr v-for="k in columns" :key="k">
                 <td>
                   {{ metrics[k][0] }}<small>{{ metrics[k][2] }}</small>
                 </td>
@@ -312,7 +375,7 @@
                 <tr>
                   <th>Ort</th>
                   <th v-if="tab === 'saved'">Notiz</th>
-                  <th v-for="k in keys" :key="k">
+                  <th v-for="k in columns" :key="k">
                     <button @click="sortBy(k)">
                       {{ metrics[k][0] }} {{ sort === k ? (descending ? '↓' : '↑') : '' }}</button
                     ><small>{{ metrics[k][1] }}</small>
@@ -341,7 +404,8 @@
                       <button @click="pick(t.ars)">{{ t.name }}</button>
                     </div>
                     <small
-                      >{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ statusText[t.status] }}</small
+                      >{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ statusText[t.status] }}
+                      <template v-if="profile.advanced">· {{ fmt(t.coverage) }} % Daten</template></small
                     >
                   </td>
                   <td v-if="tab === 'saved'">
@@ -351,7 +415,7 @@
                       placeholder="Notiz hinzufügen"
                     />
                   </td>
-                  <td v-for="k in keys" :key="k">{{ display(t[k]) }}</td>
+                  <td v-for="k in columns" :key="k">{{ display(t[k]) }}</td>
                 </tr>
               </tbody>
             </table>
@@ -369,8 +433,7 @@
         busy
           ? 'Daten werden geladen …'
           : fmt(scoped.length) + ' Gemeinden · ' + (state ? stateName(state) : 'Deutschland')
-      }}</span
-      ><span>{{ notice }}</span
+      }}</span><span>{{ notice }}</span
       ><NuxtLink to="/methodik">Methodik & Quellen</NuxtLink>
     </footer>
   </div>
@@ -400,6 +463,7 @@ import {
 } from '~/utils/explore'
 import type { HistoryData } from '~/utils/marketTrend'
 import type { Site, Directory } from '~/utils/universities'
+import { assess, plan, decode, encode, groups, lower, ids, type Profile, type Detail } from '~/utils/detailed'
 import '~/assets/css/explore.css'
 useHead({ title: 'Wohnortkompass · Deutschland' })
 const desktop = useRuntimeConfig().public.desktop
@@ -417,6 +481,7 @@ const tab = ref<string>('map'),
   right = ref(true),
   mobile = ref(''),
   layers = ref(false)
+const mapKeys: MapMetric[] = ['score', ...keys.filter((k) => k !== 'score')]
 const metric = ref<MapMetric>('score'),
   search = ref(''),
   selection = ref(''),
@@ -424,7 +489,7 @@ const metric = ref<MapMetric>('score'),
   error = ref(''),
   busy = ref(true)
 const priceKeys = ['house', 'land', 'trend', 'landTrend'] as const,
-  localKeys = ['pop', 'density', 'forest', 'crime', 'income', 'jobs', 'uni'] as const
+  localKeys = keys.filter((k) => !['score', ...priceKeys].includes(k))
 const amenities = [
   ['childcare', 'Kitas'],
   ['school', 'Schulen'],
@@ -441,12 +506,23 @@ const sites = ref<Site[]>([]),
 const map = ref<{ fit: () => void; focus: () => void }>()
 const prefs = ref(parsePreferenceQuery(route.query)),
   caps = ref({ ...limits })
+const profile = shallowRef(decode(route.query.detail, !('climate' in route.query)))
+for (const k of Object.keys(limits) as (keyof typeof limits)[]) {
+  const v = route.query['limit_' + k]
+  if (typeof v === 'string' && Number.isFinite(+v) && +v >= 0) caps.value[k] = +v
+}
+profile.value.rules.house.limit = caps.value.house
+profile.value.rules.land.limit = caps.value.land
 const state = computed(() => prefs.value.state_code || '')
 const stateName = (code: string) => germanStates.find((s) => s.code === code)?.name || code
-const filterCount = computed(
-  () =>
-    activeFilterTags(prefs.value, stateName(state.value)).length +
-    Object.values(caps.value).filter((v) => v != null).length,
+const filterCount = computed(() =>
+  profile.value.advanced
+    ? profile.value.minimums.filter((x) => x != null).length +
+      ids.filter((k) => profile.value.rules[k].limit != null).length +
+      [prefs.value.population_min, prefs.value.population_max, caps.value.score].filter((v) => v != null)
+        .length
+    : activeFilterTags(prefs.value, stateName(state.value)).length +
+      Object.values(caps.value).filter((v) => v != null).length,
 )
 const raw = shallowRef<Town[]>([])
 let ticket = 0
@@ -463,6 +539,10 @@ async function reload() {
     const areas = markets(h)
     raw.value = rows.map((t) => ({
       ...t,
+      air: t.categories.air ?? null,
+      climate: t.categories.climate ?? null,
+      safety: t.categories.safety ?? null,
+      oepnv: t.categories.oepnv ?? null,
       ...(areas.get(t.ars === '06415000' ? '06435' : t.ars.slice(0, 5)) || {
         house: null,
         land: null,
@@ -480,7 +560,37 @@ async function reload() {
     if (id === ticket) busy.value = false
   }
 }
-const rows = computed(() => raw.value.map((t) => filtered(t, caps.value)))
+const items = computed(() => plan(profile.value))
+const rows = computed<Town[]>(() => {
+  if (!profile.value.advanced) return raw.value.map((t) => filtered(t, caps.value))
+  const p = profile.value,
+    f = prefs.value,
+    list = items.value,
+    min = caps.value.score
+  return raw.value.map((t) => assess(t, p, f, list, undefined, min, (k) => metrics[k][0]))
+})
+const breakdown = computed(() => {
+  const parts: Detail[] = []
+  if (selected.value) assess(selected.value, profile.value, prefs.value, items.value, parts)
+  return groups
+    .map((g, i) => ({
+      name: g.name,
+      entries: parts.filter((x) => g.keys.includes(x.key)),
+      score: selected.value?.groupScores?.[i],
+      weight: profile.value.groups[i],
+    }))
+    .filter((g) => g.entries.length)
+})
+const highlights = computed(() => {
+  const list = breakdown.value.flatMap((g) => g.entries).filter((x) => x.weight)
+  const names = (xs: Detail[]) => xs.map((x) => metrics[x.key][0]).join(', ')
+  const known = list.filter((x) => x.points != null).sort((a, b) => a.points! - b.points!)
+  return {
+    best: names(known.slice(-2).reverse()),
+    weak: names(known.filter((x) => x.points! < 80).slice(0, 2)),
+    missing: names(list.filter((x) => x.points == null)),
+  }
+})
 const byId = computed(() => new Map(rows.value.map((t) => [t.ars, t])))
 const selected = computed(() => byId.value.get(selection.value) || null)
 const scoped = computed(() => rows.value.filter((t) => t.ars.startsWith(state.value)))
@@ -491,12 +601,13 @@ const matches = computed(() =>
 )
 const failed = computed(() => scoped.value.filter((t) => t.status === 'failed').length)
 const percent = (n: number) => (100 * n) / (scoped.value.length || 1) + '%'
-const hasThreshold = computed(
-  () =>
-    Object.values(caps.value).some((x) => x != null) ||
-    Object.entries(prefs.value).some(
-      ([k, v]) => v != null && k !== 'state_code' && k !== 'preset' && !k.endsWith('_weight'),
-    ),
+const hasThreshold = computed(() =>
+  profile.value.advanced
+    ? filterCount.value > 0
+    : Object.values(caps.value).some((x) => x != null) ||
+      Object.entries(prefs.value).some(
+        ([k, v]) => v != null && k !== 'state_code' && k !== 'preset' && !k.endsWith('_weight'),
+      ),
 )
 const summary = computed(() => {
   const groups = new Map<string, { total: number; count: number; known: number; values: number[] }>()
@@ -508,7 +619,7 @@ const summary = computed(() => {
     if (t.status !== 'unknown') g.known++
     if (t.status === 'matched') g.count++
     const v = value(t, metric.value)
-    if (v != null) g.values.push(v)
+    if (v != null && (metric.value !== 'score' || t.status === 'matched')) g.values.push(v)
   }
   return new Map(
     [...groups].map(([code, g]) => {
@@ -570,14 +681,24 @@ function scope(code: string) {
   prefs.value.state_code = code || null
   mobile.value = ''
 }
-function apply(p: FinderPreferences, l: typeof limits) {
-  if (p.state_code !== state.value) selection.value = ''
+function apply(p: FinderPreferences, l: typeof limits, d: Profile) {
+  // Detailed scoring runs locally. Only a changed university subset needs new distances.
+  const previous = prefs.value
+  const reuse =
+    d.advanced &&
+    !busy.value &&
+    !error.value &&
+    previous.university_field === p.university_field &&
+    previous.university_kind === p.university_kind &&
+    previous.university_top === p.university_top
+  profile.value = d
+  if ((p.state_code || '') !== state.value) selection.value = ''
   prefs.value = p
   caps.value = l
   sites.value = []
   mobile.value = ''
   limit.value = 75
-  reload()
+  if (!reuse) reload()
 }
 watch(tab, async (v) => {
   if (v === 'map') {
@@ -625,12 +746,21 @@ function compare(id: string) {
   }
   notice.value = compared.value.length + ' von 3 Orten im Vergleich'
 }
+const columns = computed(() =>
+  Array.from(
+    new Set<MapMetric>([
+      'score',
+      ...(profile.value.advanced ? items.value.map((x) => x.key) : []),
+      ...priceKeys,
+      ...keys,
+    ]),
+  ),
+)
 const sort = ref<MapMetric>('score'),
   descending = ref(true),
   limit = ref(75)
 function sortBy(k: MapMetric) {
-  descending.value =
-    sort.value === k ? !descending.value : !['house', 'land', 'crime', 'jobs', 'uni'].includes(k)
+  descending.value = sort.value === k ? !descending.value : !ids.some((id) => id === k && lower(id))
   sort.value = k
   limit.value = 75
 }
@@ -653,10 +783,6 @@ onMounted(() => {
     compared.value = data.compared || []
   } catch {
     notice.value = 'Merkliste konnte nicht geladen werden.'
-  }
-  for (const k of Object.keys(limits) as (keyof typeof limits)[]) {
-    const v = route.query['limit_' + k]
-    if (typeof v === 'string' && Number.isFinite(+v) && +v >= 0) caps.value[k] = +v
   }
   if (keys.includes(route.query.layer as MapMetric)) metric.value = route.query.layer as MapMetric
   if (tabs.some((t) => t.id === route.query.view)) tab.value = String(route.query.view)
@@ -681,11 +807,12 @@ watch(
   { deep: true, flush: 'sync' },
 )
 watch(
-  [prefs, caps, metric, tab, selection],
+  [prefs, caps, metric, tab, selection, profile],
   () => {
     if (route.path !== '/finder') return
     const query = buildPreferenceQuery(prefs.value)
     for (const [k, v] of Object.entries(caps.value)) if (v != null) query['limit_' + k] = String(v)
+    query.detail = encode(profile.value)
     if (metric.value !== 'score') query.layer = metric.value
     if (tab.value !== 'map') query.view = tab.value
     if (selection.value) query.place = selection.value

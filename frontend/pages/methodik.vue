@@ -2,6 +2,17 @@
   <section class="space-y-6">
     <h1 class="text-2xl font-bold">Methodik und Datenquellen</h1>
 
+    <section class="space-y-3 rounded-xl border border-slate-200 bg-white p-6 text-sm">
+      <h2 class="text-lg font-semibold">Karte · detailliertes Suchprofil</h2>
+      <p>Der Finder startet mit zehn Gruppen. Einzelgewichte teilen das Gruppengewicht proportional auf. Ein Idealwert oder besser ergibt 100 Punkte. Bis zum jeweiligen Nullpunkt sinkt der Wert linear. Die Vorgaben sind veränderbare Suchpräferenzen. Sie sind keine amtlichen Qualitätsgrenzen.</p>
+      <p>Die Passung ist der gewichtete Mittelwert der verfügbaren Einzelpunkte. Die Abdeckung zeigt deren Anteil am geplanten Gewicht. Standardmäßig sind 80 % erforderlich. Für vollständig vergleichbare Daten 100 % wählen. Ein offenes Preisband kann den Vergleich verzerren, weil es keine Preispunkte liefert. Bei geschlossenen Bändern zählt die Obergrenze.</p>
+      <p>Pflichtgrenzen gelten unabhängig vom Gewicht. Bei einem Gruppenminimum müssen alle darin gewichteten Werte vorliegen. Fehlende Nachweise bleiben offen. Ein sicherer Verstoß schließt den Ort aus. Nur Orte mit bestätigter Wohnbevölkerung erscheinen unter den Treffern.</p>
+      <p>Schulzeiten sind modellierte Pkw-Werte für Gemeinden. Betreuungsquoten und Personalschlüssel gelten für Kreise. Die Quote beinhaltet Tagespflege und kann durch Betreuung über Kreisgrenzen hinweg über 100 % liegen. Sie sagt nichts über freie Plätze aus. Luftlinien beginnen am Gemeindemittelpunkt.</p>
+      <p>Quelle für die neuen Bildungs-, Betreuungs-, Versorgungs-, Bevölkerungs- und Breitbandindikatoren ist der
+      <a class="underline" href="https://deutschlandatlas.bund.de/fileadmin/Downloaddateien/HA26/Indikatoren_Deutschlandatlas_HA26.pdf">Deutschlandatlas, Oktober 2026, mit Einzelnachweisen</a>.
+      Datenbasis sind die Erreichbarkeitsmodelle von Thünen, © OpenStreetMap-Mitwirkende, Schulverzeichnisse der Länder, amtliche Statistik, BBSR und Breitbandatlas. Die Berichtsjahre stehen am jeweiligen Indikator.</p>
+      <p>Die folgenden Erläuterungen beschreiben die bisherigen Kategorien im einfachen Profil und auf den klassischen Detailseiten.</p>
+    </section>
     <div class="rounded-xl border border-slate-200 bg-white p-6">
       <h2 class="mb-3 text-lg font-semibold">Worum es bei der Methodik geht</h2>
       <div class="space-y-3 text-sm text-slate-700">

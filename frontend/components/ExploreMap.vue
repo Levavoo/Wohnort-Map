@@ -17,13 +17,17 @@
       <small>{{
         nationalScore
           ? 'Anteil unter Gemeinden mit prüfbaren Grenzen'
-          : metrics[metric][2] + (!state ? ' · Median je Gemeinde im Land' : '')
+          : metrics[metric][2] +
+            (!state ? (metric === 'score' ? ' · Median der Treffer' : ' · Median je Gemeinde im Land') : '')
       }}</small>
+      <small v-if="metric === 'score' && !nationalScore"
+        >Skala nach Verteilung der Treffer · Weiß ohne Wert</small
+      >
       <div class="scale">
         <span v-for="(c, i) in colors" :key="c"><i :style="{ background: c }" />{{ labels[i] }}</span>
       </div>
       <small v-if="state && metric === 'score'"
-        >Grau · verfehlt &nbsp; / &nbsp; Schraffur · Daten offen</small
+        >Grün · passend &nbsp; / &nbsp; Grau · verfehlt &nbsp; / &nbsp; Schraffur · Daten offen</small
       >
       <small v-else-if="metric !== 'score'"
         >Weiß · keine Angabe <template v-if="state"> · gedimmt bei verfehlten Grenzen</template></small
@@ -105,9 +109,19 @@ const amenityRequests = new Map<string, ReturnType<typeof fetchAmenityPois>>()
 const nationalScore = computed(() => !props.state && props.metric === 'score' && props.share)
 const trend = computed(() => ['trend', 'landTrend'].includes(props.metric))
 const colors = computed(() => (trend.value ? trendColors : props.metric === 'score' ? matchColors : palette))
-const cuts = computed<readonly number[]>(() =>
-  nationalScore.value ? [20, 40, 60, 80] : metrics[props.metric][3],
-)
+const cuts = computed<readonly number[]>(() => {
+  if (nationalScore.value) return [20, 40, 60, 80]
+  if (props.metric !== 'score') return metrics[props.metric][3]
+  const values = (
+    props.state
+      ? [...props.rows.values()].filter((t) => t.status === 'matched').map((t) => t.score)
+      : [...props.summary.values()].map((s) => s.amount)
+  )
+    .filter((x): x is number => x != null)
+    .sort((a, b) => a - b)
+  const breaks = [1, 2, 3, 4].map((i) => Math.round(values[Math.floor((i * values.length) / 5)] * 10) / 10)
+  return values.length >= 5 && new Set(breaks).size === 4 ? breaks : [20, 40, 60, 80]
+})
 const labels = computed(() =>
   trend.value
     ? ['fallend', 'offen', 'steigend']
@@ -161,6 +175,7 @@ function paint() {
       n == null
         ? '#fff'
         : colors.value[trend.value ? Math.sign(n) + 1 : cuts.value.filter((c) => n >= c).length]
+    if (t && k === 'score' && t.status === 'matched' && n == null) color = matchColors[3]
     if (t && k === 'score' && t.status !== 'matched')
       color = t.status === 'failed' ? '#c4c7ca' : 'url(#unknown-area)'
     layer.setStyle({
