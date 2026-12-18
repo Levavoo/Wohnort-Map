@@ -760,3 +760,8 @@
 .desk .explain small {
   white-space: normal;
 }
+.desk .state-picker summary {cursor:pointer;font-weight:600;padding:6px 0}
+.desk .state-picker small {display:block;font-weight:400}
+.desk .state-picker fieldset {max-height:240px;overflow:auto;padding:6px 0;margin:0;border:0}
+.desk .state-picker fieldset label {display:flex;flex-direction:row;align-items:center;gap:8px;padding:4px 0}
+.desk .state-picker input[type=checkbox] {width:16px;height:16px}

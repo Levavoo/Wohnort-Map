@@ -53,12 +53,16 @@
         </details>
       </div>
       <div class="block-pad">
-        <label
-          >Bundesland<select v-model="draft.state_code">
-            <option :value="null">Ganz Deutschland</option>
-            <option v-for="s in germanStates" :key="s.code" :value="s.code">{{ s.name }}</option>
-          </select></label
-        >
+        <details class="state-picker">
+          <summary>Bundesländer <small>{{ stateSelectionName(regionDraft) }}</small></summary>
+          <fieldset>
+            <legend class="sr-only">Suchgebiet</legend>
+            <button type="button" class="link" @click="regionDraft=[]">Ganz Deutschland</button>
+            <label v-for="s in germanStates" :key="s.code">
+              <input type="checkbox" v-model="regionDraft" :value="s.code" />{{s.name}}
+            </label>
+          </fieldset>
+        </details>
         <div class="pair">
           <label
             >Einwohner ab<input
@@ -238,17 +242,18 @@
   </form>
 </template>
 <script setup lang="ts">
-import { germanStates } from '~/composables/useGermanStates'
+import { germanStates, selectedStateCodes, stateSelectionName } from '~/composables/useGermanStates'
 import { DEFAULT_FINDER_PREFERENCES, type FinderPreferences } from '~/composables/usePreferenceQuery'
 import { recommendationCategories } from '~/utils/recommendationConfig'
 import { finderPresets } from '~/utils/finderPresets'
 import { fields, kinds } from '~/utils/universities'
 import { limits } from '~/utils/explore'
 import { fresh, valid, groups, type Profile } from '~/utils/detailed'
-const props = defineProps<{ profile: Profile; prefs: FinderPreferences; limits: typeof limits }>()
-const emit = defineEmits<{ apply: [FinderPreferences, typeof limits, Profile] }>()
+const props = defineProps<{ states:string[]; profile: Profile; prefs: FinderPreferences; limits: typeof limits }>()
+const emit = defineEmits<{ apply: [FinderPreferences, typeof limits, Profile,string[]] }>()
 const copy = <T,>(v: T): T => JSON.parse(JSON.stringify(v))
 const profile = ref(copy(props.profile))
+const regionDraft=ref([...props.states])
 const draft = ref({ ...props.prefs }),
   caps = ref({ ...props.limits })
 watch(
@@ -259,12 +264,7 @@ watch(
     caps.value = { ...props.limits }
   },
 )
-watch(
-  () => props.prefs.state_code,
-  (code) => {
-    draft.value.state_code = code
-  },
-)
+watch(() => props.states, codes => {regionDraft.value=[...codes]})
 function jump(event: Event) {
   const select = event.target as HTMLSelectElement
   if (!select.value) return
@@ -291,7 +291,7 @@ function clean<T extends object>(v: T): T {
   return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, x === '' ? null : x])) as T
 }
 function apply() {
-  emit('apply', clean(draft.value), clean(caps.value), normalized())
+  emit('apply', clean(draft.value), clean(caps.value), normalized(),selectedStateCodes(regionDraft.value))
 }
 function normalized() {
   const p = copy(profile.value)
@@ -301,7 +301,7 @@ function normalized() {
   p.rules.land = { ...p.rules.land, limit: clean(caps.value).land }
   return p
 }
-type Saved = { name: string; p: FinderPreferences; c: typeof limits; d: Profile }
+type Saved = { states?:string[]; name: string; p: FinderPreferences; c: typeof limits; d: Profile }
 const profiles = ref<Saved[]>([]),
   name = ref(''),
   message = ref('')
@@ -328,10 +328,11 @@ function save() {
   if (profiles.value.some((x) => x.name === title) && !confirm('Profil überschreiben?')) return
   persist([
     ...profiles.value.filter((x) => x.name !== title),
-    { name: title, p: clean(draft.value), c: clean(caps.value), d: normalized() },
+    { states:selectedStateCodes(regionDraft.value), name: title, p: clean(draft.value), c: clean(caps.value), d: normalized() },
   ])
 }
 function load(x: Saved) {
+  regionDraft.value=selectedStateCodes(x.states??x.p.state_code)
   name.value = x.name
   draft.value = copy(x.p)
   caps.value = copy(x.c)
@@ -343,6 +344,7 @@ function remove(i: number) {
   if (confirm('Profil löschen?')) persist(profiles.value.filter((_, j) => j !== i))
 }
 function reset() {
+  regionDraft.value=[]
   profile.value = fresh()
   name.value = ''
   draft.value = { ...DEFAULT_FINDER_PREFERENCES }

@@ -52,3 +52,15 @@ export function getGermanStateName(stateCode: string | null | undefined) {
 
   return germanStates.find((state) => state.code === stateCode)?.name || 'Unbekanntes Bundesland'
 }
+export function selectedStateCodes(value: unknown): string[] {
+  const values = Array.isArray(value) ? value : [value]
+  const requested = new Set(values.flatMap(x => typeof x === 'string' ? x.split(',') : []))
+  const codes = germanStates.filter(state => requested.has(state.code)).map(state => state.code)
+  return codes.length === germanStates.length ? [] : codes
+}
+
+export function stateSelectionName(codes: string[]): string {
+  if (!codes.length) return 'Ganz Deutschland'
+  const names = germanStates.filter(state => codes.includes(state.code)).map(state => state.name)
+  return names.length <= 2 ? names.join(' + ') : names.length + ' Bundesländer'
+}

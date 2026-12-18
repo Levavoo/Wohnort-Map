@@ -18,7 +18,7 @@
         nationalScore
           ? 'Anteil unter Gemeinden mit prüfbaren Grenzen'
           : metrics[metric][2] +
-            (!state ? (metric === 'score' ? ' · Median der Treffer' : ' · Median je Gemeinde im Land') : '')
+            (!states.length ? (metric === 'score' ? ' · Median der Treffer' : ' · Median je Gemeinde im Land') : '')
       }}</small>
       <small v-if="metric === 'score' && !nationalScore"
         >Skala nach Verteilung der Treffer · Weiß ohne Wert</small
@@ -26,11 +26,11 @@
       <div class="scale">
         <span v-for="(c, i) in colors" :key="c"><i :style="{ background: c }" />{{ labels[i] }}</span>
       </div>
-      <small v-if="state && metric === 'score'"
+      <small v-if="states.length && metric === 'score'"
         >Grün · passend &nbsp; / &nbsp; Grau · verfehlt &nbsp; / &nbsp; Schraffur · Daten offen</small
       >
       <small v-else-if="metric !== 'score'"
-        >Weiß · keine Angabe <template v-if="state"> · gedimmt bei verfehlten Grenzen</template></small
+        >Weiß · keine Angabe <template v-if="states.length"> · gedimmt bei verfehlten Grenzen</template></small
       >
     </div>
     <svg width="0" height="0" style="position: absolute" aria-hidden="true">
@@ -62,7 +62,7 @@ import {
 } from '~/utils/explore'
 import type { Directory, Site } from '~/utils/universities'
 const props = defineProps<{
-  state: string
+  states: string[]
   share: boolean
   metric: MapMetric
   town: Town | null
@@ -106,15 +106,15 @@ let L: typeof Leaflet,
   layerRequest = 0,
   observer: ResizeObserver
 const amenityRequests = new Map<string, ReturnType<typeof fetchAmenityPois>>()
-const nationalScore = computed(() => !props.state && props.metric === 'score' && props.share)
+const nationalScore = computed(() => !props.states.length && props.metric === 'score' && props.share)
 const trend = computed(() => ['trend', 'landTrend'].includes(props.metric))
 const colors = computed(() => (trend.value ? trendColors : props.metric === 'score' ? matchColors : palette))
 const cuts = computed<readonly number[]>(() => {
   if (nationalScore.value) return [20, 40, 60, 80]
   if (props.metric !== 'score') return metrics[props.metric][3]
   const values = (
-    props.state
-      ? [...props.rows.values()].filter((t) => t.status === 'matched').map((t) => t.score)
+    props.states.length
+      ? [...props.rows.values()].filter((t) => t.status === 'matched' && props.states.includes(t.ars.slice(0,2))).map((t) => t.score)
       : [...props.summary.values()].map((s) => s.amount)
   )
     .filter((x): x is number => x != null)
@@ -135,12 +135,12 @@ function label(text: string) {
   return node
 }
 function townLabels() {
-  if (!map || !props.state || !labelsGroup) return
+  if (!map || !props.states.length || !labelsGroup) return
   labelsGroup.clearLayers()
   const occupied: { x: number; y: number }[] = []
   const candidates = [...props.rows.values()].filter(
     (t) =>
-      t.ars.startsWith(props.state) &&
+      props.states.includes(t.ars.slice(0,2)) &&
       t.lat != null &&
       t.lon != null &&
       map!.getBounds().contains([t.lat, t.lon]),
@@ -215,28 +215,30 @@ defineExpose({ fit, focus })
 async function draw() {
   if (!map) return
   const id = ++request,
-    code = props.state
+    codes = props.states
   message.value = 'Grenzen werden geladen …'
   regions?.remove()
   labelsGroup?.clearLayers()
   layers.clear()
   try {
-    const data = code
-      ? await apiFetch<FeatureCollection>('/recommendations/map', {
-          method: 'POST',
-          body: { ...DEFAULT_FINDER_PREFERENCES, state_code: code },
-        })
-      : await apiFetch<FeatureCollection>('/regions/state-boundaries')
+    const data:FeatureCollection = codes.length ? {type:'FeatureCollection',features:[]} : await apiFetch<FeatureCollection>('/regions/state-boundaries')
+    for(let i=0;i<codes.length;i+=3){
+      const parts=await Promise.all(codes.slice(i,i+3).map(code=>apiFetch<FeatureCollection>('/recommendations/map',{
+        method:'POST',body:{...DEFAULT_FINDER_PREFERENCES,state_code:code}
+      })))
+      if(!map || id!==request)return
+      for(const part of parts)data.features.push(...part.features)
+    }
     if (!map || id !== request) return
     regions = L.geoJSON(data, {
       pointToLayer: (_, xy) => L.circleMarker(xy, { radius: 4 }),
       onEachFeature(f, l) {
-        const key = code ? f.properties.ars : f.properties.state_code
+        const key = codes.length ? f.properties.ars : f.properties.state_code
         layers.set(key, l as Leaflet.Path)
-        l.on('click', () => (code ? emit('pick', key) : emit('state', key)))
+        l.on('click', () => (codes.length ? emit('pick', key) : emit('state', key)))
       },
     }).addTo(map)
-    if (!code) {
+    if (!codes.length) {
       const centers: Record<string, [number, number, string]> = {
         '01': [54.25, 9.65, 'Schleswig-Holstein'],
         '02': [53.56, 10, 'HH'],
@@ -363,7 +365,7 @@ async function drawPoints() {
     layerMessage.value = 'Laden fehlgeschlagen: ' + errors.join(', ')
 }
 
-watch(() => props.state, draw)
+watch(() => props.states.join(','), draw)
 watch([() => props.rows, () => props.summary, () => props.metric, () => props.town?.ars], paint)
 watch(
   () => props.town?.ars,

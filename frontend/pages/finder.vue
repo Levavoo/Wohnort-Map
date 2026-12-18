@@ -53,8 +53,8 @@
           ><small v-if="!suggestions.length">Keine lokalen Treffer</small>
         </div>
       </div>
-      <button v-if="state" class="crumb" @click="scope('')">
-        {{ stateName(state) }} <DeskIcon name="close" />
+      <button v-if="states.length" aria-label="Suchgebiet auf ganz Deutschland zurücksetzen" class="crumb" @click="scope('')">
+        {{ areaName }} <DeskIcon name="close" />
       </button>
       <span class="spacer" />
       <label v-if="tab === 'map'" class="theme"
@@ -88,12 +88,12 @@
     </div>
     <div class="work" @click="layers = false">
       <aside class="left pane" :class="{ hiddenDesk: !left, mobileOpen: mobile === 'left' }">
-        <ExploreFilters :profile="profile" :prefs="prefs" :limits="caps" @apply="apply" />
+        <ExploreFilters :states="states" :profile="profile" :prefs="prefs" :limits="caps" @apply="apply" />
       </aside>
       <section v-show="tab === 'map'" class="map-wrap">
         <ExploreMap
           ref="map"
-          :state="state"
+          :states="states"
           :metric="metric"
           :town="selected"
           :rows="byId"
@@ -144,7 +144,7 @@
           </div>
           <div class="scroll profile" :key="selected.ars">
             <div class="block-pad">
-              <small>{{ stateName(state) }} · {{ selected.district || selected.ars }}</small>
+              <small>{{ stateName(selected.ars.slice(0,2)) }} · {{ selected.district || selected.ars }}</small>
               <div class="line">
                 <h1>{{ selected.name }}</h1>
                 <button
@@ -264,7 +264,7 @@
         </template>
         <template v-else>
           <div class="panel-head">
-            <h2>{{ state ? stateName(state) : 'Deutschland' }}</h2>
+            <h2>{{ areaName }}</h2>
             <button
               aria-label="Treffer ausblenden"
               @click="right = false; mobile = ''"
@@ -432,14 +432,14 @@
       <span role="status">{{
         busy
           ? 'Daten werden geladen …'
-          : fmt(scoped.length) + ' Gemeinden · ' + (state ? stateName(state) : 'Deutschland')
+          : fmt(scoped.length) + ' Gemeinden · ' + (areaName)
       }}</span><span>{{ notice }}</span
       ><NuxtLink to="/methodik">Methodik & Quellen</NuxtLink>
     </footer>
   </div>
 </template>
 <script setup lang="ts">
-import { germanStates } from '~/composables/useGermanStates'
+import { germanStates,selectedStateCodes,stateSelectionName } from '~/composables/useGermanStates'
 import {
   buildPreferenceQuery,
   parsePreferenceQuery,
@@ -513,7 +513,9 @@ for (const k of Object.keys(limits) as (keyof typeof limits)[]) {
 }
 profile.value.rules.house.limit = caps.value.house
 profile.value.rules.land.limit = caps.value.land
-const state = computed(() => prefs.value.state_code || '')
+const states=ref(selectedStateCodes(route.query.states ?? prefs.value.state_code))
+const areaName=computed(()=>stateSelectionName(states.value))
+const inArea=(ars:string)=>!states.value.length || states.value.includes(ars.slice(0,2))
 const stateName = (code: string) => germanStates.find((s) => s.code === code)?.name || code
 const filterCount = computed(() =>
   profile.value.advanced
@@ -521,7 +523,7 @@ const filterCount = computed(() =>
       ids.filter((k) => profile.value.rules[k].limit != null).length +
       [prefs.value.population_min, prefs.value.population_max, caps.value.score].filter((v) => v != null)
         .length
-    : activeFilterTags(prefs.value, stateName(state.value)).length +
+    : activeFilterTags({...prefs.value,state_code:null}, areaName.value).length +
       Object.values(caps.value).filter((v) => v != null).length,
 )
 const raw = shallowRef<Town[]>([])
@@ -593,7 +595,7 @@ const highlights = computed(() => {
 })
 const byId = computed(() => new Map(rows.value.map((t) => [t.ars, t])))
 const selected = computed(() => byId.value.get(selection.value) || null)
-const scoped = computed(() => rows.value.filter((t) => t.ars.startsWith(state.value)))
+const scoped = computed(() => rows.value.filter((t) => inArea(t.ars)))
 const matches = computed(() =>
   scoped.value
     .filter((t) => t.status === 'matched')
@@ -652,7 +654,7 @@ const { searchRegionsAutocomplete: searchPostal } = useRegions()
 const suggestions = computed(() => {
   const q = search.value.trim().toLocaleLowerCase('de')
   if (q.length < 2) return []
-  return rows.value
+  return scoped.value
     .filter((t) => postal.value.includes(t.ars) || t.ars.startsWith(q) || t.name.toLowerCase().includes(q))
     .sort(
       (a, b) =>
@@ -678,10 +680,10 @@ function toggle(side: string) {
 function scope(code: string) {
   selection.value = ''
   sites.value = []
-  prefs.value.state_code = code || null
+  states.value=code?[code]:[]
   mobile.value = ''
 }
-function apply(p: FinderPreferences, l: typeof limits, d: Profile) {
+function apply(p: FinderPreferences, l: typeof limits, d: Profile,codes:string[]) {
   // Detailed scoring runs locally. Only a changed university subset needs new distances.
   const previous = prefs.value
   const reuse =
@@ -692,8 +694,9 @@ function apply(p: FinderPreferences, l: typeof limits, d: Profile) {
     previous.university_kind === p.university_kind &&
     previous.university_top === p.university_top
   profile.value = d
-  if ((p.state_code || '') !== state.value) selection.value = ''
-  prefs.value = p
+  states.value=codes
+  if (!inArea(selection.value)) selection.value = ''
+  prefs.value = {...p,state_code:null}
   caps.value = l
   sites.value = []
   mobile.value = ''
@@ -713,7 +716,7 @@ function pick(id: string) {
   layers.value = false
   tab.value = 'map'
   right.value = true
-  prefs.value.state_code = id.slice(0, 2)
+  if (!states.value.length || !inArea(id)) states.value=[id.slice(0,2)]
   selection.value = id
   mobile.value = narrow() ? 'right' : ''
   nextTick(() => map.value?.focus())
@@ -786,7 +789,7 @@ onMounted(() => {
   }
   if (keys.includes(route.query.layer as MapMetric)) metric.value = route.query.layer as MapMetric
   if (tabs.some((t) => t.id === route.query.view)) tab.value = String(route.query.view)
-  if (typeof route.query.place === 'string' && route.query.place.startsWith(state.value))
+  if (typeof route.query.place === 'string' && inArea(route.query.place))
     selection.value = route.query.place
   hydrated = true
   reload()
@@ -807,10 +810,11 @@ watch(
   { deep: true, flush: 'sync' },
 )
 watch(
-  [prefs, caps, metric, tab, selection, profile],
+  [prefs, caps, metric, tab, selection, profile,states],
   () => {
     if (route.path !== '/finder') return
-    const query = buildPreferenceQuery(prefs.value)
+    const query = buildPreferenceQuery({...prefs.value,state_code:states.value.length===1?states.value[0]:null})
+    if(states.value.length>1)query.states=states.value.join(',')
     for (const [k, v] of Object.entries(caps.value)) if (v != null) query['limit_' + k] = String(v)
     query.detail = encode(profile.value)
     if (metric.value !== 'score') query.layer = metric.value

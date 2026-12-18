@@ -15,7 +15,7 @@ Wohnort-Kompass ist ein Monorepo fuer einen datenbasierten Wohnortvergleich fuer
 
 ## Kartenansicht
 
-Der Finder öffnet die Karte. Links stehen Grenzen und Gewichte, rechts die besten Treffer oder das ausgewählte Ortsprofil. Ein Klick auf ein Land lädt seine Gemeinden. Über „Färbung“ lässt sich die Kennzahl wechseln. „Ebenen“ blendet Einrichtungen ein. Rangliste, Vergleich und Merkliste nutzen dieselben Ortsdaten. Die klassische Suche bleibt unter /classic erreichbar.
+Der Finder öffnet die Karte. Links stehen Grenzen und Gewichte, rechts die besten Treffer oder das ausgewählte Ortsprofil. Unter „Bundesländer“ lassen sich mehrere Länder ankreuzen. „Filter anwenden“ zeigt deren Gemeinden gemeinsam auf der Karte, in der Ortssuche und in der Rangliste. Die Auswahl wird im Suchprofil und im Link gespeichert. Ohne Auswahl gilt ganz Deutschland. Ein Klick auf ein Land in der Deutschlandkarte öffnet dessen Gemeinden. Über „Färbung“ lässt sich die Kennzahl wechseln. „Ebenen“ blendet Einrichtungen ein. Rangliste, Vergleich und Merkliste nutzen dieselben Ortsdaten. Die klassische Suche bleibt unter /classic erreichbar.
 
 - Ohne Mindestwerte zeigt die Deutschlandkarte den Median der verfügbaren persönlichen Punktwerte je Bundesland. Mit Grenzen zeigt sie den Anteil passender Orte unter den eindeutig bewertbaren Gemeinden. Offene Fälle stehen separat in der Trefferübersicht. Auf Gemeindeebene gilt der individuelle Wert.
 - Themenkarten zeigen auch Orte ohne Profilscore, sofern die jeweilige Kennzahl vorliegt. Auf Landesebene hat jede Gemeinde mit einem Wert dasselbe Gewicht. Kreisdaten wiederholen sich entsprechend. Die Rangliste enthält nur bestätigte Treffer.
