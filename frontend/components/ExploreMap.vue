@@ -10,7 +10,18 @@
       <DeskIcon name="fit" />
     </button>
     <div class="map-note" v-if="message || layerMessage" role="status">{{ message }} {{ layerMessage }}</div>
-    <div class="legend">
+    <div v-if="floodDepth" class="legend flood-legend">
+      <b>Überflutungstiefe · HQ100</b>
+      <small>Baden-Württemberg · modelliertes Flusshochwasser mit 1 % jährlicher Überschreitungswahrscheinlichkeit.</small>
+      <small v-if="floodStatus" role="status">{{ floodStatus }}</small>
+      <button v-if="floodNeedsZoom" class="link" @click="zoomToFlood">{{floodCenterInBounds ? 'Näher heranzoomen' : 'Beispiel am Neckar zeigen'}}</button>
+      <details><summary>Tiefenklassen und Quelle</summary>
+        <img :src="floodLegendUrl" alt="Amtliche Tiefenklassen von 0 bis über 4 Meter" />
+        <small>Ungefärbte Flächen können außerhalb der Kartierung liegen. Für Starkregen gilt eine eigene Gefahrenkarte.</small>
+        <a href="https://www.hochwasser.baden-wuerttemberg.de/hochwassergefahrenkarten" target="_blank" rel="noopener">Amtliche Hochwassergefahrenkarten ↗</a>
+      </details>
+    </div>
+    <div v-else class="legend">
       <b>{{
         nationalScore ? 'Anteil passender Gemeinden (%)' : metrics[metric][0] + ' ' + metrics[metric][1]
       }}</b>
@@ -71,6 +82,7 @@ const props = defineProps<{
   preferences: FinderPreferences
   enabled: string[]
   showUniversities: boolean
+  floodDepth: boolean
   showAirports: boolean
 }>()
 const emit = defineEmits<{
@@ -182,7 +194,7 @@ function paint() {
       color: selected ? '#081e36' : t ? '#65727a' : '#40555f',
       weight: selected ? 3 : t ? 0.55 : 1.05,
       fillColor: color,
-      fillOpacity: t?.status === 'failed' && k !== 'score' ? 0.24 : 0.84,
+      fillOpacity: props.floodDepth ? 0.06 : t?.status === 'failed' && k !== 'score' ? 0.24 : 0.84,
     })
     if (selected) layer.bringToFront()
     const name = germanStates.find((s) => s.code === key)?.name
@@ -365,6 +377,50 @@ async function drawPoints() {
     layerMessage.value = 'Laden fehlgeschlagen: ' + errors.join(', ')
 }
 
+const floodService = 'https://rips-gdi.lubw.baden-wuerttemberg.de/arcgis/services/wms/UIS_0100000039300003/MapServer/WMSServer'
+const floodLegendUrl = floodService + '?service=WMS&request=GetLegendGraphic&version=1.3.0&format=image/png&layer=0'
+const floodBounds: Leaflet.LatLngTuple[] = [[47.529421,7.454744],[49.794465,10.471893]]
+const floodStatus = ref('')
+const floodInView = ref(false)
+const floodNeedsZoom = ref(false)
+const floodCenterInBounds = ref(false)
+let floodTiles: Leaflet.TileLayer.WMS | undefined
+let floodError = false
+
+function updateFloodStatus() {
+  if (!map || !props.floodDepth) return
+  floodCenterInBounds.value = L.latLngBounds(floodBounds).contains(map.getCenter())
+  floodInView.value = map.getBounds().intersects(floodBounds)
+  floodNeedsZoom.value = !floodInView.value || map.getZoom() < 12
+  if (!floodInView.value) floodStatus.value = 'Der Ausschnitt liegt außerhalb des Dienstgebiets.'
+  else if (map.getZoom() < 12) floodStatus.value = 'Tiefen werden ab Zoomstufe 12 eingeblendet.'
+  else floodStatus.value = floodError ? 'Kartendaten teilweise oder vollständig nicht geladen.' : 'Ungefärbt bedeutet keinen gesicherten Gefahrenausschluss.'
+}
+function zoomToFlood() {
+  if (!map) return
+  const localTown = props.town
+  if (localTown?.ars.startsWith('08') && localTown.lat != null && localTown.lon != null)
+    map.setView([localTown.lat,localTown.lon],14)
+  else if (L.latLngBounds(floodBounds).contains(map.getCenter())) map.setZoom(13)
+  else map.setView([49.413,8.69],13)
+}
+function syncFloodLayer() {
+  if (!map) return
+  floodTiles?.remove()
+  floodTiles = undefined
+  floodError = false
+  if (!props.floodDepth) return
+  floodTiles = L.tileLayer.wms(floodService, {
+    layers:'0', styles:'', format:'image/png', transparent:true, version:'1.1.1',
+    pane:'floodDepth', bounds:floodBounds, minZoom:12, maxZoom:19, noWrap:true,
+    attribution:'Hochwassergefahrenkarte © LUBW · Baden-Württemberg'
+  })
+  floodTiles.on('loading',()=>{floodError=false;updateFloodStatus()})
+  floodTiles.on('tileerror',()=>{floodError=true;updateFloodStatus()})
+  floodTiles.addTo(map)
+  updateFloodStatus()
+}
+watch(() => props.floodDepth, () => {syncFloodLayer();paint()})
 watch(() => props.states.join(','), draw)
 watch([() => props.rows, () => props.summary, () => props.metric, () => props.town?.ars], paint)
 watch(
@@ -381,6 +437,11 @@ onMounted(async () => {
   L = await import('leaflet')
   if (!container.value) return
   map = L.map(container.value, { zoomControl: false, zoomSnap: 0.25, minZoom: 4 }).setView([51, 10], 6)
+  const floodPane = map.createPane('floodDepth')
+  floodPane.style.zIndex = '430'
+  floodPane.style.pointerEvents = 'none'
+  map.on('moveend zoomend', updateFloodStatus)
+  syncFloodLayer()
   map.on('moveend', townLabels)
   L.control.zoom({ position: 'bottomright' }).addTo(map)
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {

@@ -22,6 +22,8 @@ Der Finder öffnet die Karte. Links stehen Grenzen und Gewichte, rechts die best
 - Kaufpreise sind regionale Bänder für 2024. Die Farbe zeigt die Untergrenze. Bei mehreren Marktgebieten gilt die gemeinsame Spanne. Ein Budget innerhalb eines Bandes bleibt offen. Der nominale Trend 2020–2024 zeigt eine Richtung nur bei eindeutiger Veränderung. Die Ortsansicht bietet die Einzelgebiete und Zeitreihen.
 - Merkliste, Notizen und Vergleichsauswahl liegen im lokalen Browserspeicher. Die Windows-App bevorzugt dafür Port 48271. Bei belegtem Port verwendet sie einen anderen Port mit separatem Browserspeicher.
 
+Unter **Ebenen → Naturgefahren → Überflutungstiefe · HQ100** lädt der Finder ab Zoomstufe 12 amtliche Wassertiefen aus dem WMS der LUBW für Baden-Württemberg. Die Legende zeigt die Tiefenklassen in Metern. Die Online-Ebene stellt modelliertes Flusshochwasser dar. Ungefärbte Flächen können außerhalb der Kartierung liegen. [Quelle und Szenarien](https://www.hochwasser.baden-wuerttemberg.de/hochwassergefahrenkarten).
+
 ## Inhalt
 
 - [Wohnort-Kompass](#wohnort-kompass)

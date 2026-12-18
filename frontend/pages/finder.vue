@@ -71,6 +71,9 @@
           <b>Standorte</b> <label><input v-model="universities" type="checkbox" /> Hochschulen</label
           ><label><input v-model="airports" type="checkbox" /> Linienflughäfen</label>
           <small>Hochschulorte nach Fach, Art und Rang · GeoNames CC BY. Flughäfen · OurAirports.</small>
+          <b>Naturgefahren</b>
+          <label><input v-model="floodDepth" type="checkbox" /> Überflutungstiefe · HQ100</label>
+          <small>Baden-Württemberg · Flusshochwasser · Online-Karte der LUBW</small>
           <b>In der Gemeinde</b><small v-if="!selected">Zuerst eine Gemeinde wählen.</small>
           <label v-for="a in amenities" :key="a[0]"
             ><input v-model="enabled" type="checkbox" :disabled="!selected" :value="a[0]" />{{ a[1] }}
@@ -103,6 +106,7 @@
           :enabled="enabled"
           :show-universities="universities"
           :show-airports="airports"
+          :flood-depth="floodDepth"
           @state="scope"
           @pick="pick"
           @sites="showSites"
@@ -497,6 +501,7 @@ const amenities = [
 ]
 const enabled = ref<string[]>([]),
   counts = ref<Record<string, number>>({}),
+  floodDepth = ref(route.query.flood === 'hq100-bw'),
   universities = ref(false),
   airports = ref(false)
 const sites = ref<Site[]>([]),
@@ -810,7 +815,7 @@ watch(
   { deep: true, flush: 'sync' },
 )
 watch(
-  [prefs, caps, metric, tab, selection, profile,states],
+  [prefs, caps, metric, tab, selection, profile,states,floodDepth],
   () => {
     if (route.path !== '/finder') return
     const query = buildPreferenceQuery({...prefs.value,state_code:states.value.length===1?states.value[0]:null})
@@ -819,6 +824,7 @@ watch(
     query.detail = encode(profile.value)
     if (metric.value !== 'score') query.layer = metric.value
     if (tab.value !== 'map') query.view = tab.value
+    if (floodDepth.value) query.flood = 'hq100-bw'
     if (selection.value) query.place = selection.value
     router.replace({ query })
   },

@@ -765,3 +765,6 @@
 .desk .state-picker fieldset {max-height:240px;overflow:auto;padding:6px 0;margin:0;border:0}
 .desk .state-picker fieldset label {display:flex;flex-direction:row;align-items:center;gap:8px;padding:4px 0}
 .desk .state-picker input[type=checkbox] {width:16px;height:16px}
+.desk .flood-legend {width:270px;max-height:45%;overflow:auto}
+.desk .flood-legend img {width:90px;height:180px;margin:6px 0}
+.desk .flood-legend summary {cursor:pointer}
