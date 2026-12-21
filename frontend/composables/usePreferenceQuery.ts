@@ -160,6 +160,8 @@ export function parsePreferenceQuery(
     const value = Number(firstQueryValue(query[key]))
     parsed[key] = Number.isInteger(value) && value >= 1 && value <= (key === 'university_km' ? 500 : 113) ? value : null
   }
+  parsed.university_mode = query.university_mode === 'radius' || query.university_mode === 'host'
+    ? query.university_mode : (field || kind || parsed.university_top || parsed.university_km ? 'legacy' : undefined)
   parsed.university_weight = clampWeight(firstQueryValue(query.university_weight), 0)
   parsed.coverage_min = clampNullableScore(firstQueryValue(query.coverage))
   const rawStateCode = firstQueryValue(query.state)
@@ -193,6 +195,7 @@ export function buildPreferenceQuery(input: FinderPreferences | RecommendationIn
   for (const key of Object.keys(universityDefaults) as (keyof typeof universityDefaults)[]) {
     if (input[key]) query[key] = String(input[key])
   }
+  if (input.university_mode) query.university_mode = input.university_mode
   if (input.coverage_min !== null) {
     query.coverage = String(input.coverage_min)
   }
@@ -245,6 +248,7 @@ export function activeFilterTags(input: FinderPreferences | RecommendationInput,
   if (input.state_code) {
     tags.push(`Bundesland: ${stateName}`)
   }
+
 
   if (input.coverage_min !== null) {
     tags.push(`Abdeckung mind. ${input.coverage_min} %`)

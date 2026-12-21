@@ -57,6 +57,7 @@
       >
       <small v-if="g.hint">{{ g.hint }}</small>
       <div v-for="k in g.keys" :key="k" class="indicator">
+        <template v-if="k === 'uni'"><h3>Hochschulen</h3><slot /></template>
         <b>{{ metrics[k][0] }} · {{ metrics[k][1] }}</b>
         <small>{{ metrics[k][2] }}</small>
         <label class="slider"
@@ -92,7 +93,7 @@
           /></label>
         </div>
         <small v-if="profile.rules[k].weight && !profile.groups[i]">Gruppe ohne Gewicht</small>
-        <small v-if="k === 'uni'">Fach, Art und Rang unten unter Hochschulen wählen.</small>
+        <small>Ab dem Ideal 100 Punkte. In Richtung des Referenzwerts ({{ specs[k][2] }} {{ metrics[k][1] }}) sinkt die Bewertung linear. Fehlende Werte bleiben offen.</small>
       </div>
     </div>
   </details>
@@ -111,7 +112,7 @@
   </div>
 </template>
 <script setup lang="ts">
-import { groups, lower, templates, fresh, type Profile } from '~/utils/detailed'
+import { groups, lower, specs, templates, fresh, type Profile } from '~/utils/detailed'
 import { metrics, type limits } from '~/utils/explore'
 const props = defineProps<{ profile: Profile; caps: typeof limits }>()
 function template(e: Event) {

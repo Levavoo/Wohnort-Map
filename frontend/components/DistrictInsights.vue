@@ -12,11 +12,11 @@
         <p v-else>Keine Kreisangabe verfügbar.</p>
       </article>
       <article class="rounded-lg border p-3">
-        <h3 class="font-semibold">Verfügbares Einkommen pro Einwohner</h3>
+        <h3 class="font-semibold">{{ metrics.income[0] }}</h3>
         <template v-if="data.income">
           <p class="text-xl">{{ number.format(data.income.disposable_income_eur_per_resident) }} € / Jahr</p>
           <p class="text-sm">{{ data.income.district }} · {{ data.income.year }}</p>
-          <p class="text-xs text-slate-600">Volkswirtschaftliche Gesamtrechnungen der Länder · Jahresdurchschnitt pro Person</p>
+          <p class="text-xs text-slate-600">{{ metrics.income[2] }}</p>
         </template>
         <p v-else>Keine Kreisangabe verfügbar.</p>
       </article>
@@ -42,6 +42,7 @@
 </template>
 
 <script setup lang="ts">
+import { metrics } from "~/utils/explore"
 import type { SettlementContext } from '~/types/api'
 
 const props = defineProps<{ data: SettlementContext }>()

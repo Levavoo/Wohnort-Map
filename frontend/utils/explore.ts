@@ -1,6 +1,7 @@
 import { extra } from './indicators'
 import { bounds, change, type Interval, type HistoryData, type Series } from './marketTrend'
 export type Row = Record<keyof typeof extra, number | null> & {
+  university_host: boolean
   ars: string
   slug: string
   name: string
@@ -40,10 +41,10 @@ export const metrics = {
   pop: ['Einwohner', '', 'Gemeinde · 31.12.2025', [5000, 20000, 50000, 100000]],
   density: ['Bevölkerungsdichte', 'Einw./km²', 'Gemeinde · Bevölkerung 2025', [100, 250, 500, 1500]],
   crime: ['Straftaten', 'je 100.000', 'Kreis · PKS 2025 · alle erfassten Fälle', [3500, 5000, 7000, 10000]],
-  income: ['Verfügbares Einkommen', '€/Person', 'Kreis · jährlich 2024', [24000, 26000, 28000, 32000]],
+  income: ['Verfügbares Einkommen je Einwohner', '€/Jahr', 'VGR der Länder · Kreis · 2024. Einkommen privater Haushalte nach Steuern und Sozialbeiträgen einschließlich Transfers, geteilt durch alle Einwohner.', [24000, 26000, 28000, 32000]],
   jobs: ['Arbeitslosigkeit', '%', 'Kreis · November 2026', [3, 5, 7, 9]],
-  forest: ['Waldanteil', '%', 'Gemeinde · 2024', [10, 20, 35, 50]],
-  uni: ['Hochschulnähe', 'km', 'Luftlinie zum nächsten passenden Hochschulort', [10, 25, 50, 75]],
+  forest: ['Waldanteil', '%', 'Amtliche Flächenerhebung · Waldfläche geteilt durch gesamte Gemeindefläche · 2024', [10, 20, 35, 50]],
+  uni: ['Hochschulort · Luftlinie', 'km', 'Luftlinie zum nächsten passenden Hochschulort', [10, 25, 50, 75]],
 } as const
 export type MapMetric = keyof typeof metrics
 export const keys = Object.keys(metrics) as MapMetric[]

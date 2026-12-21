@@ -92,7 +92,7 @@
           <small>Preisspannen 2024. Als passend zählt nur ein vollständig gedecktes Preisband.</small>
         </div>
       </details>
-      <IndicatorFilters v-if="profile.advanced" :profile="profile" :caps="caps" />
+      <IndicatorFilters v-if="profile.advanced" :profile="profile" :caps="caps"><UniversityFilters :draft="draft" advanced /></IndicatorFilters>
       <details v-else open>
         <summary>Gewichtung & Mindestwerte</summary>
         <div class="block-pad">
@@ -183,55 +183,7 @@
           </div>
         </div>
       </details>
-      <details>
-        <summary>Hochschulen</summary>
-        <div class="block-pad">
-          <label
-            >Fachprofil<select v-model="draft.university_field">
-              <option :value="null">Alle Fächer</option>
-              <option v-for="f in fields" :key="f">{{ f }}</option>
-            </select></label
-          >
-          <label
-            >Hochschulart<select v-model="draft.university_kind">
-              <option :value="null">Alle Arten</option>
-              <option v-for="k in kinds" :key="k">{{ k }}</option>
-            </select></label
-          >
-          <div class="pair">
-            <label v-if="!profile.advanced"
-              >Luftlinie bis<input
-                v-model.number="draft.university_km"
-                type="number"
-                min="1"
-                max="500"
-                placeholder="km" /></label
-            ><label
-              >DFG-Rang bis<input
-                v-model.number="draft.university_top"
-                type="number"
-                min="1"
-                max="113"
-                placeholder="Max."
-            /></label>
-          </div>
-          <label v-if="!profile.advanced"
-            >Nähe gewichten · {{ draft.university_weight }}/5<input
-              v-model.number="draft.university_weight"
-              type="range"
-              min="0"
-              max="5"
-          /></label>
-          <small
-            >{{
-              profile.advanced
-                ? 'Auswahl bestimmt den nächsten passenden Hochschulort. Grenze und Gewicht unter Verkehr & Hochschulen.'
-                : 'Bei Fach, Art oder Rang gelten ohne eigene Angabe 30 km.'
-            }}
-            Fachprofile sind unvollständig. Der DFG-Rang misst Forschungsförderung 2020–22.</small
-          >
-        </div>
-      </details>
+      <details v-if="!profile.advanced"><summary>Hochschulen</summary><UniversityFilters :draft="draft" :advanced="false" /></details>
       <NuxtLink class="sub-link" to="/methodik">Methodik und Quellen ↗</NuxtLink>
     </div>
     <div class="apply">
@@ -246,7 +198,6 @@ import { germanStates, selectedStateCodes, stateSelectionName } from '~/composab
 import { DEFAULT_FINDER_PREFERENCES, type FinderPreferences } from '~/composables/usePreferenceQuery'
 import { recommendationCategories } from '~/utils/recommendationConfig'
 import { finderPresets } from '~/utils/finderPresets'
-import { fields, kinds } from '~/utils/universities'
 import { limits } from '~/utils/explore'
 import { fresh, valid, groups, type Profile } from '~/utils/detailed'
 const props = defineProps<{ states:string[]; profile: Profile; prefs: FinderPreferences; limits: typeof limits }>()

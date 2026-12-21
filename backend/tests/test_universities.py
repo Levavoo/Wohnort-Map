@@ -120,3 +120,14 @@ def test_map_and_finder_filter_before_limit_and_agree_on_score():
         ranked = service.get_recommendations(broader, limit=1).items[0]
         assert ranked.name == "Rand Berlin"
         assert "Hochschulnähe" in ranked.calculation_details[-1]
+
+
+def test_veterinary_host_municipalities_and_radius():
+    from app.services.universities import host_keys
+
+    hosts = host_keys("Tiermedizin", None, None)
+    assert hosts == {"11000000", "09162000", "06531005", "03241001", "14713000"}
+    assert {key for key in hosts if key[:2] in {"03", "06"}} == {"06531005", "03241001"}
+    neighbour = SimpleNamespace(ars="06531007", centroid_lat=50.58, centroid_lon=8.63)
+    assert evaluate(neighbour, preferences(university_field="Tiermedizin", university_mode="host"))[0] == "failed"
+    assert evaluate(neighbour, preferences(university_field="Tiermedizin", university_mode="radius"))[0] == "matched"

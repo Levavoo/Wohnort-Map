@@ -39,6 +39,7 @@ export interface RecommendationInput {
   university_field: string | null
   university_kind: string | null
   university_top: number | null
+  university_mode?: 'host' | 'radius' | 'legacy'
   university_km: number | null
   university_weight: number
   population_min: number | null

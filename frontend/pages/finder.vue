@@ -68,7 +68,7 @@
           <DeskIcon name="layers" />Ebenen
         </button>
         <div class="floating" v-if="layers">
-          <b>Standorte</b> <label><input v-model="universities" type="checkbox" /> Hochschulen</label
+          <b>Standorte</b> <label><input v-model="universities" type="checkbox" /> Hochschulstandorte anzeigen</label
           ><label><input v-model="airports" type="checkbox" /> Linienflughäfen</label>
           <small>Hochschulorte nach Fach, Art und Rang · GeoNames CC BY. Flughäfen · OurAirports.</small>
           <b>Naturgefahren</b>
@@ -174,7 +174,7 @@
                 <button class="control" @click="compare(selected.ars)">
                   {{ compared.includes(selected.ars) ? 'Entfernen' : 'Vergleichen +' }}</button><NuxtLink
                   class="primary"
-                  :to="'/region/' + selected.slug"
+                  :to="{query: {...route.query, ort:selected.slug}}"
                   >Ortsprofil <DeskIcon name="arrow"
                 /></NuxtLink>
               </div>
@@ -261,7 +261,7 @@
               <summary>Hochschulen im Umkreis</summary>
               <NearbyUniversities v-if="uniOpen" :lat="selected.lat" :lon="selected.lon" />
             </details>
-            <NuxtLink class="sub-link" :to="'/region/' + selected.slug + '#kreisdaten'"
+            <NuxtLink class="sub-link" :to="{query: {...route.query, ort:selected.slug}, hash:'#kreisdaten'}"
               >Straftaten nach Art und Wirtschaft ↗</NuxtLink
             >
           </div>
@@ -284,6 +284,9 @@
               >{{ fmt(failed) }} verfehlt · {{ fmt(scoped.length - matches.length - failed) }} offen ·
               {{ fmt(scoped.length) }} gesamt</small
             >
+            <details v-if="geographicFilter"><summary>{{ universityPlaces.length }} {{ prefs.university_mode === 'host' ? 'Hochschulorte' : 'Gemeinden im Umkreis' }}</summary>
+              <button v-for="t in universityPlaces.slice(0,100)" :key="t.ars" class="control" @click="pick(t.ars)">{{ t.name }}</button>
+              <small v-if="universityPlaces.length > 100">Erste 100 Orte</small></details>
             <div class="meter">
               <i :style="{ width: percent(matches.length) }" /><i :style="{ width: percent(failed) }" />
             </div>
@@ -293,7 +296,7 @@
             ><small v-else-if="desktop">Vorschau mit unvollständigen Scores. Details unter „Daten“.</small>
           </div>
           <div class="panel-head">
-            <h3>Beste Treffer</h3>
+            <h3>Treffer im Gesamtprofil</h3>
             <button class="link" @click="tab = 'rank'">Alle anzeigen <DeskIcon name="arrow" /></button>
           </div>
           <div class="scroll">
@@ -337,7 +340,7 @@
               <tr>
                 <th>Kennzahl</th>
                 <th v-for="t in comparison" :key="t.ars">
-                  <button @click="pick(t.ars)">{{ t.name }}</button><button
+                  <NuxtLink :to="{query: {...route.query, ort:t.slug}}">{{ t.name }}</NuxtLink><button
                     :aria-label="t.name + ' entfernen'"
                     @click="compare(t.ars)"
                   >
@@ -405,7 +408,7 @@
                         :disabled="compared.length >= 3 && !compared.includes(t.ars)"
                         @change="compare(t.ars)"
                       />
-                      <button @click="pick(t.ars)">{{ t.name }}</button>
+                      <NuxtLink :to="{query: {...route.query, ort:t.slug}}">{{ t.name }}</NuxtLink>
                     </div>
                     <small
                       >{{ t.district || stateName(t.ars.slice(0, 2)) }} · {{ statusText[t.status] }}
@@ -432,6 +435,7 @@
         </template>
       </section>
     </div>
+    <TownProfileDialog v-if="typeof route.query.ort === 'string'" :slug="route.query.ort" @close="closeProfile"><TownMethod :town="raw.find(t => t.slug === route.query.ort || t.ars === route.query.ort)" :profile="profile" /></TownProfileDialog>
     <footer>
       <span role="status">{{
         busy
@@ -474,6 +478,12 @@ const desktop = useRuntimeConfig().public.desktop
 const route = useRoute(),
   router = useRouter(),
   { apiFetch } = useApi()
+function closeProfile() {
+  const {ort, ...query} = route.query
+  const previous = window.history.state?.back
+  if (typeof previous === 'string' && previous.startsWith('/finder') && !new URL(previous, location.origin).searchParams.has('ort')) router.back()
+  else router.replace({path:'/finder', query})
+}
 const tabs = [
   { id: 'map', name: 'Karte', icon: 'map' },
   { id: 'rank', name: 'Rangliste', icon: 'list' },
@@ -568,13 +578,22 @@ async function reload() {
   }
 }
 const items = computed(() => plan(profile.value))
+function geography(t: Town) {
+  const p = prefs.value
+  if (p.university_mode === 'host') return t.university_host
+  if (p.university_mode === 'radius') return t.uni != null && t.uni <= (p.university_km ?? 30)
+  return true
+}
+const geographicFilter = computed(() => ['host', 'radius'].includes(prefs.value.university_mode ?? ''))
+const universityPlaces = computed(() => raw.value.filter(t => inArea(t.ars) && geography(t)))
 const rows = computed<Town[]>(() => {
-  if (!profile.value.advanced) return raw.value.map((t) => filtered(t, caps.value))
+  const available = raw.value.filter(geography)
+  if (!profile.value.advanced) return available.map((t) => filtered(t, caps.value))
   const p = profile.value,
     f = prefs.value,
     list = items.value,
     min = caps.value.score
-  return raw.value.map((t) => assess(t, p, f, list, undefined, min, (k) => metrics[k][0]))
+  return available.map((t) => assess(t, p, f, list, undefined, min, (k) => metrics[k][0]))
 })
 const breakdown = computed(() => {
   const parts: Detail[] = []
@@ -825,6 +844,7 @@ watch(
     if (metric.value !== 'score') query.layer = metric.value
     if (tab.value !== 'map') query.view = tab.value
     if (floodDepth.value) query.flood = 'hq100-bw'
+    if (typeof route.query.ort === 'string') query.ort = route.query.ort
     if (selection.value) query.place = selection.value
     router.replace({ query })
   },

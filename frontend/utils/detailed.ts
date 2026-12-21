@@ -62,7 +62,7 @@ export const groups: { name: string; weight: number; keys: Key[]; hint?: string 
     hint: 'Gesamtkriminalität enthält auch die Einzelarten. Beide nur bewusst gemeinsam gewichten.',
   },
   { name: 'Natur & Umwelt', weight: 3, keys: ['forest', 'air', 'climate'] },
-  { name: 'Verkehr & Hochschulen', weight: 3, keys: ['airport', 'uni', 'oepnv'] },
+  { name: 'Mobilität und Hochschulstandorte', weight: 3, keys: ['airport', 'uni', 'oepnv'] },
   { name: 'Wirtschaft', weight: 2, keys: ['income', 'jobs'] },
   { name: 'Alltag & Internet', weight: 2, keys: ['grocery', 'gigabit'] },
   { name: 'Bevölkerung', weight: 2, keys: ['density', 'young', 'growth'] },

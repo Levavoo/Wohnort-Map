@@ -22,6 +22,7 @@ class RecommendationInput(BaseModel):
     min_oepnv_score: float | None = Field(default=None, ge=0, le=100)
     coverage_min: float | None = Field(default=None, ge=0, le=100)
 
+    university_mode: Literal["host", "radius", "legacy"] | None = None
     university_km: int | None = Field(default=None, ge=1, le=500)
     university_weight: int = Field(default=0, ge=0, le=5)
     university_top: int | None = Field(default=None, ge=1, le=113)

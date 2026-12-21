@@ -55,6 +55,7 @@ def nearest(lat, lon, field, kind, top):
 def explore(session, preferences):
     p = ScoringService.apply_preset_weights(preferences)
     crime, income, labour = district_data()
+    hosts = universities.host_keys(p.university_field, p.university_kind, p.university_top)
     output = []
     for r, s in session.exec(municipality_scores()):
         key = population_key(r.ars)
@@ -77,6 +78,7 @@ def explore(session, preferences):
                 "violent": rates.get("892000"),
                 "burglary": rates.get("435*00"),
                 "theft": rates.get("****00"),
+                "university_host": key in hosts,
                 "ars": r.ars,
                 "slug": r.slug or r.ars,
                 "name": r.name,

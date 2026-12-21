@@ -32,9 +32,16 @@ def candidates(field, kind, top):
     return tuple(places.values())
 
 
+@lru_cache(maxsize=128)
+def host_keys(field, kind, top):
+    mapping = json.loads((TABLES / "university_hosts.json").read_text(encoding="utf8"))
+    return frozenset(mapping[str(site["id"])] for site in candidates(field, kind, top))
+
+
 def active(p):
     return bool(
-        p.university_weight
+        p.university_mode in {"host", "radius"}
+        or p.university_weight
         or p.university_km is not None
         or p.university_field
         or p.university_kind
@@ -44,11 +51,15 @@ def active(p):
 
 def evaluate(region, p):
     """A subject/type/rank alone implies a 30 km requirement. Weight alone has no cutoff."""
+    if p.university_mode == "host":
+        from app.services.regional_context import population_key
+        matched = population_key(region.ars) in host_keys(p.university_field, p.university_kind, p.university_top)
+        return ("matched", 0, "Passender Hochschulort.") if matched else ("failed", None, "Kein passender Hochschulort.")
     lat, lon = region.centroid_lat, region.centroid_lon
     if lat is None or lon is None:
         return "unknown", None, "Gemeindekoordinaten fehlen."
     radius = p.university_km
-    if radius is None and (p.university_field or p.university_kind or p.university_top):
+    if radius is None and (p.university_mode == "radius" or p.university_field or p.university_kind or p.university_top):
         radius = 30
     best = float("inf")
     nearest = None
