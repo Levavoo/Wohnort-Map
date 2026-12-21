@@ -13,6 +13,12 @@ Wohnort-Kompass ist ein Monorepo fuer einen datenbasierten Wohnortvergleich fuer
 - eine `Nuxt 3`-Web-App mit Finder, Ranking, Vergleich und Regionsdetailseiten
 - mehrere ETL-Jobs fuer BKG, Destatis, DWD, UBA, OSM, OSM-Postleitzahlen, OePNV und Unfallatlas
 
+## Finanzierungscheck
+
+[Finanzierungscheck](frontend/public/finanzierung/index.html) lokal per Doppelklick öffnen oder in der Web-App über die Navigation aufrufen. Unter Windows im Projektordner genügt `Start-Process .\frontend\public\finanzierung\index.html`. Die vorhandene EXE enthält diese Seite noch nicht.
+
+Alle fünf Schritte und die aufklappbaren Kostenpositionen enthalten fiktive Beispiele. Eigene Zahlen einsetzen und Monatsrest, Rate, Reserve, Kaufnebenkosten und Verhältnis von Kredit zu Immobilienwert prüfen. Der Zinstest verändert die Zinssätze für die gesamte Laufzeit. Die Einschätzung ist eine Planungshilfe, keine Kreditzusage. Die Seite läuft ohne Karte, Server oder Excel und speichert keine Eingaben. Tests mit `node --test frontend/tests/finanzierung.test.mjs`.
+
 ## Kartenansicht
 
 Der Finder öffnet die Karte. Links stehen Grenzen und Gewichte, rechts die besten Treffer oder das ausgewählte Ortsprofil. Unter „Bundesländer“ lassen sich mehrere Länder ankreuzen. „Filter anwenden“ zeigt deren Gemeinden gemeinsam auf der Karte, in der Ortssuche und in der Rangliste. Die Auswahl wird im Suchprofil und im Link gespeichert. Ohne Auswahl gilt ganz Deutschland. Ein Klick auf ein Land in der Deutschlandkarte öffnet dessen Gemeinden. Über „Färbung“ lässt sich die Kennzahl wechseln. „Ebenen“ blendet Einrichtungen ein. Rangliste, Vergleich und Merkliste nutzen dieselben Ortsdaten. Die klassische Suche bleibt unter /classic erreichbar.

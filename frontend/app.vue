@@ -109,6 +109,7 @@
             >
               {{ item.label }}
             </NuxtLink>
+            <a href="/finanzierung/index.html" class="whitespace-nowrap rounded-xl px-3.5 py-2 text-sm font-semibold text-slate-700 hover:bg-sky-50">Finanzierungscheck</a>
             </div>
           </div>
         </div>

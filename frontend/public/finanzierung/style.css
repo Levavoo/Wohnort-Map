@@ -1,0 +1,72 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6fa;color:#152c49;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1140px,94%);margin:auto}
+header{background:white;border-bottom:1px solid #dfe6ef}
+header div,header strong,.actions,.intro,.row,.top,nav,.input,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header div{height:66px}
+header strong{font-size:18px;letter-spacing:-.6px}
+a,summary{color:#1555b6;font-weight:600;cursor:pointer}
+a{text-decoration:none}
+a:hover{text-decoration:underline}
+.intro{margin:32px 0 24px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(26px,3vw,36px);letter-spacing:-1.3px}
+h2{font-size:22px;letter-spacing:-.6px;margin-bottom:4px}
+p,small,footer,.input span{color:#53677e}
+.grid{display:grid;grid-template-columns:1.04fr 1fr;gap:24px;align-items:start}
+.panel{background:white;border:1px solid #dae3ef;box-shadow:0 6px 20px #16396706;border-radius:18px;overflow:hidden}
+nav{padding:10px;background:#fcfdff;border-bottom:1px solid #e1e9f2;gap:2px}
+button,input,select{font:inherit;color:inherit;min-width:0}
+button{border:1px solid #ccd8e7;background:white;cursor:pointer;border-radius:9px;font-size:14px;font-weight:600;padding:11px 16px}
+button:hover{background:#edf4ff}
+nav button{flex:auto;border:none;background:none;padding:10px 4px;color:#51647a}
+[aria-current]{background:#e6efff;color:#124fae}
+#fields,.content,.hero{padding:24px 26px}
+#fields>p,.note,footer,details p,.hero p{font-size:14px}
+label{display:block;font-weight:600;margin-top:18px}
+.input,select{margin-top:5px;border:1px solid #b9c9dc;border-radius:9px;background:#fbfcff;width:100%;padding:0 13px}
+.input:focus-within{outline:2px solid #2260c9}
+input,select{height:44px;font-size:17px;font-weight:600}
+input{width:100%;background:none;border:none;outline:none}
+.input span{font-size:14px;white-space:nowrap;font-weight:500}
+small{display:block;font-weight:400;margin-top:4px}
+details{border-top:1px solid #e2e8f0;margin-top:18px;padding-top:15px}
+details p{margin:8px 0}
+.actions{padding:0 26px 24px}
+button:disabled{visibility:hidden}
+#next{background:#195ac6;color:white;border:0}
+#next:hover{background:#134798}
+.note{padding:13px 6px}
+.hero{background:#123257;color:white}
+.top{font-weight:600}
+.badge{padding:5px 12px;border-radius:18px;background:#daf7e9;color:#086041;font-size:14px}
+.Knapp{background:#ffedc7;color:#854400}
+.Kritisch{background:#ffe0de;color:#962921}
+.amount{font-size:38px;letter-spacing:-1.5px;font-weight:700;margin:9px 0}
+.hero p{color:#d7e7fb}
+.bar{margin:18px 0 8px;gap:3px;height:10px;border-radius:6px;overflow:hidden}
+.bar i{height:100%}
+.row{padding:6px 0;font-size:14px}
+.row b{text-align:right}
+.dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}
+.content{padding-top:16px}
+.content h2{font-size:18px;margin:18px 0 6px}
+.check{padding:9px 0;border-bottom:1px solid #edf1f7;align-items:start}
+.good{color:#08725a}
+.fail{color:#aa430e}
+.stress{margin-top:20px;padding:14px;background:#eff5fe;border-radius:10px}
+footer{padding:25px 0 40px}
+table{width:100%;text-align:right;font-size:13px}
+@media(max-width:850px){
+.grid{grid-template-columns:1fr;gap:4px}
+.wrap{max-width:620px}
+.intro{align-items:start;flex-direction:column;margin:18px 0}
+#fields,.hero,.content{padding:18px}
+nav button,header a{font-size:12px}
+header strong{font-size:16px;gap:6px}
+.row{font-size:13px}
+nav{padding:6px}
+}
+.grid>section,nav button{min-width:0}
+.amount,.row b{overflow-wrap:anywhere}
+@media(max-width:390px){nav button{padding:9px 1px}.amount{font-size:30px}.check{flex-wrap:wrap}}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finanzierungscheck · Wohnort-Kompass</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap"><strong><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1856bf"/><path d="M6 15 16 6l10 9M9 14v11h14V14M16 25v-7" fill="none" stroke="white" stroke-width="2.3" stroke-linejoin="round"/></svg>Wohnort-Kompass</strong><a id="back" href="/">Zur Startseite ↗</a></div></header>
+<main class="wrap">
+<div class="intro"><div><h1>Passt der Kauf ins Budget?</h1>
+<p>Ändere die Werte Schritt für Schritt. Die Auswertung rechnet sofort mit.</p></div>
+<button id="reset">Beispiel laden</button></div>
+<div class="grid">
+<section>
+<div class="panel">
+<nav aria-label="Eingabeschritte"></nav>
+<div id="fields"></div>
+<div class="actions"><button id="prev">Zurück</button><button id="next">Weiter →</button></div>
+</div>
+<p class="note">Deine Angaben bleiben in diesem Tab. Beim Neuladen beginnt wieder das Beispiel.</p>
+</section>
+<section id="report" tabindex="-1" aria-live="polite"></section>
+</div>
+<footer>Orientierung für deine Planung · Keine Kreditzusage oder Finanzberatung. Alle Zinssätze im Beispiel sind frei gewählt. <a href="https://www.finanztip.de/grunderwerbsteuer/" target="_blank" rel="noreferrer">Steuersätze prüfen ↗</a> (Tabelle vom 16.07.2026)</footer>
+</main>
+<script src="rechner.js"></script>
+<script src="ui.js"></script>
+</html>
